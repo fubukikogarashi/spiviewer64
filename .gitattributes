@@ -1,0 +1,11 @@
+# Line endings: LF everywhere, whatever core.autocrlf says
+* text=auto eol=lf
+# localization files are UTF-8 with BOM and CRLF (edited in Notepad)
+/lang/*.txt text eol=crlf
+# third-party sources are kept byte for byte
+/thirdparty/** -text
+# binary files
+*.ico binary
+*.webp binary
+*.rar binary
+*.zip binary

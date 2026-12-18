@@ -1,0 +1,74 @@
+spiviewer64 ― 同梱・使用している第三者のソフトウェア
+======================================================================
+
+spiviewer64 本体（spiviewer64.exe・spihost32.exe のうち作者が書いた部分、ドキュメント、
+アイコン）は MIT License です（LICENSE.txt）。次の部品は、それぞれのライセンスに従います。
+「全文」は配布物の licenses フォルダのファイル、「ソース」はリポジトリ（配布物では src フォルダ）
+の中の位置です。
+
+■ miniz（ZIP の展開）
+  Copyright 2013-2014 RAD Game Tools and Valve Software
+  Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
+  ライセンス: MIT License
+  全文: licenses/LICENSE-miniz.txt（リポジトリでは thirdparty/miniz/LICENSE）
+  ソース: thirdparty/miniz（変更なし）
+
+■ UnRAR（RAR の展開）
+  Copyright Alexander Roshal
+  ライセンス: UnRAR License（フリーウェア）
+  全文: licenses/LICENSE-unrar.txt（リポジトリでは thirdparty/unrar/license.txt）
+  ソース: thirdparty/unrar（変更なし）
+  spiviewer64 は UnRAR を、RAR の中の画像をメモリ上で読み込んで表示するためだけに使っています。
+  spiviewer64 は画像を表示するためのソフトウェアです。ファイル・フォルダの移動・コピー・
+  削除・名前の変更や、アーカイブの展開（ファイルとして書き出すこと）・作成（圧縮）の機能は
+  ありません（今後も実装しません）。
+  UnRAR のライセンスにより、次の条件があります。
+
+    UnRAR source code may be used in any software to handle RAR archives
+    without limitations free of charge, but cannot be used to develop RAR
+    (WinRAR) compatible archiver and to re-create RAR compression algorithm,
+    which is proprietary. Distribution of modified UnRAR source code in
+    separate form or as a part of other software is permitted, provided that
+    full text of this paragraph, starting from "UnRAR source code" words, is
+    included in license, or in documentation if license is not available, and
+    in source code comments of resulting package.
+
+  ※ フォークする方へ: UnRAR の部分は MIT ではありません。RAR 互換の圧縮ソフトの開発や
+    RAR 圧縮アルゴリズムの再現には使えません。また UnRAR License は GPL と両立しないと
+    されているため、GPL のプロジェクトに組み込む場合は UnRAR の部分を外してください
+    （viewer/nativearc.cpp の RAR の処理と thirdparty/unrar を取り除き、build.sh を
+    合わせて直すと、RAR は Susie プラグインでのみ読む構成にできます）。
+
+■ libwebp（WebP の展開）
+  Copyright (c) 2010, Google Inc. All rights reserved.
+  ライセンス: BSD 3-Clause License（と、特許の許諾 PATENTS）
+  全文: licenses/LICENSE-libwebp.txt（リポジトリでは thirdparty/libwebp/COPYING と PATENTS）
+  ソース: thirdparty/libwebp（libwebp 1.5.0 のうち展開に使う部分のみ、変更なし）
+
+■ ビルドツールのランタイム
+  実行ファイルには、ビルドに使った zig（LLVM / Clang、mingw-w64）のランタイムの一部が
+  含まれます。
+    LLVM libc++ / libc++abi / libunwind … Apache License 2.0 with LLVM Exceptions
+                                         （実行ファイルでの配布に表示義務はありません）
+    mingw-w64 ランタイム                 … パブリックドメイン、ZPL などの寛容なライセンス
+
+■ LZH の展開
+  公開されている LHA / LArc の圧縮アルゴリズムに沿って新しく実装したもので、第三者のコードは
+  含みません（MIT License）。動作の確認には、Lhasa（ISC License）のテスト用アーカイブ集を
+  使いました（配布物には含みません）。
+
+■ Susie プラグイン (.spi)
+  spiviewer64 には .spi を同梱していません。お使いの .spi の利用条件は、それぞれの作者の
+  規定に従ってください。
+
+■ spiviewer64 のライセンス（LICENSE.txt）の補足
+  The MIT License in LICENSE.txt applies to spiviewer64's own code, documentation and icons.
+  The third-party components listed above are covered by their own licenses (see the licenses
+  folder).
+
+  （参考訳・法的効力は LICENSE.txt の英文にあります）
+  本ソフトウェアは個人・商用を問わず無償で使用・複製・改変・再配布・販売できます。
+  条件は、LICENSE.txt の著作権表示と許諾表示を、ソフトウェアのすべての複製または重要な部分に
+  記載することだけです。本ソフトウェアは「現状のまま」提供され、明示・黙示を問わず
+  いかなる保証もありません。作者・著作権者は、本ソフトウェアの使用その他の取り扱いから
+  生じるいかなる請求・損害・その他の責任も負いません。

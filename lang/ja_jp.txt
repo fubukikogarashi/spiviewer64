@@ -1,0 +1,278 @@
+﻿; spiviewer64 localization file: 日本語 (Japanese)
+; UTF-8 (BOM付き) で保存してください。spiviewer64.ini の [Language] File でこのファイルを指定します。
+;   KEY=text      = の後ろがそのまま表示されます（前後の空白も含む）
+;   \n = 改行、\t = タブ（メニューのショートカットキー表示の区切り）、\\ = \
+;   {1} {2} ... = spiviewer64 が値を入れる場所（順番は自由）。&X = メニューのアクセスキー
+; このファイルに無いキーは、プログラムに内蔵の日本語で表示します。
+;
+; plural.rule = 数によって形が変わる言葉の規則（言語のコード）:
+;   ja ko zh yue wuu hu tr（形が変わらない） / en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy
+;   数を数える言葉（status.files など）は、KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other に
+;   形ごとに書きます（形が変わらない言語は KEY だけ）。どの数がどの形かは CLDR の規則のとおりです
+;   （例: pl は one = 1、few = 末尾が 2〜4（12〜14 を除く）、many = それ以外）。無い形は KEY.other、
+;   それも無ければ KEY を使います。
+; fmt.thousands = 数の3桁ごとの区切り（, . や空白。空欄なら区切らない）。fmt.group_min = 2 なら 5桁から区切る
+; fmt.date = 日付: {1} 年 / {2} 月（2桁）/ {3} 日（2桁）/ {4} 月 / {5} 日
+; fmt.time = 時刻: {1} 時（24時間、2桁）/ {2} 分 / {3} 秒 / {4} 時（12時間）/ {5} fmt.am か fmt.pm / {6} 時（24時間）
+; fmt.datetime = {1} 日付 / {2} 時刻
+;
+; font.default = spiviewer64 が自分で描く文字（カタログ・フォルダツリー・画像ウインドウのメッセージ）のフォント名。
+;   空欄なら Windows の標準のフォント。INI の [Font] に書いたフォントがあればそちらが優先です。
+;   どの言語版の Windows にも入っているフォントを英語の名前で書いてください（例: Segoe UI、Yu Gothic UI、
+;   Microsoft YaHei UI、Microsoft JhengHei UI、Malgun Gothic）。メイリオや MS ゴシックなどは、日本語を
+;   追加していない Windows には入っていません。見つからない名前の場合は Windows の標準のフォントを使います。
+;   メニューとメッセージボックスの文字は、常に Windows のフォントです。
+
+; ---- language rules (see the note at the top of this file)
+font.default=
+plural.rule=ja
+fmt.thousands=,
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=対応ファイル
+dlg.filter_all=すべてのファイル
+dlg.open_folder=フォルダを開く
+err.file_not_found=ファイルが見つかりません:\n{1}
+err.spz_no_archive=このキャッシュに対応する圧縮ファイルが見つかりません:\n{1}
+err.explorer=エクスプローラーを開けませんでした:\n{1}
+err.plugin_start=プラグインの準備に失敗しました:\n{1}
+
+; ---- settings menu
+menu.pluginlist=読み込んだプラグインの一覧(&L)
+menu.smooth=拡大表示時に補間する(&I)
+menu.gifsmooth=GIF画像も補間する(&G)
+menu.autofit=画像をウインドウに自動で合わせる(&A)
+menu.smallat100=小さい画像は等倍のまま開く(&O)
+menu.prefetch=次の画像を先読みする(&R)
+menu.gifanim=GIFアニメを再生する(&P)
+menu.keeprotation=次の画像でも回転を引き継ぐ(&K)
+menu.reversekeys=画像送りのキーを逆にする(&V)
+menu.closebutton=閉じるボタン（×）を表示する(&X)
+menu.wheel.zoom=上: 拡大 / 下: 縮小 / 押してドラッグ: ウインドウ内で移動(&M)
+menu.wheel.zoommag=上: 拡大 / 下: 縮小 / 押している間: 2倍に拡大(&Z)
+menu.wheel.page=上: 前の画像 / 下: 次の画像 / 押している間: 2倍に拡大(&P)
+menu.wheel.pagerev=上: 次の画像 / 下: 前の画像 / 押している間: 2倍に拡大(&N)
+menu.wheel=画像ウインドウのマウスホイール(&W)
+menu.catalogtabs=カタログをタブで表示する(&B)
+menu.restorecatalogs=起動時に前回のカタログを復元する(&S)
+menu.windowlist=現在のウインドウ一覧を表示する(&N)
+menu.windowlisttopmost=ウインドウ一覧を常に最前面に表示する(&Y)
+menu.theme.light=ライト(&L)
+menu.theme.dark=ダーク(&D)
+menu.theme.system=Windows の設定に合わせる(&S)
+menu.theme=テーマ(&T)
+menu.sort.name=ファイル名順(&N)\tCtrl+1
+menu.sort.time=更新日時順(&U)\tCtrl+2
+menu.sort.asc=昇順(&A)\tCtrl+3
+menu.sort.desc=降順(&D)\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=プラグイン一覧
+plugins.dir=プラグインフォルダ: {1}
+plugins.dir_blank=（spiviewer64.ini の [Plugin] Dir が空欄のため、spiviewer64.exe のフォルダを使用）
+plugins.dir_missing=（spiviewer64.ini の [Plugin] Dir のフォルダ「{1}」が見つからないため、spiviewer64.exe のフォルダを使用）
+plugins.how_to_change=変更は spiviewer64.ini の [Plugin] Dir をテキストエディタで書き換えてください（次回起動時に反映）。
+plugins.none=読み込まれたプラグインはありません。
+plugins.archive=[書庫] {1}
+plugins.image=[画像] {1}
+plugins.wic=PNG / JPEG / BMP / GIF / TIFF などはプラグインを使わずWindows標準機能(WIC)で表示します。
+unit.mb={1} MB
+mem.used=使用メモリ: {1}
+mem.detail=（本体 {1} ＋ 中継 {2}）
+mem.images=　画像: {1} / 上限 {2}
+mem.images_nolimit=　画像: {1} / 上限なし
+windows.count=開いているウインドウ: {1}（{2} ／ {3}）
+windows.catalogs=カタログ {1}
+windows.images=画像 {1}
+about.ini=設定ファイル: {1}
+about.lang=言語ファイル: {1}
+about.lang_builtin=言語ファイル: 内蔵（日本語）
+wl.title=ウインドウ一覧
+
+; ---- catalog window
+cat.unknown_time=不明
+fmt.date={1}/{2}/{3}
+fmt.time={1}:{2}:{3}
+fmt.am=午前
+fmt.pm=午後
+fmt.datetime={1} {2}
+unit.bytes={1} bytes
+cat.title_empty={1} - カタログ
+cat.tab_empty=カタログ
+err.spz_nowrite=サムネイルキャッシュ (.spz) の書き込みは、設定で禁止されています。\n（INI ファイルの [Cache] NoWrite=1）
+err.spz_blocked=このフォルダにはサムネイルキャッシュ (.spz) を保存できません。\n（Windows のドライブのルート、Windows・Program Files などのフォルダ、隠しフォルダには保存しません）
+err.marks_save=しおりを保存できませんでした（サムネイルキャッシュ (.spz) を書き込めません）:\n{1}
+err.no_marks=このフォルダ（アーカイブ）には、しおりを付けたファイルがありません。
+ask.clear_marks=このフォルダ（アーカイブ）のしおりを、全て外しますか？
+err.spz_save=サムネイルキャッシュを保存できませんでした:\n{1}
+color.purple=紫 (Purple)
+color.blue=水色 (Blue)
+color.teal=青緑 (Teal)
+color.green=緑 (Green)
+color.amber=琥珀 (Amber)
+color.red=赤 (Red)
+color.kraft=クラフト (Kraft)
+color.graphite=グラファイト (Graphite)
+color.navy=紺 (Navy)
+color.pink=ピンク (Pink)
+color.white=白 (White)
+color.gray=灰色 (Gray)
+status.mark=しおり
+status.counts={1}    {2}
+status.files={1} ファイル
+status.folders={1} フォルダ
+status.markfilter=（しおりのみ表示）
+status.spz=[サムネイル保存済み {1}kb]
+cat.drop_hint=画像・フォルダ・アーカイブをここにドロップするか、\n[ファイル] メニューから開いてください。
+cat.no_files=表示できるファイルがありません
+cat.load_failed=読み込み失敗
+
+; ---- catalog menu bar
+menu.open=開く(&O)...\tCtrl+O
+menu.openfolder=フォルダを開く(&F)...\tCtrl+Shift+O
+menu.newcatalog=新しいカタログウインドウ(&N)\tCtrl+N
+menu.newtab=新しいタブ(&N)\tCtrl+N
+menu.up=上のフォルダへ(&U)\tBackspace
+menu.refresh=再読み込み(&R)\tF5
+menu.close=閉じる(&C)\tCtrl+W
+menu.closetab=タブを閉じる(&C)\tCtrl+W
+menu.exit=すべて閉じて終了(&X)
+menu.file=ファイル(&F)
+menu.thumb.xs=サムネイル 極小
+menu.thumb.s=サムネイル 小
+menu.thumb.m=サムネイル 中
+menu.thumb.l=サムネイル 大
+menu.thumb.xl=サムネイル 特大
+menu.showtree=フォルダツリーを表示(&T)\tCtrl+T
+menu.statusbar=ステータスバーを表示(&S)
+menu.previewonly=プレビュー可能な画像のみ表示(&P)
+menu.makethumbs=サムネイルをキャッシュ (.spz) に保存(&M)\tF6
+menu.rebuildcache=サムネイルキャッシュを作り直す(&B)
+menu.markclear=しおりを全て外す(&L)
+menu.marktoggle=しおりを付ける / 外す(&O)\tM
+menu.markcolor=しおりの色(&G)
+menu.marknext=次のしおりへ(&X)\tB
+menu.markprev=前のしおりへ(&R)\tShift+B
+menu.markfilter=しおりのあるファイルだけ表示(&K)
+menu.view=表示(&V)
+menu.settings=設定(&S)
+menu.about=バージョン情報(&A)
+menu.meminfo_blank=使用メモリ: -
+menu.wincount_blank=開いているウインドウ: -
+menu.help=ヘルプ(&H)
+
+; ---- catalog context menus
+ctx.tree.opentab=新しいタブで開く
+ctx.tree.openwindow=新しいウインドウで開く
+ctx.tree.collapseothers=現在開いているフォルダ以外を折りたたむ
+ctx.tree.collapseall=全てのフォルダを折りたたむ
+ctx.open=開く\tEnter
+ctx.opentab=新しいタブで開く\tShift+Enter
+ctx.newtab=新しいタブを開く\tCtrl+N
+ctx.openwindow=新しいカタログウインドウで開く\tShift+Enter
+ctx.explorer=エクスプローラー
+ctx.markoff=しおりを外す\tM
+ctx.markon=しおりを付ける\tM
+ctx.markcolor=しおりの色
+ctx.up=上のフォルダへ\tBackspace
+ctx.refresh=再読み込み\tF5
+ctx.makethumbs=サムネイルをキャッシュ (.spz) に保存\tF6
+ctx.sort=並べ替え
+
+; ---- image window
+img.loading=読み込み中...
+img.rotation=回転 {1}°
+img.paused=一時停止中
+img.size={1}x{2}
+img.zoom={1}%
+err.no_dib=メモリが不足しています（表示用ビットマップを作成できません）
+img.load_failed=読み込めませんでした\n\n{1}
+
+; ---- image window context menu
+imgctx.next=次の画像\t→ / Space
+imgctx.prev=前の画像\t← / BS
+imgctx.first=最初の画像\tHome
+imgctx.last=最後の画像\tEnd
+imgctx.fit=ウインドウに合わせる\t0
+imgctx.actual=等倍表示\t1
+imgctx.zoomin=拡大\t+
+imgctx.zoomout=縮小\t-
+imgctx.fullscreen=全画面表示\tEnter
+imgctx.rotright=右に90度回転
+imgctx.rotleft=左に90度回転
+imgctx.animreplay=GIFアニメをもう一度再生\tダブルクリック
+imgctx.animpause=GIFアニメを一時停止\tダブルクリック
+ctx.marknext=次のしおりへ\tB
+ctx.markprev=前のしおりへ\tShift+B
+imgctx.catalog=カタログを開く\tC
+imgctx.open=ファイルを開く...\tCtrl+O
+imgctx.settings=設定
+imgctx.close=閉じる\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=ファイルを開けません
+host.plugin_failed=プラグインでの展開に失敗しました
+host.no_image_plugin=対応する画像プラグインがありません
+host.empty_data=データが空です
+host.no_memory=メモリ不足
+host.bad_path=パスにプラグインが扱えない文字が含まれています（短いファイル名も無効なため変換できません）
+host.arc_failed=アーカイブの読み込みに失敗しました
+host.no_arc_plugin=対応するアーカイブプラグインがありません
+host.arc_no_entry=アーカイブ内のファイルが見つかりません
+host.arc_extract_failed=アーカイブからの展開に失敗しました
+host.no_extract_data=展開データを取得できません
+
+; ---- plug-in relay
+err.host_crash=プラグイン中継プログラム (spihost32.exe) が異常終了しました。\nこのファイルの処理中にプラグインが停止した可能性があります（次回の処理時に自動で再起動します）。
+err.host_missing=spihost32.exe が見つかりません（spiviewer64.exe と同じフォルダに置いてください）
+err.pipe=パイプを作成できません
+err.host_start=spihost32.exe を起動できません
+err.plugin_dir_unset=プラグインフォルダが設定されていません（spiviewer64.ini の [Plugin] Dir）
+err.host_crash_load=プラグインの読み込み中に spihost32.exe が異常終了しました（問題のあるプラグインが含まれている可能性があります）
+err.no_memory=メモリが不足しています
+err.bad_size=データサイズが不正です
+
+; ---- loading errors
+err.mem_limit=使用メモリの上限（{1} MB）に達したため読み込めません。\nほかの画像ウインドウを閉じるか、spiviewer64.ini の [Memory] LimitMB を変更してください。
+err.image_broken=画像を読み込めません（ファイルが壊れているか、未対応の形式です）
+err.image=画像を読み込めません
+err.cant_open=ファイルを開けません
+err.cant_read=ファイルを読み込めません
+err.arc_no_entry=アーカイブ内のファイルが見つかりません
+err.too_large=ファイルが大きすぎます
+err.zip_bad=ZIP ファイルとして読み込めません
+err.zip_password=パスワード付きの ZIP には対応していません
+err.zip_extract=ZIP からの展開に失敗しました（未対応の圧縮方式の可能性があります）
+err.rar_password=パスワード付きの RAR には対応していません
+err.rar_bad=RAR ファイルとして読み込めません
+err.rar_list=RAR の一覧を読み込めません
+err.rar_read=RAR の読み込みに失敗しました
+err.rar_extract=RAR からの展開に失敗しました
+err.builtin_method=内蔵機能で未対応の圧縮方式を含みます
+err.lzh_header=このヘッダ形式の LZH には対応していません
+err.lzh_bad=LZH ファイルとして読み込めません
+err.lzh_method=未対応の圧縮方式です: {1}
+err.lzh_extract=LZH からの展開に失敗しました（データが壊れている可能性があります）
+err.folder_open=フォルダを開けません: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=言語ファイルのあるフォルダ。相対パスは spiviewer64.exe のフォルダからの位置です（「.」なら spiviewer64.exe と同じフォルダ）。\n空欄なら lang（spiviewer64.exe のフォルダの中の lang フォルダ）を使います。
+ini.language=画面に表示する文字の言語ファイル（UTF-8 BOM付きのテキスト）。相対パスは Dir のフォルダからの位置です。\n見つからない場合は、プログラムに内蔵の日本語で表示します。初期値 ja_jp.txt\n変更は spiviewer64 を起動し直したときから有効です。
+ini.plugin=Susie プラグイン (*.spi) のあるフォルダ。テキストエディタで書き換えてください。\n空欄なら spiviewer64.exe と同じフォルダを使います（相対パスは spiviewer64.exe のフォルダからの位置）。
+ini.thumbsize=サムネイルの大きさ（縦横の長い方のピクセル数、{1}〜{2}、初期値 {3}）。\nWindows の表示スケールが 100% のときの値です（150% なら 1.5 倍の大きさで表示します）。
+ini.closebuttonsize=画像ウインドウの閉じるボタン（左上の ×）の大きさ（縦横同じピクセル数、{1}〜{2}、初期値 {3}）。\nWindows の表示スケールが 100% のときの値です。ウインドウの幅か高さがこの 2 倍に満たないときは表示しません。\n表示するかどうかは [View] CloseButton（[設定] メニューでも切り替えられます）。
+ini.theme=テーマ（0: Windows の設定に合わせる、1: ライト、2: ダーク。初期値 2）
+ini.foldercolor=フォルダの色: {1}。初期値 Blue
+ini.archivecolor=アーカイブの色: {1}。初期値 Kraft
+ini.spzcolor=サムネイルキャッシュ (.spz) の色: {1}。初期値 Teal
+ini.bookmarkcolor=しおりを M キーや [しおりを付ける] で付けるときの色（色は付けた後に右クリック → [しおりの色] でも変えられます）: {1}。初期値 Purple
+ini.otherfiles=画像として読めない種類のファイル（Hide: 表示しない、Show: 書類のアイコンで表示する。初期値 Hide）
+ini.brokenfiles=壊れていて読み込めない画像（Hide: カタログから外す、Show: × の付いたアイコンで表示する。初期値 Hide）
+ini.statusalign=ステータスバーの文字の位置（Left: 左寄せ、Center: 中央、Right: 右寄せ。初期値 Right）
+ini.autorefresh=カタログで開いているフォルダでファイルの追加・削除・名前の変更があったら自動で再読み込みする（1: する、0: しない）
+ini.delayms=変化を検出してから再読み込みするまでの待ち時間（ミリ秒、200〜10000、初期値 1000）。\n待っている間に次の変化があると待ち直すので、大量のコピー中は終わるまで再読み込みしません。
+ini.font=フォルダツリーとカタログ（ファイル名とヒント）の文字のフォントと大きさ。\n空欄なら言語ファイルの font.default のフォント（それも空欄なら Windows の標準の文字）のままです。\nフォント名は Yu Gothic UI、Meiryo、BIZ UDPGothic などの名前をそのまま書きます\n（英語の名前がおすすめです。見つからない名前の場合は標準のフォントを使います）。\n大きさはポイント（6〜72、小数も可）で、例えば 14 のように書きます。
+ini.nowrite=サムネイルキャッシュ (.spz) を一切書き込まない（1: 書き込まない、0: 書き込む。初期値 0）。\n1 にすると、.spz の新規作成・自動更新・作り直し（削除）をすべて行いません（F6 の保存もしません）。\n開いたフォルダ（とアーカイブのあるフォルダ）へのファイルの書き込みが運用上禁止されている環境用です。\nすでにある .spz は読み込んでサムネイルの表示に使います（変更はしません）。\n変更は spiviewer64 を起動し直したときから有効です。
+ini.singleinstance=spiviewer64 を同時に1つだけ動かす（1: する、0: しない。初期値 1）。\n1 のときは、動いている間にもう一度起動すると、そのファイルを動いている spiviewer64 で開きます。\n0 にすると、起動するたびに別々の spiviewer64 として動きます。
+ini.memory=画像に使うメモリの上限 (MB)。テキストエディタで書き換えてください。0 で上限なし（最小 256）。\n初回起動時に「搭載メモリの50%」「その時点の空きメモリの80%」「搭載メモリ-4GB」の\nうち最も小さい値（最低1024）を自動設定しました。搭載メモリ: {1} MB

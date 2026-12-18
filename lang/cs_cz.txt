@@ -1,0 +1,278 @@
+﻿; spiviewer64 localization file: Čeština (Czech)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=cs
+fmt.thousands= 
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=Podporované soubory
+dlg.filter_all=Všechny soubory
+dlg.open_folder=Otevřít složku
+err.file_not_found=Soubor nebyl nalezen:\n{1}
+err.spz_no_archive=Archiv k této mezipaměti miniatur nebyl nalezen:\n{1}
+err.explorer=Průzkumníka souborů se nepodařilo otevřít:\n{1}
+err.plugin_start=Zásuvné moduly se nepodařilo spustit:\n{1}
+
+; ---- settings menu
+menu.pluginlist=Seznam načtených &zásuvných modulů
+menu.smooth=&Vyhlazovat zvětšené obrázky
+menu.gifsmooth=Vyhlazovat i obrázky &GIF
+menu.autofit=&Automaticky přizpůsobit obrázky oknu
+menu.smallat100=Malé obrázky ponechat v &původní velikosti
+menu.prefetch=Předem načítat &další obrázek
+menu.gifanim=Přeh&rávat animace GIF
+menu.keeprotation=Zachovat &otočení pro další obrázek
+menu.reversekeys=O&brátit klávesy dalšího / předchozího obrázku
+menu.closebutton=Zobraz&it tlačítko pro zavření (×)
+menu.wheel.zoom=Nahoru: přiblížit / Dolů: oddálit / Tažení se stisknutým kolečkem: &posunout obrázek
+menu.wheel.zoommag=Nahoru: přiblížit / Dolů: oddálit / Podržení: &zvětšení na 200 %
+menu.wheel.page=Nahoru: předchozí &obrázek / Dolů: další obrázek / Podržení: zvětšení na 200 %
+menu.wheel.pagerev=Nahoru: &další obrázek / Dolů: předchozí obrázek / Podržení: zvětšení na 200 %
+menu.wheel=Kolečko &myši v okně obrázku
+menu.catalogtabs=Otevírat katalogy na &kartách
+menu.restorecatalogs=Obnovit katalogy z poslední r&elace
+menu.windowlist=Zobrazit &seznam oken
+menu.windowlisttopmost=Seznam oken vždy &navrchu
+menu.theme.light=&Světlý
+menu.theme.dark=&Tmavý
+menu.theme.system=Podle &nastavení systému
+menu.theme=Mo&tiv
+menu.sort.name=Seřadit podle &názvu\tCtrl+1
+menu.sort.time=Seřadit podle data &změny\tCtrl+2
+menu.sort.asc=&Vzestupně\tCtrl+3
+menu.sort.desc=&Sestupně\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Zásuvné moduly
+plugins.dir=Složka zásuvných modulů: {1}
+plugins.dir_blank=(Položka [Plugin] Dir v souboru spiviewer64.ini je prázdná, proto se používá složka programu spiviewer64.exe.)
+plugins.dir_missing=(Složka „{1}“ uvedená v [Plugin] Dir v souboru spiviewer64.ini nebyla nalezena, proto se používá složka programu spiviewer64.exe.)
+plugins.how_to_change=Chcete-li ji změnit, upravte [Plugin] Dir v souboru spiviewer64.ini v textovém editoru (změna se projeví při příštím spuštění spiviewer64).
+plugins.none=Nejsou načteny žádné zásuvné moduly.
+plugins.archive=[Archiv] {1}
+plugins.image=[Obrázek] {1}
+plugins.wic=Běžné formáty jako PNG, JPEG, BMP, GIF a TIFF se zobrazují bez zásuvných modulů pomocí komponenty pro obrázky zabudované ve Windows (WIC).
+unit.mb={1} MB
+mem.used=Využitá paměť: {1}
+mem.detail=(program {1} + hostitel zásuvných modulů {2})
+mem.images=   Obrázky: {1} z {2}
+mem.images_nolimit=   Obrázky: {1} (bez omezení)
+windows.count=Otevřená okna: {1} ({2}, {3})
+windows.catalogs.one={1} katalog
+windows.catalogs.few={1} katalogy
+windows.catalogs.other={1} katalogů
+windows.images.one={1} obrázek
+windows.images.few={1} obrázky
+windows.images.other={1} obrázků
+about.ini=Soubor nastavení: {1}
+about.lang=Jazykový soubor: {1}
+about.lang_builtin=Jazykový soubor: vestavěný (japonština)
+wl.title=Seznam oken
+
+; ---- catalog window
+cat.unknown_time=Neznámé
+fmt.date={5}. {4}. {1}
+fmt.time={6}:{2}:{3}
+fmt.am=dop.
+fmt.pm=odp.
+fmt.datetime={1} {2}
+unit.bytes.one={1} bajt
+unit.bytes.few={1} bajty
+unit.bytes.other={1} bajtů
+cat.title_empty={1} - Katalog
+cat.tab_empty=Katalog
+err.spz_nowrite=Zápis mezipaměti miniatur (.spz) je v nastavení vypnutý.\n([Cache] NoWrite=1 v souboru INI)
+err.spz_blocked=Do této složky nelze uložit mezipaměť miniatur (.spz).\n(Mezipaměť se nikdy neukládá do kořenového adresáře jednotky, do systémových složek, jako jsou Windows a Program Files, ani do skrytých složek.)
+err.marks_save=Záložky se nepodařilo uložit (do mezipaměti miniatur .spz nelze zapisovat):\n{1}
+err.no_marks=V této složce (archivu) nejsou žádné soubory se záložkou.
+ask.clear_marks=Odebrat všechny záložky v této složce (archivu)?
+err.spz_save=Mezipaměť miniatur se nepodařilo uložit:\n{1}
+color.purple=Fialová
+color.blue=Světle modrá
+color.teal=Modrozelená
+color.green=Zelená
+color.amber=Jantarová
+color.red=Červená
+color.kraft=Kraftová hnědá
+color.graphite=Grafitová
+color.navy=Námořnická modrá
+color.pink=Růžová
+color.white=Bílá
+color.gray=Šedá
+status.mark=Se záložkou
+status.counts={1}    {2}
+status.files.one={1} soubor
+status.files.few={1} soubory
+status.files.other={1} souborů
+status.folders.one={1} složka
+status.folders.few={1} složky
+status.folders.other={1} složek
+status.markfilter=(jen se záložkou)
+status.spz=[Mezipaměť miniatur: {1} kB]
+cat.drop_hint=Přetáhněte sem obrázky, složky nebo archivy,\nnebo je otevřete z nabídky Soubor.
+cat.no_files=Žádné soubory k zobrazení
+cat.load_failed=Nepodařilo se načíst
+
+; ---- catalog menu bar
+menu.open=&Otevřít...\tCtrl+O
+menu.openfolder=Otevřít &složku...\tCtrl+Shift+O
+menu.newcatalog=&Nové okno katalogu\tCtrl+N
+menu.newtab=&Nová karta\tCtrl+N
+menu.up=Na&dřazená složka\tBackspace
+menu.refresh=&Aktualizovat\tF5
+menu.close=&Zavřít\tCtrl+W
+menu.closetab=&Zavřít kartu\tCtrl+W
+menu.exit=Zavřít vše a &ukončit
+menu.file=&Soubor
+menu.thumb.xs=Velmi malé miniatury
+menu.thumb.s=Malé miniatury
+menu.thumb.m=Střední miniatury
+menu.thumb.l=Velké miniatury
+menu.thumb.xl=Velmi velké miniatury
+menu.showtree=Strom slo&žek\tCtrl+T
+menu.statusbar=Stavový řá&dek
+menu.previewonly=Jen obrázky s ná&hledem
+menu.makethumbs=Uložit miniatury do &mezipaměti (.spz)\tF6
+menu.rebuildcache=Zn&ovu vytvořit mezipaměť miniatur
+menu.markclear=Odeb&rat všechny záložky
+menu.marktoggle=Přidat/odebrat zá&ložku\tM
+menu.markcolor=&Barva záložky
+menu.marknext=Dal&ší záložka\tB
+menu.markprev=&Předchozí záložka\tShift+B
+menu.markfilter=&Jen soubory se záložkou
+menu.view=&Zobrazit
+menu.settings=&Nastavení
+menu.about=&O aplikaci spiviewer64
+menu.meminfo_blank=Využitá paměť: -
+menu.wincount_blank=Otevřená okna: -
+menu.help=Nápo&věda
+
+; ---- catalog context menus
+ctx.tree.opentab=Otevřít na nové kartě
+ctx.tree.openwindow=Otevřít v novém okně
+ctx.tree.collapseothers=Sbalit vše kromě aktuální složky
+ctx.tree.collapseall=Sbalit všechny složky
+ctx.open=Otevřít\tEnter
+ctx.opentab=Otevřít na nové kartě\tShift+Enter
+ctx.newtab=Otevřít novou kartu\tCtrl+N
+ctx.openwindow=Otevřít v novém okně katalogu\tShift+Enter
+ctx.explorer=Zobrazit v Průzkumníkovi souborů
+ctx.markoff=Odebrat záložku\tM
+ctx.markon=Přidat záložku\tM
+ctx.markcolor=Barva záložky
+ctx.up=Nadřazená složka\tBackspace
+ctx.refresh=Aktualizovat\tF5
+ctx.makethumbs=Uložit miniatury do mezipaměti (.spz)\tF6
+ctx.sort=Seřadit podle
+
+; ---- image window
+img.loading=Načítání...
+img.rotation=Otočeno o {1}°
+img.paused=Pozastaveno
+img.size={1} × {2}
+img.zoom={1} %
+err.no_dib=Nedostatek paměti (nelze vytvořit bitmapu pro zobrazení)
+img.load_failed=Tento obrázek se nepodařilo načíst.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Další obrázek\t→ / Mezerník
+imgctx.prev=Předchozí obrázek\t← / Backspace
+imgctx.first=První obrázek\tHome
+imgctx.last=Poslední obrázek\tEnd
+imgctx.fit=Přizpůsobit oknu\t0
+imgctx.actual=Skutečná velikost\t1
+imgctx.zoomin=Přiblížit\t+
+imgctx.zoomout=Oddálit\t-
+imgctx.fullscreen=Celá obrazovka\tEnter
+imgctx.rotright=Otočit o 90° doprava
+imgctx.rotleft=Otočit o 90° doleva
+imgctx.animreplay=Přehrát animaci GIF znovu\tDvojklik
+imgctx.animpause=Pozastavit animaci GIF\tDvojklik
+ctx.marknext=Další záložka\tB
+ctx.markprev=Předchozí záložka\tShift+B
+imgctx.catalog=Otevřít katalog\tC
+imgctx.open=Otevřít soubor...\tCtrl+O
+imgctx.settings=Nastavení
+imgctx.close=Zavřít\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=Soubor nelze otevřít
+host.plugin_failed=Zásuvnému modulu se nepodařilo soubor dekódovat
+host.no_image_plugin=Tento soubor nepodporuje žádný zásuvný modul pro obrázky
+host.empty_data=Data jsou prázdná
+host.no_memory=Nedostatek paměti
+host.bad_path=Cesta obsahuje znaky, se kterými zásuvné moduly neumí pracovat (a není k dispozici krátký název souboru, na který by ji šlo převést)
+host.arc_failed=Archiv se nepodařilo přečíst
+host.no_arc_plugin=Tento soubor nepodporuje žádný zásuvný modul pro archivy
+host.arc_no_entry=Soubor nebyl v archivu nalezen
+host.arc_extract_failed=Soubor se nepodařilo z archivu extrahovat
+host.no_extract_data=Extrahovaná data nelze získat
+
+; ---- plug-in relay
+err.host_crash=Hostitel zásuvných modulů (spihost32.exe) byl neočekávaně ukončen.\nZásuvný modul možná při zpracování tohoto souboru selhal. Hostitel se automaticky znovu spustí, až bude potřeba.
+err.host_missing=Program spihost32.exe nebyl nalezen (umístěte ho do stejné složky jako spiviewer64.exe)
+err.pipe=Nelze vytvořit kanál
+err.host_start=Program spihost32.exe nelze spustit
+err.plugin_dir_unset=Není nastavena žádná složka zásuvných modulů ([Plugin] Dir v souboru spiviewer64.ini)
+err.host_crash_load=Program spihost32.exe byl ukončen během načítání zásuvných modulů (některý z nich je možná vadný)
+err.no_memory=Nedostatek paměti
+err.bad_size=Neplatná velikost dat
+
+; ---- loading errors
+err.mem_limit=Tento obrázek nelze načíst, protože bylo dosaženo limitu paměti ({1} MB).\nZavřete jiná okna obrázků nebo změňte [Memory] LimitMB v souboru spiviewer64.ini.
+err.image_broken=Obrázek nelze načíst (soubor je poškozený nebo jeho formát není podporován)
+err.image=Obrázek nelze načíst
+err.cant_open=Soubor nelze otevřít
+err.cant_read=Soubor nelze přečíst
+err.arc_no_entry=Soubor nebyl v archivu nalezen
+err.too_large=Soubor je příliš velký
+err.zip_bad=Nejde o čitelný soubor ZIP
+err.zip_password=Soubory ZIP chráněné heslem nejsou podporovány
+err.zip_extract=Soubor se nepodařilo extrahovat ze souboru ZIP (metoda komprese možná není podporována)
+err.rar_password=Soubory RAR chráněné heslem nejsou podporovány
+err.rar_bad=Nejde o čitelný soubor RAR
+err.rar_list=Obsah souboru RAR se nepodařilo přečíst
+err.rar_read=Soubor RAR se nepodařilo přečíst
+err.rar_extract=Soubor se nepodařilo extrahovat ze souboru RAR
+err.builtin_method=Používá metodu komprese, kterou vestavěná funkce nepodporuje
+err.lzh_header=Soubory LZH s tímto formátem hlavičky nejsou podporovány
+err.lzh_bad=Nejde o čitelný soubor LZH
+err.lzh_method=Nepodporovaná metoda komprese: {1}
+err.lzh_extract=Soubor se nepodařilo extrahovat ze souboru LZH (data mohou být poškozená)
+err.folder_open=Složku nelze otevřít: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Složka jazykových souborů. Relativní cesta se počítá od složky spiviewer64.exe („.“ = samotná složka spiviewer64.exe).\nPrázdné: lang (složka lang ve složce spiviewer64.exe).
+ini.language=Jazykový soubor textů zobrazovaných na obrazovce (text v kódování UTF-8 s BOM). Relativní cesta se počítá od složky uvedené v Dir.\nPokud soubor nebude nalezen, použije se japonština zabudovaná v programu. Výchozí: ja_jp.txt\nZměny se projeví při příštím spuštění spiviewer64.
+ini.plugin=Složka zásuvných modulů Susie (*.spi). Upravte ji v textovém editoru.\nPrázdné: složka spiviewer64.exe (relativní cesta se počítá od složky spiviewer64.exe).
+ini.thumbsize=Velikost miniatur v pixelech (delší strana, {1} až {2}, výchozí {3}).\nJde o velikost při měřítku zobrazení Windows 100 % (při 150 % jsou miniatury 1,5krát větší).
+ini.closebuttonsize=Velikost tlačítka pro zavření v oknech obrázků (× vlevo nahoře; šířka = výška v pixelech, {1} až {2}, výchozí {3}).\nHodnota platí pro měřítko zobrazení 100 % ve Windows. Tlačítko se nezobrazí, když je okno méně než dvakrát širší nebo vyšší.\nZobrazení: [View] CloseButton (také v nabídce Nastavení).
+ini.theme=Motiv (0: podle nastavení Windows, 1: světlý, 2: tmavý. Výchozí: 2)
+ini.foldercolor=Barva složek: {1}. Výchozí: Blue
+ini.archivecolor=Barva archivů: {1}. Výchozí: Kraft
+ini.spzcolor=Barva mezipaměti miniatur (.spz): {1}. Výchozí: Teal
+ini.bookmarkcolor=Barva záložek přidaných klávesou M nebo příkazem [Přidat záložku] (později ji lze změnit pravým tlačítkem > [Barva záložky]): {1}. Výchozí: Purple
+ini.otherfiles=Soubory, které nelze číst jako obrázky (Hide: nezobrazovat, Show: zobrazit s ikonou dokumentu. Výchozí: Hide)
+ini.brokenfiles=Poškozené obrázky, které nelze načíst (Hide: odebrat z katalogu, Show: zobrazit s ikonou ×. Výchozí: Hide)
+ini.statusalign=Zarovnání textu ve stavovém řádku (Left, Center nebo Right. Výchozí: Right)
+ini.autorefresh=Automaticky aktualizovat, když se ve složce otevřené v katalogu přidají, odstraní nebo přejmenují soubory (1: ano, 0: ne)
+ini.delayms=Doba čekání po změně před aktualizací (milisekundy, 200 až 10000, výchozí 1000).\nKaždá nová změna čekání spustí znovu, takže během velkého kopírování se nic neaktualizuje, dokud neskončí.
+ini.font=Písmo a velikost textu stromu složek a katalogu (názvy souborů a popisky).\nPrázdné: písmo font.default z jazykového souboru (pokud je také prázdné, standardní písmo Windows).\nNázev písma napište tak, jak je, například Segoe UI, Yu Gothic UI nebo Meiryo\n(doporučují se anglické názvy; pokud název nebude nalezen, použije se standardní písmo).\nVelikost se uvádí v bodech (6 až 72, lze použít desetinná čísla), například 14.
+ini.nowrite=Nikdy nezapisovat mezipaměť miniatur (.spz) (1: nikdy nezapisovat, 0: zapisovat. Výchozí: 0).\nPři hodnotě 1 se žádný soubor .spz nevytváří, neaktualizuje ani znovu nevytváří (neodstraňuje) a ani klávesa F6 ho neuloží.\nJe určeno pro prostředí, kde není povoleno zapisovat soubory do otevřených složek (ani do složek s archivy).\nExistující soubory .spz se dál čtou a používají pro miniatury (beze změn).\nZměny se projeví při příštím spuštění spiviewer64.
+ini.singleinstance=Spouštět současně jen jednu instanci spiviewer64 (1: ano, 0: ne. Výchozí: 1).\nPři hodnotě 1 se při dalším spuštění spiviewer64 soubory otevřou v již běžící instanci.\nPři hodnotě 0 běží každé spuštění jako samostatný spiviewer64.
+ini.memory=Limit paměti pro obrázky (MB). Upravte ho v textovém editoru. 0: bez omezení (minimálně 256).\nPři prvním spuštění byla nastavena nejmenší z hodnot „50 % nainstalované paměti“, „80 % paměti volné v tu chvíli“\na „nainstalovaná paměť − 4 GB“ (minimálně 1024). Nainstalovaná paměť: {1} MB

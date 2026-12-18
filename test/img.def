@@ -1,0 +1,7 @@
+LIBRARY timg.spi
+EXPORTS
+GetPluginInfo=GetPluginInfo@12 @1
+IsSupported=IsSupported@8 @2
+GetPicture=GetPicture@28 @3
+GetPictureInfo=GetPictureInfo@16 @4
+GetPreview=GetPreview@28 @5

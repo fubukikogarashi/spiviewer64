@@ -1,0 +1,273 @@
+﻿; spiviewer64 localization file: Íslenska (Icelandic)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=is
+fmt.thousands=.
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=Studdar skrár
+dlg.filter_all=Allar skrár
+dlg.open_folder=Opna möppu
+err.file_not_found=Skráin fannst ekki:\n{1}
+err.spz_no_archive=Safnskráin fyrir þetta skyndiminni smámynda fannst ekki:\n{1}
+err.explorer=Ekki tókst að opna Skráavafra:\n{1}
+err.plugin_start=Ekki tókst að ræsa viðbæturnar:\n{1}
+
+; ---- settings menu
+menu.pluginlist=&Listi yfir hlaðnar viðbætur
+menu.smooth=&Jafna stækkaðar myndir
+menu.gifsmooth=Jafna einnig &GIF-myndir
+menu.autofit=&Aðlaga myndir sjálfkrafa að glugganum
+menu.smallat100=Halda litlum myndum í &upprunalegri stærð
+menu.prefetch=Hlaða næstu mynd &fyrirfram
+menu.gifanim=&Spila GIF-hreyfimyndir
+menu.keeprotation=Halda snú&ningi fyrir næstu mynd
+menu.reversekeys=&Víxla lyklum fyrir næstu / fyrri mynd
+menu.closebutton=Sýna l&okahnapp (×)
+menu.wheel.zoom=Upp: auka aðdrátt / Niður: minnka aðdrátt / Draga með hjólið niðri: &færa myndina
+menu.wheel.zoommag=Upp: auka aðdrátt / Niður: minnka aðdrátt / Halda niðri: &aðdráttur í 200%
+menu.wheel.page=Upp: fyrri &mynd / Niður: næsta mynd / Halda niðri: aðdráttur í 200%
+menu.wheel.pagerev=Upp: &næsta mynd / Niður: fyrri mynd / Halda niðri: aðdráttur í 200%
+menu.wheel=&Músarhjól í myndaglugga
+menu.catalogtabs=Opna myndasöfn í fl&ipum
+menu.restorecatalogs=Endur&heimta myndasöfn frá síðustu lotu
+menu.windowlist=Sýna gluggalis&ta
+menu.windowlisttopmost=Gluggalisti alltaf &efst
+menu.theme.light=&Ljóst
+menu.theme.dark=&Dökkt
+menu.theme.system=Nota &kerfisstillingu
+menu.theme=&Þema
+menu.sort.name=Raða eftir &heiti\tCtrl+1
+menu.sort.time=Raða eftir &breytingardegi\tCtrl+2
+menu.sort.asc=Hækk&andi\tCtrl+3
+menu.sort.desc=&Lækkandi\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Viðbætur
+plugins.dir=Mappa viðbóta: {1}
+plugins.dir_blank=([Plugin] Dir í spiviewer64.ini er autt, svo mappa spiviewer64.exe er notuð.)
+plugins.dir_missing=(Mappan „{1}“ sem tilgreind er í [Plugin] Dir í spiviewer64.ini fannst ekki, svo mappa spiviewer64.exe er notuð.)
+plugins.how_to_change=Til að breyta henni skaltu breyta [Plugin] Dir í spiviewer64.ini með textaritli (breytingin tekur gildi næst þegar spiviewer64 er ræst).
+plugins.none=Engar viðbætur eru hlaðnar.
+plugins.archive=[Safnskrá] {1}
+plugins.image=[Mynd] {1}
+plugins.wic=Algeng snið á borð við PNG, JPEG, BMP, GIF og TIFF eru birt án viðbóta með myndvinnslunni sem er innbyggð í Windows (WIC).
+unit.mb={1} MB
+mem.used=Minni í notkun: {1}
+mem.detail=(forrit {1} + hýsill viðbóta {2})
+mem.images=   Myndir: {1} af {2}
+mem.images_nolimit=   Myndir: {1} (engin takmörk)
+windows.count=Opnir gluggar: {1} ({2}, {3})
+windows.catalogs.one={1} myndasafn
+windows.catalogs.other={1} myndasöfn
+windows.images.one={1} mynd
+windows.images.other={1} myndir
+about.ini=Stillingaskrá: {1}
+about.lang=Tungumálaskrá: {1}
+about.lang_builtin=Tungumálaskrá: innbyggð (japanska)
+wl.title=Gluggalisti
+
+; ---- catalog window
+cat.unknown_time=Óþekkt
+fmt.date={5}.{4}.{1}
+fmt.time={1}:{2}:{3}
+fmt.am=f.h.
+fmt.pm=e.h.
+fmt.datetime={1} {2}
+unit.bytes.one={1} bæti
+unit.bytes.other={1} bæti
+cat.title_empty={1} - Myndasafn
+cat.tab_empty=Myndasafn
+err.spz_nowrite=Slökkt er á skrifum í skyndiminni smámynda (.spz) í stillingunum.\n([Cache] NoWrite=1 í INI-skránni)
+err.spz_blocked=Ekki er hægt að vista skyndiminni smámynda (.spz) í þessari möppu.\n(Skyndiminni er aldrei vistað í rót drifs, í kerfismöppum á borð við Windows og Program Files eða í földum möppum.)
+err.marks_save=Ekki tókst að vista bókamerkin (ekki er hægt að skrifa í skyndiminni smámynda .spz):\n{1}
+err.no_marks=Engar skrár með bókamerki eru í þessari möppu (safnskrá).
+ask.clear_marks=Fjarlægja öll bókamerki í þessari möppu (safnskrá)?
+err.spz_save=Ekki tókst að vista skyndiminni smámynda:\n{1}
+color.purple=Fjólublár
+color.blue=Ljósblár
+color.teal=Blágrænn
+color.green=Grænn
+color.amber=Rafgulur
+color.red=Rauður
+color.kraft=Maskínupappír
+color.graphite=Grafít
+color.navy=Dökkblár
+color.pink=Bleikur
+color.white=Hvítur
+color.gray=Grár
+status.mark=Með bókamerki
+status.counts={1}    {2}
+status.files.one={1} skrá
+status.files.other={1} skrár
+status.folders.one={1} mappa
+status.folders.other={1} möppur
+status.markfilter=(aðeins með bókamerki)
+status.spz=[Skyndiminni smámynda: {1} KB]
+cat.drop_hint=Slepptu myndum, möppum eða safnskrám hér\neða opnaðu þær í valmyndinni Skrá.
+cat.no_files=Engar skrár til að birta
+cat.load_failed=Ekki tókst að hlaða
+
+; ---- catalog menu bar
+menu.open=&Opna...\tCtrl+O
+menu.openfolder=Opna &möppu...\tCtrl+Shift+O
+menu.newcatalog=&Nýr myndasafnsgluggi\tCtrl+N
+menu.newtab=&Nýr flipi\tCtrl+N
+menu.up=&Upp um eitt stig\tBackspace
+menu.refresh=&Endurnýja\tF5
+menu.close=&Loka\tCtrl+W
+menu.closetab=&Loka flipa\tCtrl+W
+menu.exit=Loka öllu og &hætta
+menu.file=&Skrá
+menu.thumb.xs=Mjög litlar smámyndir
+menu.thumb.s=Litlar smámyndir
+menu.thumb.m=Miðlungsstórar smámyndir
+menu.thumb.l=Stórar smámyndir
+menu.thumb.xl=Mjög stórar smámyndir
+menu.showtree=&Möpputré\tCtrl+T
+menu.statusbar=&Stöðustika
+menu.previewonly=Aðeins myndir með &forskoðun
+menu.makethumbs=Vista smámyndir í sk&yndiminni (.spz)\tF6
+menu.rebuildcache=Endur&gera skyndiminni smámynda
+menu.markclear=Fjarlæg&ja öll bókamerki
+menu.marktoggle=Bæta við / fja&rlægja bókamerki\tM
+menu.markcolor=L&itur bókamerkis
+menu.marknext=&Næsta bókamerki\tB
+menu.markprev=Fyrra bókamer&ki\tShift+B
+menu.markfilter=Aðeins skrár m&eð bókamerki
+menu.view=S&koða
+menu.settings=S&tillingar
+menu.about=&Um spiviewer64
+menu.meminfo_blank=Minni í notkun: -
+menu.wincount_blank=Opnir gluggar: -
+menu.help=&Hjálp
+
+; ---- catalog context menus
+ctx.tree.opentab=Opna í nýjum flipa
+ctx.tree.openwindow=Opna í nýjum glugga
+ctx.tree.collapseothers=Fella saman allar nema núverandi möppu
+ctx.tree.collapseall=Fella saman allar möppur
+ctx.open=Opna\tEnter
+ctx.opentab=Opna í nýjum flipa\tShift+Enter
+ctx.newtab=Opna nýjan flipa\tCtrl+N
+ctx.openwindow=Opna í nýjum myndasafnsglugga\tShift+Enter
+ctx.explorer=Sýna í Skráavafra
+ctx.markoff=Fjarlægja bókamerki\tM
+ctx.markon=Bæta við bókamerki\tM
+ctx.markcolor=Litur bókamerkis
+ctx.up=Upp um eitt stig\tBackspace
+ctx.refresh=Endurnýja\tF5
+ctx.makethumbs=Vista smámyndir í skyndiminni (.spz)\tF6
+ctx.sort=Raða eftir
+
+; ---- image window
+img.loading=Hleður...
+img.rotation=Snúið um {1}°
+img.paused=Í bið
+img.size={1} × {2}
+img.zoom={1}%
+err.no_dib=Ekki nægt minni (ekki er hægt að búa til punktamyndina fyrir birtingu)
+img.load_failed=Ekki tókst að hlaða þessari mynd.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Næsta mynd\t→ / Bilslá
+imgctx.prev=Fyrri mynd\t← / Backspace
+imgctx.first=Fyrsta mynd\tHome
+imgctx.last=Síðasta mynd\tEnd
+imgctx.fit=Laga að glugga\t0
+imgctx.actual=Raunstærð\t1
+imgctx.zoomin=Auka aðdrátt\t+
+imgctx.zoomout=Minnka aðdrátt\t-
+imgctx.fullscreen=Allur skjárinn\tEnter
+imgctx.rotright=Snúa 90° réttsælis
+imgctx.rotleft=Snúa 90° rangsælis
+imgctx.animreplay=Spila GIF-hreyfimynd aftur\tTvísmella
+imgctx.animpause=Gera hlé á GIF-hreyfimynd\tTvísmella
+ctx.marknext=Næsta bókamerki\tB
+ctx.markprev=Fyrra bókamerki\tShift+B
+imgctx.catalog=Opna myndasafn\tC
+imgctx.open=Opna skrá...\tCtrl+O
+imgctx.settings=Stillingar
+imgctx.close=Loka\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=Ekki er hægt að opna skrána
+host.plugin_failed=Viðbótinni tókst ekki að afkóða skrána
+host.no_image_plugin=Engin myndviðbót styður þessa skrá
+host.empty_data=Gögnin eru tóm
+host.no_memory=Minnið er uppurið
+host.bad_path=Slóðin inniheldur stafi sem viðbæturnar ráða ekki við (og ekkert stutt skráarheiti er til sem hægt er að breyta henni í)
+host.arc_failed=Ekki tókst að lesa safnskrána
+host.no_arc_plugin=Engin safnskrárviðbót styður þessa skrá
+host.arc_no_entry=Skráin fannst ekki í safnskránni
+host.arc_extract_failed=Ekki tókst að afþjappa skrána úr safnskránni
+host.no_extract_data=Ekki er hægt að sækja afþjöppuðu gögnin
+
+; ---- plug-in relay
+err.host_crash=Hýsill viðbóta (spihost32.exe) stöðvaðist óvænt.\nViðbót kann að hafa hrunið við vinnslu þessarar skrár. Hýsillinn ræsist sjálfkrafa aftur næst þegar hans er þörf.
+err.host_missing=spihost32.exe fannst ekki (settu skrána í sömu möppu og spiviewer64.exe)
+err.pipe=Ekki er hægt að búa til pípu
+err.host_start=Ekki er hægt að ræsa spihost32.exe
+err.plugin_dir_unset=Engin mappa fyrir viðbætur er tilgreind ([Plugin] Dir í spiviewer64.ini)
+err.host_crash_load=spihost32.exe stöðvaðist meðan viðbæturnar voru hlaðnar (ein þeirra kann að vera gölluð)
+err.no_memory=Ekki nægt minni
+err.bad_size=Ógild gagnastærð
+
+; ---- loading errors
+err.mem_limit=Ekki er hægt að hlaða þessari mynd því minnismörkunum ({1} MB) hefur verið náð.\nLokaðu öðrum myndagluggum eða breyttu [Memory] LimitMB í spiviewer64.ini.
+err.image_broken=Ekki er hægt að hlaða myndinni (skráin er skemmd eða sniðið er ekki stutt)
+err.image=Ekki er hægt að hlaða myndinni
+err.cant_open=Ekki er hægt að opna skrána
+err.cant_read=Ekki er hægt að lesa skrána
+err.arc_no_entry=Skráin fannst ekki í safnskránni
+err.too_large=Skráin er of stór
+err.zip_bad=Þetta er ekki læsileg ZIP-skrá
+err.zip_password=ZIP-skrár sem varðar eru með lykilorði eru ekki studdar
+err.zip_extract=Ekki tókst að afþjappa skrána úr ZIP-skránni (þjöppunaraðferðin er hugsanlega ekki studd)
+err.rar_password=RAR-skrár sem varðar eru með lykilorði eru ekki studdar
+err.rar_bad=Þetta er ekki læsileg RAR-skrá
+err.rar_list=Ekki tókst að lesa innihald RAR-skrárinnar
+err.rar_read=Ekki tókst að lesa RAR-skrána
+err.rar_extract=Ekki tókst að afþjappa skrána úr RAR-skránni
+err.builtin_method=Hún notar þjöppunaraðferð sem innbyggða aðgerðin styður ekki
+err.lzh_header=LZH-skrár með þessu hausasniði eru ekki studdar
+err.lzh_bad=Þetta er ekki læsileg LZH-skrá
+err.lzh_method=Þjöppunaraðferðin er ekki studd: {1}
+err.lzh_extract=Ekki tókst að afþjappa skrána úr LZH-skránni (gögnin kunna að vera skemmd)
+err.folder_open=Ekki er hægt að opna möppuna: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Mappa tungumálaskránna. Afstæð slóð miðast við möppu spiviewer64.exe („.“ = mappa spiviewer64.exe sjálf).\nAutt: lang (mappan lang í möppu spiviewer64.exe).
+ini.language=Tungumálaskrá fyrir textann á skjánum (UTF-8-texti með BOM). Afstæð slóð miðast við möppuna í Dir.\nEf skráin finnst ekki er japanskan sem er innbyggð í forritið notuð. Sjálfgefið: ja_jp.txt\nBreytingar taka gildi næst þegar spiviewer64 er ræst.
+ini.plugin=Mappa Susie-viðbóta (*.spi). Breyttu henni með textaritli.\nAutt: mappa spiviewer64.exe (afstæð slóð miðast við möppu spiviewer64.exe).
+ini.thumbsize=Stærð smámynda í dílum (lengri hliðin, {1} til {2}, sjálfgefið {3}).\nÞetta er stærðin þegar skjákvörðun Windows er 100% (við 150% eru smámyndirnar 1,5 sinnum stærri).
+ini.closebuttonsize=Stærð lokahnapps myndglugga (× efst til vinstri; breidd = hæð í dílum, {1} til {2}, sjálfgefið {3}).\nGildið miðast við 100% skölun í Windows. Hnappurinn er ekki sýndur ef glugginn er minna en tvöfalt breiðari eða hærri.\nHvort hann er sýndur: [View] CloseButton (einnig í Stillingar-valmyndinni).
+ini.theme=Þema (0: nota stillingu Windows, 1: ljóst, 2: dökkt. Sjálfgefið: 2)
+ini.foldercolor=Litur mappa: {1}. Sjálfgefið: Blue
+ini.archivecolor=Litur safnskráa: {1}. Sjálfgefið: Kraft
+ini.spzcolor=Litur skyndiminnis smámynda (.spz): {1}. Sjálfgefið: Teal
+ini.bookmarkcolor=Litur bókamerkja sem bætt er við með M-lyklinum eða [Bæta við bókamerki] (hægt er að breyta honum síðar með hægrismelli > [Litur bókamerkis]): {1}. Sjálfgefið: Purple
+ini.otherfiles=Skrár sem ekki er hægt að lesa sem myndir (Hide: ekki birtar, Show: birtar með skjalatákni. Sjálfgefið: Hide)
+ini.brokenfiles=Skemmdar myndir sem ekki er hægt að hlaða (Hide: fjarlægðar úr myndasafninu, Show: birtar með ×-tákni. Sjálfgefið: Hide)
+ini.statusalign=Jöfnun textans í stöðustikunni (Left, Center eða Right. Sjálfgefið: Right)
+ini.autorefresh=Endurnýja sjálfkrafa þegar skrám er bætt við, þeim eytt eða þær endurnefndar í möppu sem er opin í myndasafni (1: já, 0: nei)
+ini.delayms=Biðtími eftir breytingu áður en endurnýjað er (millisekúndur, 200 til 10000, sjálfgefið 1000).\nHver ný breyting ræsir biðina upp á nýtt, svo meðan á stórri afritun stendur er ekkert endurnýjað fyrr en henni lýkur.
+ini.font=Leturgerð og stærð textans í möpputrénu og myndasafninu (skráarheiti og ábendingar).\nAutt: leturgerðin font.default í tungumálaskránni (ef hún er líka auð, staðalleturgerð Windows).\nSkrifaðu heiti leturgerðarinnar eins og það er, til dæmis Segoe UI, Yu Gothic UI eða Meiryo\n(mælt er með enskum heitum; ef heitið finnst ekki er staðalleturgerðin notuð).\nStærðin er í punktum (6 til 72, aukastafir leyfðir), til dæmis 14.
+ini.nowrite=Aldrei skrifa skyndiminni smámynda (.spz) (1: aldrei skrifa, 0: skrifa. Sjálfgefið: 0).\nMeð 1 er engin .spz-skrá búin til, uppfærð eða endurgerð (eytt) og F6 vistar ekki heldur neina.\nFyrir umhverfi þar sem ekki má skrifa skrár í möppurnar sem eru opnaðar (og möppur safnskráa).\nFyrirliggjandi .spz-skrár eru áfram lesnar og notaðar fyrir smámyndirnar (þeim er ekki breytt).\nBreytingar taka gildi næst þegar spiviewer64 er ræst.
+ini.singleinstance=Keyra aðeins eitt eintak af spiviewer64 í einu (1: já, 0: nei. Sjálfgefið: 1).\nMeð 1 opnast skrárnar í spiviewer64 sem þegar er í gangi þegar spiviewer64 er ræst aftur.\nMeð 0 keyrir hver ræsing sem sérstakt spiviewer64.
+ini.memory=Minnismörk fyrir myndir (MB). Breyttu þeim með textaritli. 0: engin takmörk (minnst 256).\nVið fyrstu ræsingu var minnsta gildið af „50% af uppsettu minni“, „80% af minninu sem var laust þá“\nog „uppsett minni − 4 GB“ (minnst 1024) valið. Uppsett minni: {1} MB

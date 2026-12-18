@@ -1,0 +1,16 @@
+# build output (build.sh)
+/build/
+# release packages (tools/make_release.sh)
+/dist/
+# test data and binaries (test/make_testdata.py, TESTING.txt "3.")
+/test/data/
+/test/*.exe
+/test/*.pdb
+/test/*.ini
+/test/lang/
+/test/sec_test/
+# local settings and caches created while trying the viewer
+*.spz
+*.spz.tmp
+spiviewer64.ini
+__pycache__/

@@ -1,0 +1,7 @@
+LIBRARY tarc.spi
+EXPORTS
+GetPluginInfo=GetPluginInfo@12 @1
+IsSupported=IsSupported@8 @2
+GetArchiveInfo=GetArchiveInfo@16 @3
+GetFileInfo=GetFileInfo@20 @4
+GetFile=GetFile@24 @5

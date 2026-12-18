@@ -1,0 +1,268 @@
+﻿; spiviewer64 localization file: Türkçe (Turkish)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=tr
+fmt.thousands=.
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=Desteklenen dosyalar
+dlg.filter_all=Tüm dosyalar
+dlg.open_folder=Klasör aç
+err.file_not_found=Dosya bulunamadı:\n{1}
+err.spz_no_archive=Bu küçük resim önbelleğinin arşivi bulunamadı:\n{1}
+err.explorer=Dosya Gezgini açılamadı:\n{1}
+err.plugin_start=Eklentiler başlatılamadı:\n{1}
+
+; ---- settings menu
+menu.pluginlist=Yüklenen eklentilerin &listesi
+menu.smooth=Büyütülen resimleri &yumuşat
+menu.gifsmooth=&GIF resimlerini de yumuşat
+menu.autofit=Resimleri pencereye &otomatik sığdır
+menu.smallat100=Küçük resimleri &özgün boyutunda tut
+menu.prefetch=Sonraki resmi ö&nceden yükle
+menu.gifanim=GIF animasyonlarını oyn&at
+menu.keeprotation=Sonraki resimde &döndürmeyi koru
+menu.reversekeys=Sonraki / önceki resim tuşlarını te&rs çevir
+menu.closebutton=Ka&patma düğmesini (×) göster
+menu.wheel.zoom=Yukarı: yakınlaştır / Aşağı: uzaklaştır / Tekerlek basılıyken sürükle: resmi &taşı
+menu.wheel.zoommag=Yukarı: yakınlaştır / Aşağı: uzaklaştır / Basılı tut: %200 &yakınlaştır
+menu.wheel.page=Yukarı: ö&nceki resim / Aşağı: sonraki resim / Basılı tut: %200 yakınlaştır
+menu.wheel.pagerev=Yukarı: &sonraki resim / Aşağı: önceki resim / Basılı tut: %200 yakınlaştır
+menu.wheel=Resim penceresinde fare &tekerleği
+menu.catalogtabs=Katalogları &sekmelerde aç
+menu.restorecatalogs=Son oturumun &kataloglarını geri yükle
+menu.windowlist=Pen&cere listesini göster
+menu.windowlisttopmost=Pencere listesi her zaman &üstte
+menu.theme.light=&Açık
+menu.theme.dark=&Koyu
+menu.theme.system=&Sistem ayarını kullan
+menu.theme=T&ema
+menu.sort.name=&Ada göre sırala\tCtrl+1
+menu.sort.time=&Değiştirme tarihine göre sırala\tCtrl+2
+menu.sort.asc=Ar&tan\tCtrl+3
+menu.sort.desc=A&zalan\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Eklentiler
+plugins.dir=Eklenti klasörü: {1}
+plugins.dir_blank=(spiviewer64.ini dosyasındaki [Plugin] Dir boş olduğundan spiviewer64.exe'nin klasörü kullanılıyor.)
+plugins.dir_missing=(spiviewer64.ini dosyasındaki [Plugin] Dir değerinde belirtilen "{1}" klasörü bulunamadığından spiviewer64.exe'nin klasörü kullanılıyor.)
+plugins.how_to_change=Değiştirmek için spiviewer64.ini dosyasındaki [Plugin] Dir değerini bir metin düzenleyiciyle düzenleyin (değişiklik spiviewer64 bir sonraki başlatılışında geçerli olur).
+plugins.none=Yüklü eklenti yok.
+plugins.archive=[Arşiv] {1}
+plugins.image=[Resim] {1}
+plugins.wic=PNG, JPEG, BMP, GIF ve TIFF gibi yaygın biçimler, eklenti kullanılmadan Windows'un yerleşik görüntü bileşeniyle (WIC) gösterilir.
+unit.mb={1} MB
+mem.used=Kullanılan bellek: {1}
+mem.detail=(program {1} + eklenti yardımcısı {2})
+mem.images=   Resimler: {1} / {2}
+mem.images_nolimit=   Resimler: {1} (sınırsız)
+windows.count=Açık pencereler: {1} ({2}, {3})
+windows.catalogs={1} katalog
+windows.images={1} resim
+about.ini=Ayar dosyası: {1}
+about.lang=Dil dosyası: {1}
+about.lang_builtin=Dil dosyası: yerleşik (Japonca)
+wl.title=Pencere listesi
+
+; ---- catalog window
+cat.unknown_time=Bilinmiyor
+fmt.date={3}.{2}.{1}
+fmt.time={1}:{2}:{3}
+fmt.am=ÖÖ
+fmt.pm=ÖS
+fmt.datetime={1} {2}
+unit.bytes={1} bayt
+cat.title_empty={1} - Katalog
+cat.tab_empty=Katalog
+err.spz_nowrite=Küçük resim önbelleklerinin (.spz) yazılması ayarlarda kapatılmış.\n(INI dosyasında [Cache] NoWrite=1)
+err.spz_blocked=Bu klasöre küçük resim önbelleği (.spz) kaydedilemez.\n(Önbellek hiçbir zaman bir sürücünün kök dizinine, Windows ve Program Files gibi sistem klasörlerine veya gizli klasörlere kaydedilmez.)
+err.marks_save=Yer işaretleri kaydedilemedi (küçük resim önbelleğine [.spz] yazılamıyor):\n{1}
+err.no_marks=Bu klasörde (arşivde) yer işaretli dosya yok.
+ask.clear_marks=Bu klasördeki (arşivdeki) tüm yer işaretleri kaldırılsın mı?
+err.spz_save=Küçük resim önbelleği kaydedilemedi:\n{1}
+color.purple=Mor
+color.blue=Açık mavi
+color.teal=Camgöbeği
+color.green=Yeşil
+color.amber=Kehribar
+color.red=Kırmızı
+color.kraft=Kraft kâğıdı
+color.graphite=Grafit
+color.navy=Lacivert
+color.pink=Pembe
+color.white=Beyaz
+color.gray=Gri
+status.mark=Yer işaretli
+status.counts={1}    {2}
+status.files={1} dosya
+status.folders={1} klasör
+status.markfilter=(yalnızca yer işaretliler)
+status.spz=[Küçük resim önbelleği: {1} KB]
+cat.drop_hint=Resimleri, klasörleri veya arşivleri buraya bırakın\nya da Dosya menüsünden açın.
+cat.no_files=Gösterilecek dosya yok
+cat.load_failed=Yüklenemedi
+
+; ---- catalog menu bar
+menu.open=&Aç...\tCtrl+O
+menu.openfolder=&Klasör aç...\tCtrl+Shift+O
+menu.newcatalog=&Yeni katalog penceresi\tCtrl+N
+menu.newtab=&Yeni sekme\tCtrl+N
+menu.up=Bir &üst düzey\tBackspace
+menu.refresh=Yeni&le\tF5
+menu.close=Ka&pat\tCtrl+W
+menu.closetab=Sekmeyi ka&pat\tCtrl+W
+menu.exit=Tümünü kapat ve &çık
+menu.file=&Dosya
+menu.thumb.xs=Küçük resimler: çok küçük
+menu.thumb.s=Küçük resimler: küçük
+menu.thumb.m=Küçük resimler: orta
+menu.thumb.l=Küçük resimler: büyük
+menu.thumb.xl=Küçük resimler: çok büyük
+menu.showtree=&Klasör ağacı\tCtrl+T
+menu.statusbar=Durum çu&buğu
+menu.previewonly=Yalnızca ö&nizlenebilen resimler
+menu.makethumbs=Küçük &resimleri önbelleğe kaydet (.spz)\tF6
+menu.rebuildcache=Küçük resim önbelleğini yeniden &oluştur
+menu.markclear=T&üm yer işaretlerini kaldır
+menu.marktoggle=Yer işareti &ekle/kaldır\tM
+menu.markcolor=Yer işareti ren&gi
+menu.marknext=&Sonraki yer işareti\tB
+menu.markprev=Öncek&i yer işareti\tShift+B
+menu.markfilter=Yalnızca yer işaretli dos&yalar
+menu.view=&Görünüm
+menu.settings=&Ayarlar
+menu.about=spiviewer64 &hakkında
+menu.meminfo_blank=Kullanılan bellek: -
+menu.wincount_blank=Açık pencereler: -
+menu.help=&Yardım
+
+; ---- catalog context menus
+ctx.tree.opentab=Yeni sekmede aç
+ctx.tree.openwindow=Yeni pencerede aç
+ctx.tree.collapseothers=Geçerli klasör dışındakilerin tümünü daralt
+ctx.tree.collapseall=Tüm klasörleri daralt
+ctx.open=Aç\tEnter
+ctx.opentab=Yeni sekmede aç\tShift+Enter
+ctx.newtab=Yeni sekme aç\tCtrl+N
+ctx.openwindow=Yeni katalog penceresinde aç\tShift+Enter
+ctx.explorer=Dosya Gezgini'nde göster
+ctx.markoff=Yer işaretini kaldır\tM
+ctx.markon=Yer işareti ekle\tM
+ctx.markcolor=Yer işareti rengi
+ctx.up=Bir üst düzey\tBackspace
+ctx.refresh=Yenile\tF5
+ctx.makethumbs=Küçük resimleri önbelleğe kaydet (.spz)\tF6
+ctx.sort=Sıralama ölçütü
+
+; ---- image window
+img.loading=Yükleniyor...
+img.rotation={1}° döndürüldü
+img.paused=Duraklatıldı
+img.size={1} × {2}
+img.zoom=%{1}
+err.no_dib=Yetersiz bellek (görüntüleme için bit eşlem oluşturulamıyor)
+img.load_failed=Bu resim yüklenemedi.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Sonraki resim\t→ / Ara çubuğu
+imgctx.prev=Önceki resim\t← / Backspace
+imgctx.first=İlk resim\tHome
+imgctx.last=Son resim\tEnd
+imgctx.fit=Pencereye sığdır\t0
+imgctx.actual=Gerçek boyut\t1
+imgctx.zoomin=Yakınlaştır\t+
+imgctx.zoomout=Uzaklaştır\t-
+imgctx.fullscreen=Tam ekran\tEnter
+imgctx.rotright=Saat yönünde 90° döndür
+imgctx.rotleft=Saat yönünün tersine 90° döndür
+imgctx.animreplay=GIF animasyonunu yeniden oynat\tÇift tıklama
+imgctx.animpause=GIF animasyonunu duraklat\tÇift tıklama
+ctx.marknext=Sonraki yer işareti\tB
+ctx.markprev=Önceki yer işareti\tShift+B
+imgctx.catalog=Kataloğu aç\tC
+imgctx.open=Dosya aç...\tCtrl+O
+imgctx.settings=Ayarlar
+imgctx.close=Kapat\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=Dosya açılamıyor
+host.plugin_failed=Eklenti dosyanın kodunu çözemedi
+host.no_image_plugin=Bu dosyayı destekleyen bir resim eklentisi yok
+host.empty_data=Veriler boş
+host.no_memory=Bellek yetersiz
+host.bad_path=Yol, eklentilerin işleyemediği karakterler içeriyor (ve dönüştürülebileceği kısa bir dosya adı yok)
+host.arc_failed=Arşiv okunamadı
+host.no_arc_plugin=Bu dosyayı destekleyen bir arşiv eklentisi yok
+host.arc_no_entry=Dosya arşivde bulunamadı
+host.arc_extract_failed=Dosya arşivden çıkarılamadı
+host.no_extract_data=Çıkarılan veriler alınamıyor
+
+; ---- plug-in relay
+err.host_crash=Eklenti yardımcı programı (spihost32.exe) beklenmedik şekilde kapandı.\nBu dosya işlenirken bir eklenti çökmüş olabilir. Bir sonraki ihtiyaç duyulduğunda otomatik olarak yeniden başlatılır.
+err.host_missing=spihost32.exe bulunamadı (spiviewer64.exe ile aynı klasöre koyun)
+err.pipe=Kanal oluşturulamıyor
+err.host_start=spihost32.exe başlatılamıyor
+err.plugin_dir_unset=Eklenti klasörü ayarlanmamış (spiviewer64.ini dosyasında [Plugin] Dir)
+err.host_crash_load=Eklentiler yüklenirken spihost32.exe kapandı (eklentilerden biri hatalı olabilir)
+err.no_memory=Yetersiz bellek
+err.bad_size=Geçersiz veri boyutu
+
+; ---- loading errors
+err.mem_limit=Bellek sınırına ({1} MB) ulaşıldığından bu resim yüklenemiyor.\nDiğer resim pencerelerini kapatın veya spiviewer64.ini dosyasındaki [Memory] LimitMB değerini değiştirin.
+err.image_broken=Resim yüklenemiyor (dosya bozuk veya biçimi desteklenmiyor)
+err.image=Resim yüklenemiyor
+err.cant_open=Dosya açılamıyor
+err.cant_read=Dosya okunamıyor
+err.arc_no_entry=Dosya arşivde bulunamadı
+err.too_large=Dosya çok büyük
+err.zip_bad=Bu, okunabilir bir ZIP dosyası değil
+err.zip_password=Parola korumalı ZIP dosyaları desteklenmiyor
+err.zip_extract=Dosya ZIP'ten çıkarılamadı (sıkıştırma yöntemi desteklenmiyor olabilir)
+err.rar_password=Parola korumalı RAR dosyaları desteklenmiyor
+err.rar_bad=Bu, okunabilir bir RAR dosyası değil
+err.rar_list=RAR dosyasının içeriği okunamadı
+err.rar_read=RAR dosyası okunamadı
+err.rar_extract=Dosya RAR'dan çıkarılamadı
+err.builtin_method=Yerleşik işlevin desteklemediği bir sıkıştırma yöntemi kullanıyor
+err.lzh_header=Bu üst bilgi biçimindeki LZH dosyaları desteklenmiyor
+err.lzh_bad=Bu, okunabilir bir LZH dosyası değil
+err.lzh_method=Desteklenmeyen sıkıştırma yöntemi: {1}
+err.lzh_extract=Dosya LZH'den çıkarılamadı (veriler bozuk olabilir)
+err.folder_open=Klasör açılamıyor: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Dil dosyalarının bulunduğu klasör. Göreli yol, spiviewer64.exe'nin klasörüne göredir ("." = spiviewer64.exe'nin kendi klasörü).\nBoş: lang (spiviewer64.exe'nin klasöründeki lang klasörü).
+ini.language=Ekranda gösterilen metinlerin dil dosyası (BOM içeren UTF-8 metin). Göreli yol, Dir klasörüne göredir.\nDosya bulunamazsa programa yerleşik Japonca kullanılır. Varsayılan: ja_jp.txt\nDeğişiklikler spiviewer64 bir sonraki başlatılışında geçerli olur.
+ini.plugin=Susie eklentilerinin (*.spi) bulunduğu klasör. Bir metin düzenleyiciyle düzenleyin.\nBoş: spiviewer64.exe'nin klasörü (göreli yol, spiviewer64.exe'nin klasörüne göredir).
+ini.thumbsize=Küçük resimlerin piksel cinsinden boyutu (uzun kenar, {1} ile {2} arası, varsayılan {3}).\nBu, Windows'ta ekran ölçeklendirmesi %100 iken geçerli boyuttur (%150'de küçük resimler 1,5 kat büyük görünür).
+ini.closebuttonsize=Resim pencerelerindeki kapatma düğmesinin boyutu (sol üstteki ×; genişlik = yükseklik piksel olarak, {1}–{2}, varsayılan {3}).\nDeğer, Windows’ta %100 ölçeklendirme içindir. Pencere bunun iki katından dar veya alçaksa gösterilmez.\nGösterilip gösterilmeyeceği: [View] CloseButton (Ayarlar menüsünde de).
+ini.theme=Tema (0: Windows ayarını kullan, 1: açık, 2: koyu. Varsayılan: 2)
+ini.foldercolor=Klasör rengi: {1}. Varsayılan: Blue
+ini.archivecolor=Arşiv rengi: {1}. Varsayılan: Kraft
+ini.spzcolor=Küçük resim önbelleğinin (.spz) rengi: {1}. Varsayılan: Teal
+ini.bookmarkcolor=M tuşuyla veya [Yer işareti ekle] komutuyla eklenen yer işaretlerinin rengi (daha sonra sağ tıklama > [Yer işareti rengi] ile de değiştirilebilir): {1}. Varsayılan: Purple
+ini.otherfiles=Resim olarak okunamayan dosyalar (Hide: gösterilmez, Show: belge simgesiyle gösterilir. Varsayılan: Hide)
+ini.brokenfiles=Yüklenemeyen bozuk resimler (Hide: katalogdan çıkarılır, Show: × simgesiyle gösterilir. Varsayılan: Hide)
+ini.statusalign=Durum çubuğundaki metnin hizalaması (Left, Center veya Right. Varsayılan: Right)
+ini.autorefresh=Bir katalogda açık olan klasörde dosya eklendiğinde, silindiğinde veya yeniden adlandırıldığında otomatik olarak yenile (1: evet, 0: hayır)
+ini.delayms=Bir değişiklikten sonra yenilemeden önceki bekleme süresi (milisaniye, 200 ile 10000 arası, varsayılan 1000).\nHer yeni değişiklik beklemeyi yeniden başlatır; bu yüzden büyük bir kopyalama sırasında kopyalama bitene kadar hiçbir şey yenilenmez.
+ini.font=Klasör ağacı ve katalog metninin (dosya adları ve araç ipuçları) yazı tipi ve boyutu.\nBoş: dil dosyasındaki font.default yazı tipi (o da boşsa Windows'un standart yazı tipi).\nYazı tipinin adını olduğu gibi yazın, örneğin Segoe UI, Yu Gothic UI veya Meiryo\n(İngilizce adlar önerilir; bulunamayan bir ad standart yazı tipine döner).\nBoyut punto cinsindendir (6 ile 72 arası, ondalıklı olabilir), örneğin 14.
+ini.nowrite=Küçük resim önbelleklerini (.spz) asla yazma (1: asla yazma, 0: yaz. Varsayılan: 0).\n1 olduğunda hiçbir .spz dosyası oluşturulmaz, güncellenmez veya yeniden oluşturulmaz (silinmez); F6 da kaydetmez.\nAçılan klasörlere (ve arşivlerin bulunduğu klasörlere) dosya yazılmasına izin verilmeyen ortamlar içindir.\nMevcut .spz dosyaları okunmaya ve küçük resimler için kullanılmaya devam eder (değiştirilmez).\nDeğişiklikler spiviewer64 bir sonraki başlatılışında geçerli olur.
+ini.singleinstance=Aynı anda yalnızca bir spiviewer64 çalıştır (1: evet, 0: hayır. Varsayılan: 1).\n1 olduğunda, spiviewer64 çalışırken yeniden başlatılırsa dosyalar zaten çalışan spiviewer64'te açılır.\n0 olduğunda her başlatma ayrı bir spiviewer64 olarak çalışır.
+ini.memory=Resimler için bellek sınırı (MB). Bir metin düzenleyiciyle düzenleyin. 0: sınırsız (en az 256).\nİlk başlatmada "yüklü belleğin %50'si", "o anki boş belleğin %80'i"\nve "yüklü bellek - 4 GB" değerlerinden en küçüğü (en az 1024) ayarlandı. Yüklü bellek: {1} MB

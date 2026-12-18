@@ -1,0 +1,288 @@
+﻿; spiviewer64 localization file: Gaeilge (Irish)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=ga
+fmt.thousands=,
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=Comhaid a dtacaítear leo
+dlg.filter_all=Gach comhad
+dlg.open_folder=Oscail fillteán
+err.file_not_found=Níor aimsíodh an comhad:\n{1}
+err.spz_no_archive=Níor aimsíodh an chartlann a bhaineann leis an taisce mionsamhlacha seo:\n{1}
+err.explorer=Níorbh fhéidir Taiscéalaí Comhad a oscailt:\n{1}
+err.plugin_start=Níorbh fhéidir na breiseáin a thosú:\n{1}
+
+; ---- settings menu
+menu.pluginlist=&Liosta na mbreiseán lódáilte
+menu.smooth=&Réidhigh íomhánna méadaithe
+menu.gifsmooth=Réidhigh íomhánna &GIF freisin
+menu.autofit=Oiriúnaigh íomhánna don fhuinneog go &huathoibríoch
+menu.smallat100=&Coinnigh íomhánna beaga ina mbunmhéid
+menu.prefetch=Réamhló&dáil an chéad íomhá eile
+menu.gifanim=&Seinn beochana GIF
+menu.keeprotation=Coinnigh an rothl&ú don chéad íomhá eile
+menu.reversekeys=A&isiompaigh na heochracha ar aghaidh / siar
+menu.closebutton=Taispeái&n an cnaipe dúnta (×)
+menu.wheel.zoom=Suas: zúmáil isteach / Síos: zúmáil amach / Tarraing agus an roth brúite: &bog an íomhá
+menu.wheel.zoommag=Suas: zúmáil isteach / Síos: zúmáil amach / Coinnigh brúite: &zúmáil go 200%
+menu.wheel.page=Suas: an íomhá &roimhe seo / Síos: an chéad íomhá eile / Coinnigh brúite: zúmáil go 200%
+menu.wheel.pagerev=Suas: an chéad íomhá &eile / Síos: an íomhá roimhe seo / Coinnigh brúite: zúmáil go 200%
+menu.wheel=Roth na luiche san fhuinneog í&omhá
+menu.catalogtabs=Oscail catalóga i gcluais&íní
+menu.restorecatalogs=Athchóirigh catalóga an &tseisiúin dheireanaigh
+menu.windowlist=Taispeáin liosta na &bhfuinneog
+menu.windowlisttopmost=Liosta na bhfuinn&eog i gcónaí ar barr
+menu.theme.light=&Geal
+menu.theme.dark=&Dorcha
+menu.theme.system=Úsáid socrú an &chórais
+menu.theme=Téam&a
+menu.sort.name=Sórtáil de réir &ainm\tCtrl+1
+menu.sort.time=Sórtáil de réir dáta &modhnaithe\tCtrl+2
+menu.sort.asc=In ord ardai&theach\tCtrl+3
+menu.sort.desc=In ord íslit&heach\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Breiseáin
+plugins.dir=Fillteán na mbreiseán: {1}
+plugins.dir_blank=(Tá [Plugin] Dir folamh in spiviewer64.ini, mar sin úsáidtear fillteán spiviewer64.exe.)
+plugins.dir_missing=(Níor aimsíodh an fillteán "{1}" atá socraithe in [Plugin] Dir in spiviewer64.ini, mar sin úsáidtear fillteán spiviewer64.exe.)
+plugins.how_to_change=Chun é a athrú, cuir [Plugin] Dir in spiviewer64.ini in eagar le heagarthóir téacs (tiocfaidh an t-athrú i bhfeidhm an chéad uair eile a thosófar spiviewer64).
+plugins.none=Níl aon bhreiseán lódáilte.
+plugins.archive=[Cartlann] {1}
+plugins.image=[Íomhá] {1}
+plugins.wic=Taispeántar formáidí coitianta ar nós PNG, JPEG, BMP, GIF agus TIFF gan bhreiseáin, le gné íomhánna Windows féin (WIC).
+unit.mb={1} MB
+mem.used=Cuimhne in úsáid: {1}
+mem.detail=(ríomhchlár {1} + óstach na mbreiseán {2})
+mem.images=   Íomhánna: {1} as {2}
+mem.images_nolimit=   Íomhánna: {1} (gan teorainn)
+windows.count=Fuinneoga oscailte: {1} ({2}, {3})
+windows.catalogs.one={1} chatalóg
+windows.catalogs.two={1} chatalóg
+windows.catalogs.few={1} chatalóg
+windows.catalogs.many={1} gcatalóg
+windows.catalogs.other={1} catalóg
+windows.images.one={1} íomhá
+windows.images.two={1} íomhá
+windows.images.few={1} íomhá
+windows.images.many={1} n-íomhá
+windows.images.other={1} íomhá
+about.ini=Comhad socruithe: {1}
+about.lang=Comhad teanga: {1}
+about.lang_builtin=Comhad teanga: ionsuite (Seapáinis)
+wl.title=Liosta fuinneog
+
+; ---- catalog window
+cat.unknown_time=Anaithnid
+fmt.date={3}/{2}/{1}
+fmt.time={1}:{2}:{3}
+fmt.am=r.n.
+fmt.pm=i.n.
+fmt.datetime={1} {2}
+unit.bytes.one={1} bheart
+unit.bytes.two={1} bheart
+unit.bytes.few={1} bheart
+unit.bytes.many={1} mbeart
+unit.bytes.other={1} beart
+cat.title_empty={1} - Catalóg
+cat.tab_empty=Catalóg
+err.spz_nowrite=Tá scríobh na dtaiscí mionsamhlacha (.spz) múchta sna socruithe.\n([Cache] NoWrite=1 sa chomhad INI)
+err.spz_blocked=Ní féidir taisce mionsamhlacha (.spz) a shábháil san fhillteán seo.\n(Ní shábháiltear taisce riamh i bhfréamh tiomántáin, i bhfillteáin chórais ar nós Windows agus Program Files, ná i bhfillteáin fholaithe.)
+err.marks_save=Níorbh fhéidir na leabharmharcanna a shábháil (ní féidir scríobh chuig an taisce mionsamhlacha .spz):\n{1}
+err.no_marks=Níl aon chomhad le leabharmharc san fhillteán (sa chartlann) seo.
+ask.clear_marks=An bhfuil fonn ort gach leabharmharc san fhillteán (sa chartlann) seo a bhaint?
+err.spz_save=Níorbh fhéidir an taisce mionsamhlacha a shábháil:\n{1}
+color.purple=Corcra
+color.blue=Bánghorm
+color.teal=Glasghorm
+color.green=Glas
+color.amber=Ómra
+color.red=Dearg
+color.kraft=Páipéar kraft
+color.graphite=Graifít
+color.navy=Dúghorm
+color.pink=Bándearg
+color.white=Bán
+color.gray=Liath
+status.mark=Le leabharmharc
+status.counts={1}    {2}
+status.files.one={1} chomhad
+status.files.two={1} chomhad
+status.files.few={1} chomhad
+status.files.many={1} gcomhad
+status.files.other={1} comhad
+status.folders.one={1} fhillteán
+status.folders.two={1} fhillteán
+status.folders.few={1} fhillteán
+status.folders.many={1} bhfillteán
+status.folders.other={1} fillteán
+status.markfilter=(iad siúd le leabharmharc amháin)
+status.spz=[Taisce mionsamhlacha: {1} KB]
+cat.drop_hint=Scaoil íomhánna, fillteáin nó cartlanna anseo,\nnó oscail iad ón roghchlár Comhad.
+cat.no_files=Níl aon chomhad le taispeáint
+cat.load_failed=Theip ar lódáil
+
+; ---- catalog menu bar
+menu.open=&Oscail...\tCtrl+O
+menu.openfolder=Oscail &fillteán...\tCtrl+Shift+O
+menu.newcatalog=Fuinneog chatalóige &nua\tCtrl+N
+menu.newtab=Cluaisín &nua\tCtrl+N
+menu.up=&Suas leibhéal amháin\tBackspace
+menu.refresh=&Athnuaigh\tF5
+menu.close=&Dún\tCtrl+W
+menu.closetab=&Dún an cluaisín\tCtrl+W
+menu.exit=Dún gach rud agus scoi&r
+menu.file=&Comhad
+menu.thumb.xs=Mionsamhlacha an-bheaga
+menu.thumb.s=Mionsamhlacha beaga
+menu.thumb.m=Mionsamhlacha meánmhéide
+menu.thumb.l=Mionsamhlacha móra
+menu.thumb.xl=Mionsamhlacha an-mhóra
+menu.showtree=&Crann fillteán\tCtrl+T
+menu.statusbar=Barra &stádais
+menu.previewonly=Íomhánna le &réamhamharc amháin
+menu.makethumbs=Sábháil mionsamh&lacha sa taisce (.spz)\tF6
+menu.rebuildcache=Ató&g taisce na mionsamhlacha
+menu.markclear=&Bain gach leabharmharc
+menu.marktoggle=Cu&ir leabharmharc leis / bain é\tM
+menu.markcolor=&Dath an leabharmhairc
+menu.marknext=An chéad leabharmharc &eile\tB
+menu.markprev=An leabharmharc r&oimhe seo\tShift+B
+menu.markfilter=Comhaid le leabharmharc amhái&n
+menu.view=&Amharc
+menu.settings=&Socruithe
+menu.about=&Maidir le spiviewer64
+menu.meminfo_blank=Cuimhne in úsáid: -
+menu.wincount_blank=Fuinneoga oscailte: -
+menu.help=Ca&bhair
+
+; ---- catalog context menus
+ctx.tree.opentab=Oscail i gcluaisín nua
+ctx.tree.openwindow=Oscail i bhfuinneog nua
+ctx.tree.collapseothers=Laghdaigh gach fillteán seachas an ceann reatha
+ctx.tree.collapseall=Laghdaigh gach fillteán
+ctx.open=Oscail\tEnter
+ctx.opentab=Oscail i gcluaisín nua\tShift+Enter
+ctx.newtab=Oscail cluaisín nua\tCtrl+N
+ctx.openwindow=Oscail i bhfuinneog chatalóige nua\tShift+Enter
+ctx.explorer=Taispeáin i dTaiscéalaí Comhad
+ctx.markoff=Bain an leabharmharc\tM
+ctx.markon=Cuir leabharmharc leis\tM
+ctx.markcolor=Dath an leabharmhairc
+ctx.up=Suas leibhéal amháin\tBackspace
+ctx.refresh=Athnuaigh\tF5
+ctx.makethumbs=Sábháil mionsamhlacha sa taisce (.spz)\tF6
+ctx.sort=Sórtáil de réir
+
+; ---- image window
+img.loading=Á lódáil...
+img.rotation=Rothlaithe {1}°
+img.paused=Ar sos
+img.size={1} × {2}
+img.zoom={1}%
+err.no_dib=Níl dóthain cuimhne ann (ní féidir an mapa giotán taispeána a chruthú)
+img.load_failed=Níorbh fhéidir an íomhá seo a lódáil.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=An chéad íomhá eile\t→ / Space
+imgctx.prev=An íomhá roimhe seo\t← / Backspace
+imgctx.first=An chéad íomhá\tHome
+imgctx.last=An íomhá dheireanach\tEnd
+imgctx.fit=Oiriúnaigh don fhuinneog\t0
+imgctx.actual=Fíormhéid\t1
+imgctx.zoomin=Zúmáil isteach\t+
+imgctx.zoomout=Zúmáil amach\t-
+imgctx.fullscreen=Lánscáileán\tEnter
+imgctx.rotright=Rothlaigh 90° deiseal
+imgctx.rotleft=Rothlaigh 90° tuathal
+imgctx.animreplay=Seinn an bheochan GIF arís\tDéchliceáil
+imgctx.animpause=Cuir an bheochan GIF ar sos\tDéchliceáil
+ctx.marknext=An chéad leabharmharc eile\tB
+ctx.markprev=An leabharmharc roimhe seo\tShift+B
+imgctx.catalog=Oscail an chatalóg\tC
+imgctx.open=Oscail comhad...\tCtrl+O
+imgctx.settings=Socruithe
+imgctx.close=Dún\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=Ní féidir an comhad a oscailt
+host.plugin_failed=Níorbh fhéidir leis an mbreiseán an comhad a dhíchódú
+host.no_image_plugin=Níl aon bhreiseán íomhá a thacaíonn leis an gcomhad seo
+host.empty_data=Tá na sonraí folamh
+host.no_memory=Níl cuimhne ar bith fágtha
+host.bad_path=Tá carachtair sa chonair nach féidir leis na breiseáin a láimhseáil (agus níl aon ghearrainm comhaid ar fáil chun í a thiontú)
+host.arc_failed=Níorbh fhéidir an chartlann a léamh
+host.no_arc_plugin=Níl aon bhreiseán cartlainne a thacaíonn leis an gcomhad seo
+host.arc_no_entry=Níor aimsíodh an comhad sa chartlann
+host.arc_extract_failed=Níorbh fhéidir an comhad a bhaint as an gcartlann
+host.no_extract_data=Ní féidir na sonraí a baineadh amach a fháil
+
+; ---- plug-in relay
+err.host_crash=Stop óstach na mbreiseán (spihost32.exe) gan choinne.\nB'fhéidir gur thuairteáil breiseán agus an comhad seo á phróiseáil. Atosóidh sé go huathoibríoch an chéad uair eile a mbeidh gá leis.
+err.host_missing=Níor aimsíodh spihost32.exe (cuir é san fhillteán céanna le spiviewer64.exe)
+err.pipe=Ní féidir píopa a chruthú
+err.host_start=Ní féidir spihost32.exe a thosú
+err.plugin_dir_unset=Níl aon fhillteán breiseán socraithe ([Plugin] Dir in spiviewer64.ini)
+err.host_crash_load=Stop spihost32.exe agus na breiseáin á lódáil (b'fhéidir go bhfuil ceann acu lochtach)
+err.no_memory=Níl dóthain cuimhne ann
+err.bad_size=Méid sonraí neamhbhailí
+
+; ---- loading errors
+err.mem_limit=Ní féidir an íomhá seo a lódáil mar gur sroicheadh an teorainn chuimhne ({1} MB).\nDún fuinneoga íomhá eile, nó athraigh [Memory] LimitMB in spiviewer64.ini.
+err.image_broken=Ní féidir an íomhá a lódáil (tá an comhad truaillithe nó ní thacaítear lena fhormáid)
+err.image=Ní féidir an íomhá a lódáil
+err.cant_open=Ní féidir an comhad a oscailt
+err.cant_read=Ní féidir an comhad a léamh
+err.arc_no_entry=Níor aimsíodh an comhad sa chartlann
+err.too_large=Tá an comhad rómhór
+err.zip_bad=Ní comhad ZIP inléite é seo
+err.zip_password=Ní thacaítear le comhaid ZIP atá cosanta le pasfhocal
+err.zip_extract=Níorbh fhéidir an comhad a bhaint as an gcomhad ZIP (b'fhéidir nach dtacaítear leis an modh comhbhrúite)
+err.rar_password=Ní thacaítear le comhaid RAR atá cosanta le pasfhocal
+err.rar_bad=Ní comhad RAR inléite é seo
+err.rar_list=Níorbh fhéidir ábhar an chomhaid RAR a léamh
+err.rar_read=Níorbh fhéidir an comhad RAR a léamh
+err.rar_extract=Níorbh fhéidir an comhad a bhaint as an gcomhad RAR
+err.builtin_method=Úsáideann sé modh comhbhrúite nach dtacaíonn an ghné ionsuite leis
+err.lzh_header=Ní thacaítear le comhaid LZH a bhfuil an formáid ceanntáisc seo acu
+err.lzh_bad=Ní comhad LZH inléite é seo
+err.lzh_method=Modh comhbhrúite nach dtacaítear leis: {1}
+err.lzh_extract=Níorbh fhéidir an comhad a bhaint as an gcomhad LZH (b'fhéidir go bhfuil na sonraí truaillithe)
+err.folder_open=Ní féidir an fillteán a oscailt: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Fillteán na gcomhad teanga. Tosaíonn conair choibhneasta ó fhillteán spiviewer64.exe ("." = fillteán spiviewer64.exe féin).\nFolamh: lang (an fillteán lang i bhfillteán spiviewer64.exe).
+ini.language=Comhad teanga don téacs ar an scáileán (téacs UTF-8 le BOM). Tosaíonn conair choibhneasta ón bhfillteán in Dir.\nMura n-aimsítear an comhad, úsáidtear an tSeapáinis atá ionsuite sa ríomhchlár. Réamhshocrú: ja_jp.txt\nTiocfaidh athruithe i bhfeidhm an chéad uair eile a thosófar spiviewer64.
+ini.plugin=Fillteán bhreiseáin Susie (*.spi). Cuir in eagar é le heagarthóir téacs.\nFolamh: fillteán spiviewer64.exe (tosaíonn conair choibhneasta ó fhillteán spiviewer64.exe).
+ini.thumbsize=Méid na mionsamhlacha i bpicteilíní (an taobh is faide, {1} go {2}, réamhshocrú {3}).\nIs é seo an méid ag scálú taispeána 100% in Windows (ag 150%, bíonn na mionsamhlacha 1.5 oiread níos mó).
+ini.closebuttonsize=Méid an chnaipe dúnta i bhfuinneoga íomhá (an × ag an mbarr ar chlé; leithead = airde i bpicteilíní, {1} go {2}, réamhshocrú {3}).\nIs don scálú 100% i Windows an luach seo. Ní thaispeántar é má tá an fhuinneog níos lú ná dhá oiread chomh leathan nó chomh hard.\nCé acu a thaispeántar é: [View] CloseButton (sa roghchlár Socruithe freisin).
+ini.theme=Téama (0: úsáid socrú Windows, 1: geal, 2: dorcha. Réamhshocrú: 2)
+ini.foldercolor=Dath na bhfillteán: {1}. Réamhshocrú: Blue
+ini.archivecolor=Dath na gcartlann: {1}. Réamhshocrú: Kraft
+ini.spzcolor=Dath na taisce mionsamhlacha (.spz): {1}. Réamhshocrú: Teal
+ini.bookmarkcolor=Dath na leabharmharcanna a chuirtear leis leis an eochair M nó le [Cuir leabharmharc leis] (is féidir é a athrú níos déanaí le deaschliceáil > [Dath an leabharmhairc]): {1}. Réamhshocrú: Purple
+ini.otherfiles=Comhaid nach féidir a léamh mar íomhánna (Hide: ní thaispeántar iad, Show: taispeántar iad le deilbhín doiciméid. Réamhshocrú: Hide)
+ini.brokenfiles=Íomhánna truaillithe nach féidir a lódáil (Hide: baintear den chatalóg iad, Show: taispeántar iad le deilbhín ×. Réamhshocrú: Hide)
+ini.statusalign=Ailíniú an téacs sa bharra stádais (Left, Center nó Right. Réamhshocrú: Right)
+ini.autorefresh=Athnuaigh go huathoibríoch nuair a chuirtear comhaid le fillteán atá oscailte i gcatalóg, nuair a scriostar iad nó nuair a athainmnítear iad (1: cuir, 0: ná cuir)
+ini.delayms=An tréimhse feithimh tar éis athraithe sula ndéantar athnuachan (milleasoicindí, 200 go 10000, réamhshocrú 1000).\nAtosaíonn gach athrú nua an feitheamh, mar sin ní athnuaitear aon rud le linn cóipeáil mhór go dtí go mbíonn sí críochnaithe.
+ini.font=Cló agus méid an téacs sa chrann fillteán agus sa chatalóg (ainmneacha comhad agus leideanna uirlisí).\nFolamh: an cló font.default sa chomhad teanga (má tá sé sin folamh freisin, cló caighdeánach Windows).\nScríobh ainm an chló mar atá sé, mar shampla Segoe UI, Yu Gothic UI nó Meiryo\n(moltar na hainmneacha Béarla; má theipeann ar ainm a aimsiú, úsáidtear an cló caighdeánach).\nIs i bpointí atá an méid (6 go 72, is féidir deachúlacha a úsáid), mar shampla 14.
+ini.nowrite=Ná scríobh taiscí mionsamhlacha (.spz) riamh (1: ná scríobh riamh, 0: scríobh. Réamhshocrú: 0).\nLe 1, ní chruthaítear, ní nuashonraítear agus ní atógtar (ní scriostar) aon chomhad .spz, agus ní shábhálann F6 ceann ach oiread.\nDo thimpeallachtaí nach gceadaítear comhaid a scríobh iontu sna fillteáin a osclaítear (ná i bhfillteáin na gcartlann).\nLéitear comhaid .spz atá ann cheana agus úsáidtear iad do na mionsamhlacha (ní athraítear iad).\nTiocfaidh athruithe i bhfeidhm an chéad uair eile a thosófar spiviewer64.
+ini.singleinstance=Ná rith ach spiviewer64 amháin ag an am céanna (1: rith, 0: ná rith. Réamhshocrú: 1).\nLe 1, má thosaítear spiviewer64 arís agus é ag rith, osclaítear na comhaid sa spiviewer64 atá ag rith cheana.\nLe 0, ritheann gach tosú mar spiviewer64 ar leith.
+ini.memory=Teorainn chuimhne d'íomhánna (MB). Cuir in eagar í le heagarthóir téacs. 0: gan teorainn (256 ar a laghad).\nAg an gcéad tosú, socraíodh an luach ba lú de "50% den chuimhne suiteáilte", "80% den chuimhne a bhí saor ag an am"\nagus "cuimhne suiteáilte - 4 GB" (1024 ar a laghad). Cuimhne suiteáilte: {1} MB

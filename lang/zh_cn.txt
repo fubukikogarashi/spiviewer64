@@ -1,0 +1,268 @@
+﻿; spiviewer64 localization file: 简体中文 (Chinese, Simplified)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Microsoft YaHei UI
+plural.rule=zh
+fmt.thousands=,
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=支持的文件
+dlg.filter_all=所有文件
+dlg.open_folder=打开文件夹
+err.file_not_found=找不到文件：\n{1}
+err.spz_no_archive=找不到此缩略图缓存对应的压缩文件：\n{1}
+err.explorer=无法打开文件资源管理器：\n{1}
+err.plugin_start=无法启动插件：\n{1}
+
+; ---- settings menu
+menu.pluginlist=已加载的插件列表(&L)
+menu.smooth=放大时平滑显示(&I)
+menu.gifsmooth=GIF 图像也平滑显示(&G)
+menu.autofit=图像自动适应窗口(&A)
+menu.smallat100=小图像保持原始大小(&O)
+menu.prefetch=预先加载下一张图像(&R)
+menu.gifanim=播放 GIF 动画(&P)
+menu.keeprotation=下一张图像沿用旋转(&K)
+menu.reversekeys=反转下一张 / 上一张的按键(&V)
+menu.closebutton=显示关闭按钮（×）(&X)
+menu.wheel.zoom=向上：放大 / 向下：缩小 / 按住拖动：移动图像(&M)
+menu.wheel.zoommag=向上：放大 / 向下：缩小 / 按住：放大到 200%(&Z)
+menu.wheel.page=向上：上一张 / 向下：下一张 / 按住：放大到 200%(&P)
+menu.wheel.pagerev=向上：下一张 / 向下：上一张 / 按住：放大到 200%(&N)
+menu.wheel=图像窗口中的鼠标滚轮(&W)
+menu.catalogtabs=以标签页打开图库(&B)
+menu.restorecatalogs=启动时恢复上次的图库(&S)
+menu.windowlist=显示当前窗口列表(&N)
+menu.windowlisttopmost=窗口列表始终置顶(&Y)
+menu.theme.light=浅色(&L)
+menu.theme.dark=深色(&D)
+menu.theme.system=跟随系统设置(&S)
+menu.theme=主题(&T)
+menu.sort.name=按名称排序(&N)\tCtrl+1
+menu.sort.time=按修改日期排序(&U)\tCtrl+2
+menu.sort.asc=升序(&A)\tCtrl+3
+menu.sort.desc=降序(&D)\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=插件列表
+plugins.dir=插件文件夹：{1}
+plugins.dir_blank=（spiviewer64.ini 中的 [Plugin] Dir 为空，因此使用 spiviewer64.exe 所在的文件夹。）
+plugins.dir_missing=（找不到 spiviewer64.ini 中 [Plugin] Dir 指定的文件夹“{1}”，因此使用 spiviewer64.exe 所在的文件夹。）
+plugins.how_to_change=如需更改，请用文本编辑器修改 spiviewer64.ini 中的 [Plugin] Dir（下次启动 spiviewer64 时生效）。
+plugins.none=未加载任何插件。
+plugins.archive=[压缩文件] {1}
+plugins.image=[图像] {1}
+plugins.wic=PNG、JPEG、BMP、GIF、TIFF 等常见格式无需插件，使用 Windows 内置的图像组件（WIC）显示。
+unit.mb={1} MB
+mem.used=内存使用量：{1}
+mem.detail=（主程序 {1} ＋ 插件宿主 {2}）
+mem.images=　图像：{1} / 上限 {2}
+mem.images_nolimit=　图像：{1}（无上限）
+windows.count=打开的窗口：{1} 个（{2}，{3}）
+windows.catalogs=图库 {1} 个
+windows.images=图像 {1} 张
+about.ini=设置文件：{1}
+about.lang=语言文件：{1}
+about.lang_builtin=语言文件：内置（日语）
+wl.title=窗口列表
+
+; ---- catalog window
+cat.unknown_time=未知
+fmt.date={1}/{4}/{5}
+fmt.time={1}:{2}:{3}
+fmt.am=上午
+fmt.pm=下午
+fmt.datetime={1} {2}
+unit.bytes={1} 字节
+cat.title_empty={1} - 图库
+cat.tab_empty=图库
+err.spz_nowrite=已在设置中禁止写入缩略图缓存（.spz）。\n（INI 文件中的 [Cache] NoWrite=1）
+err.spz_blocked=无法在此文件夹中保存缩略图缓存（.spz）。\n（缓存不会保存在驱动器根目录、Windows 和 Program Files 等系统文件夹以及隐藏文件夹中。）
+err.marks_save=无法保存书签（无法写入缩略图缓存 .spz）：\n{1}
+err.no_marks=此文件夹（压缩文件）中没有加了书签的文件。
+ask.clear_marks=要删除此文件夹（压缩文件）中的所有书签吗？
+err.spz_save=无法保存缩略图缓存：\n{1}
+color.purple=紫色
+color.blue=浅蓝色
+color.teal=青绿色
+color.green=绿色
+color.amber=琥珀色
+color.red=红色
+color.kraft=牛皮纸色
+color.graphite=石墨色
+color.navy=藏青色
+color.pink=粉色
+color.white=白色
+color.gray=灰色
+status.mark=已加书签
+status.counts={1}    {2}
+status.files={1} 个文件
+status.folders={1} 个文件夹
+status.markfilter=（仅显示已加书签的文件）
+status.spz=[缩略图缓存：{1} KB]
+cat.drop_hint=将图像、文件夹或压缩文件拖放到此处，\n或从“文件”菜单中打开。
+cat.no_files=没有可显示的文件
+cat.load_failed=加载失败
+
+; ---- catalog menu bar
+menu.open=打开(&O)...\tCtrl+O
+menu.openfolder=打开文件夹(&F)...\tCtrl+Shift+O
+menu.newcatalog=新建图库窗口(&N)\tCtrl+N
+menu.newtab=新建标签页(&N)\tCtrl+N
+menu.up=上一级(&U)\tBackspace
+menu.refresh=刷新(&R)\tF5
+menu.close=关闭(&C)\tCtrl+W
+menu.closetab=关闭标签页(&C)\tCtrl+W
+menu.exit=全部关闭并退出(&X)
+menu.file=文件(&F)
+menu.thumb.xs=超小缩略图
+menu.thumb.s=小缩略图
+menu.thumb.m=中等缩略图
+menu.thumb.l=大缩略图
+menu.thumb.xl=超大缩略图
+menu.showtree=文件夹树(&T)\tCtrl+T
+menu.statusbar=状态栏(&S)
+menu.previewonly=仅显示可预览的图像(&P)
+menu.makethumbs=将缩略图保存到缓存 (.spz)(&M)\tF6
+menu.rebuildcache=重建缩略图缓存(&B)
+menu.markclear=删除所有书签(&L)
+menu.marktoggle=添加/删除书签(&O)\tM
+menu.markcolor=书签颜色(&G)
+menu.marknext=下一个书签(&X)\tB
+menu.markprev=上一个书签(&R)\tShift+B
+menu.markfilter=仅显示有书签的文件(&K)
+menu.view=查看(&V)
+menu.settings=设置(&S)
+menu.about=关于 spiviewer64(&A)
+menu.meminfo_blank=内存使用量：-
+menu.wincount_blank=打开的窗口：-
+menu.help=帮助(&H)
+
+; ---- catalog context menus
+ctx.tree.opentab=在新标签页中打开
+ctx.tree.openwindow=在新窗口中打开
+ctx.tree.collapseothers=折叠当前文件夹以外的所有文件夹
+ctx.tree.collapseall=折叠所有文件夹
+ctx.open=打开\tEnter
+ctx.opentab=在新标签页中打开\tShift+Enter
+ctx.newtab=打开新标签页\tCtrl+N
+ctx.openwindow=在新图库窗口中打开\tShift+Enter
+ctx.explorer=在文件资源管理器中显示
+ctx.markoff=删除书签\tM
+ctx.markon=添加书签\tM
+ctx.markcolor=书签颜色
+ctx.up=上一级\tBackspace
+ctx.refresh=刷新\tF5
+ctx.makethumbs=将缩略图保存到缓存 (.spz)\tF6
+ctx.sort=排序方式
+
+; ---- image window
+img.loading=正在加载...
+img.rotation=已旋转 {1}°
+img.paused=已暂停
+img.size={1} × {2}
+img.zoom={1}%
+err.no_dib=内存不足（无法创建用于显示的位图）
+img.load_failed=无法加载此图像。\n\n{1}
+
+; ---- image window context menu
+imgctx.next=下一张\t→ / Space
+imgctx.prev=上一张\t← / Backspace
+imgctx.first=第一张\tHome
+imgctx.last=最后一张\tEnd
+imgctx.fit=适应窗口\t0
+imgctx.actual=实际大小\t1
+imgctx.zoomin=放大\t+
+imgctx.zoomout=缩小\t-
+imgctx.fullscreen=全屏\tEnter
+imgctx.rotright=顺时针旋转 90°
+imgctx.rotleft=逆时针旋转 90°
+imgctx.animreplay=重新播放 GIF 动画\t双击
+imgctx.animpause=暂停 GIF 动画\t双击
+ctx.marknext=下一个书签\tB
+ctx.markprev=上一个书签\tShift+B
+imgctx.catalog=打开图库\tC
+imgctx.open=打开文件...\tCtrl+O
+imgctx.settings=设置
+imgctx.close=关闭\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=无法打开文件
+host.plugin_failed=插件无法解码该文件
+host.no_image_plugin=没有支持此文件的图像插件
+host.empty_data=数据为空
+host.no_memory=内存不足
+host.bad_path=路径中含有插件无法处理的字符（且没有可用于转换的短文件名）
+host.arc_failed=无法读取压缩文件
+host.no_arc_plugin=没有支持此文件的压缩文件插件
+host.arc_no_entry=在压缩文件中找不到该文件
+host.arc_extract_failed=无法从压缩文件中解压该文件
+host.no_extract_data=无法获取解压后的数据
+
+; ---- plug-in relay
+err.host_crash=插件宿主（spihost32.exe）意外退出。\n处理此文件时插件可能已崩溃。下次需要时会自动重新启动。
+err.host_missing=找不到 spihost32.exe（请将其放在 spiviewer64.exe 所在的文件夹中）
+err.pipe=无法创建管道
+err.host_start=无法启动 spihost32.exe
+err.plugin_dir_unset=未设置插件文件夹（spiviewer64.ini 中的 [Plugin] Dir）
+err.host_crash_load=加载插件时 spihost32.exe 退出（其中某个插件可能有问题）
+err.no_memory=内存不足
+err.bad_size=数据大小无效
+
+; ---- loading errors
+err.mem_limit=已达到内存上限（{1} MB），无法加载此图像。\n请关闭其他图像窗口，或更改 spiviewer64.ini 中的 [Memory] LimitMB。
+err.image_broken=无法加载图像（文件已损坏或格式不受支持）
+err.image=无法加载图像
+err.cant_open=无法打开文件
+err.cant_read=无法读取文件
+err.arc_no_entry=在压缩文件中找不到该文件
+err.too_large=文件太大
+err.zip_bad=不是可读取的 ZIP 文件
+err.zip_password=不支持受密码保护的 ZIP 文件
+err.zip_extract=无法从 ZIP 文件中解压该文件（可能不支持其压缩方式）
+err.rar_password=不支持受密码保护的 RAR 文件
+err.rar_bad=不是可读取的 RAR 文件
+err.rar_list=无法读取 RAR 文件的内容
+err.rar_read=无法读取 RAR 文件
+err.rar_extract=无法从 RAR 文件中解压该文件
+err.builtin_method=其中使用了内置功能不支持的压缩方式
+err.lzh_header=不支持此头部格式的 LZH 文件
+err.lzh_bad=不是可读取的 LZH 文件
+err.lzh_method=不支持的压缩方式：{1}
+err.lzh_extract=无法从 LZH 文件中解压该文件（数据可能已损坏）
+err.folder_open=无法打开文件夹：{1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=语言文件所在的文件夹。相对路径以 spiviewer64.exe 所在文件夹为起点（“.”表示 spiviewer64.exe 所在的文件夹本身）。\n留空：使用 lang（spiviewer64.exe 所在文件夹中的 lang 文件夹）。
+ini.language=界面文字所用的语言文件（带 BOM 的 UTF-8 文本）。相对路径以 Dir 中的文件夹为起点。\n找不到该文件时，使用程序内置的日语。默认值：ja_jp.txt\n更改在下次启动 spiviewer64 时生效。
+ini.plugin=Susie 插件（*.spi）所在的文件夹。请用文本编辑器修改。\n留空：使用 spiviewer64.exe 所在的文件夹（相对路径以 spiviewer64.exe 所在文件夹为起点）。
+ini.thumbsize=缩略图大小（长边的像素数，{1}～{2}，默认值 {3}）。\n这是 Windows 显示缩放为 100% 时的大小（缩放为 150% 时，缩略图显示为 1.5 倍大小）。
+ini.closebuttonsize=图像窗口关闭按钮（左上角的 ×）的大小（宽高相同的像素数，{1}～{2}，默认 {3}）。\n这是 Windows 显示缩放为 100% 时的值。窗口的宽度或高度不足此大小的 2 倍时不显示。\n是否显示：[View] CloseButton（也可在“设置”菜单中切换）。
+ini.theme=主题（0：跟随 Windows 设置，1：浅色，2：深色。默认值：2）
+ini.foldercolor=文件夹颜色：{1}。默认值：Blue
+ini.archivecolor=压缩文件颜色：{1}。默认值：Kraft
+ini.spzcolor=缩略图缓存（.spz）颜色：{1}。默认值：Teal
+ini.bookmarkcolor=用 M 键或 [添加书签] 添加的书签颜色（添加后也可以右键单击 > [书签颜色] 更改）：{1}。默认值：Purple
+ini.otherfiles=无法作为图像读取的文件（Hide：不显示，Show：以文档图标显示。默认值：Hide）
+ini.brokenfiles=已损坏、无法加载的图像（Hide：从图库中移除，Show：以 × 图标显示。默认值：Hide）
+ini.statusalign=状态栏文字的对齐方式（Left、Center 或 Right。默认值：Right）
+ini.autorefresh=图库中打开的文件夹内有文件添加、删除或重命名时自动刷新（1：是，0：否）
+ini.delayms=检测到变化后到刷新前的等待时间（毫秒，200～10000，默认值 1000）。\n等待期间每出现新的变化都会重新计时，因此大量复制文件时，复制结束前不会刷新。
+ini.font=文件夹树和图库中文字（文件名和工具提示）的字体和大小。\n留空：使用语言文件中 font.default 的字体（如果也为空，则使用 Windows 的标准字体）。\n请直接填写字体名称，例如 Microsoft YaHei UI、Segoe UI\n（建议使用英文名称；找不到该名称时使用标准字体）。\n大小以磅为单位（6～72，可使用小数），例如 14。
+ini.nowrite=完全不写入缩略图缓存（.spz）（1：不写入，0：写入。默认值：0）。\n设为 1 时，不会新建、更新或重建（删除）任何 .spz 文件，按 F6 也不会保存。\n适用于不允许向打开的文件夹（以及压缩文件所在的文件夹）写入文件的环境。\n已有的 .spz 文件仍会被读取并用于显示缩略图（不会被修改）。\n更改在下次启动 spiviewer64 时生效。
+ini.singleinstance=同一时间只运行一个 spiviewer64（1：是，0：否。默认值：1）。\n设为 1 时，在 spiviewer64 运行期间再次启动，会在已运行的 spiviewer64 中打开文件。\n设为 0 时，每次启动都作为独立的 spiviewer64 运行。
+ini.memory=图像使用的内存上限（MB）。请用文本编辑器修改。0 表示无上限（最小 256）。\n首次启动时，已自动设为“已安装内存的 50%”、“当时可用内存的 80%”和“已安装内存 - 4 GB”\n三者中的最小值（至少 1024）。已安装内存：{1} MB

@@ -1,0 +1,273 @@
+﻿; spiviewer64 localization file: English (United States)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=en
+fmt.thousands=,
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=Supported Files
+dlg.filter_all=All Files
+dlg.open_folder=Open Folder
+err.file_not_found=The file could not be found:\n{1}
+err.spz_no_archive=The archive for this thumbnail cache could not be found:\n{1}
+err.explorer=File Explorer could not be opened:\n{1}
+err.plugin_start=The plug-ins could not be started:\n{1}
+
+; ---- settings menu
+menu.pluginlist=&List Loaded Plug-ins
+menu.smooth=Smooth &Enlarged Images
+menu.gifsmooth=Smooth &GIF Images as Well
+menu.autofit=&Automatically Fit Images to Window
+menu.smallat100=Keep Small Images at &Original Size
+menu.prefetch=P&reload Next Image
+menu.gifanim=&Play GIF Animations
+menu.keeprotation=&Keep Rotation for Next Image
+menu.reversekeys=Re&verse Next / Previous Keys
+menu.closebutton=Show &Close Button (×)
+menu.wheel.zoom=Up: zoom in / Down: zoom out / Drag while pressed: &move image
+menu.wheel.zoommag=Up: zoom in / Down: zoom out / Hold: &zoom to 2x
+menu.wheel.page=Up: &previous image / Down: next image / Hold: zoom to 2x
+menu.wheel.pagerev=Up: &next image / Down: previous image / Hold: zoom to 2x
+menu.wheel=Mouse &Wheel in Image Window
+menu.catalogtabs=Open Catalogs as Ta&bs
+menu.restorecatalogs=Re&store Catalogs from Last Session
+menu.windowlist=Show Wi&ndow List
+menu.windowlisttopmost=Window List Alwa&ys on Top
+menu.theme.light=&Light
+menu.theme.dark=&Dark
+menu.theme.system=Use &System Setting
+menu.theme=&Theme
+menu.sort.name=Sort by &Name\tCtrl+1
+menu.sort.time=Sort by Date &Modified\tCtrl+2
+menu.sort.asc=&Ascending\tCtrl+3
+menu.sort.desc=&Descending\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Plug-ins
+plugins.dir=Plug-in folder: {1}
+plugins.dir_blank=([Plugin] Dir in spiviewer64.ini is blank, so the spiviewer64.exe folder is used.)
+plugins.dir_missing=(The folder "{1}" set in [Plugin] Dir of spiviewer64.ini was not found, so the spiviewer64.exe folder is used.)
+plugins.how_to_change=To change it, edit [Plugin] Dir in spiviewer64.ini with a text editor (takes effect the next time spiviewer64 starts).
+plugins.none=No plug-ins are loaded.
+plugins.archive=[Archive] {1}
+plugins.image=[Image] {1}
+plugins.wic=PNG, JPEG, BMP, GIF, TIFF and other common formats are shown with the imaging built into Windows (WIC), without plug-ins.
+unit.mb={1} MB
+mem.used=Memory in use: {1}
+mem.detail=(viewer {1} + plug-in host {2})
+mem.images=   Images: {1} of {2}
+mem.images_nolimit=   Images: {1} (no limit)
+windows.count=Open windows: {1} ({2}, {3})
+windows.catalogs.one={1} catalog
+windows.catalogs.other={1} catalogs
+windows.images.one={1} image
+windows.images.other={1} images
+about.ini=Settings file: {1}
+about.lang=Language file: {1}
+about.lang_builtin=Language file: built-in (Japanese)
+wl.title=Window List
+
+; ---- catalog window
+cat.unknown_time=Unknown
+fmt.date={4}/{5}/{1}
+fmt.time={4}:{2}:{3} {5}
+fmt.am=AM
+fmt.pm=PM
+fmt.datetime={1} {2}
+unit.bytes.one={1} byte
+unit.bytes.other={1} bytes
+cat.title_empty={1} - Catalog
+cat.tab_empty=Catalog
+err.spz_nowrite=Writing thumbnail caches (.spz) is turned off in the settings.\n([Cache] NoWrite=1 in the INI file)
+err.spz_blocked=A thumbnail cache (.spz) can't be saved in this folder.\n(Caches are never saved in the root of a drive, in system folders such as Windows and Program Files, or in hidden folders.)
+err.marks_save=The bookmarks could not be saved (the thumbnail cache (.spz) can't be written):\n{1}
+err.no_marks=There are no bookmarked files in this folder (archive).
+ask.clear_marks=Remove all bookmarks in this folder (archive)?
+err.spz_save=The thumbnail cache could not be saved:\n{1}
+color.purple=Purple
+color.blue=Blue
+color.teal=Teal
+color.green=Green
+color.amber=Amber
+color.red=Red
+color.kraft=Kraft
+color.graphite=Graphite
+color.navy=Navy
+color.pink=Pink
+color.white=White
+color.gray=Gray
+status.mark=Bookmarked
+status.counts={1}    {2}
+status.files.one={1} file
+status.files.other={1} files
+status.folders.one={1} folder
+status.folders.other={1} folders
+status.markfilter=(bookmarked only)
+status.spz=[Thumbnail cache: {1} KB]
+cat.drop_hint=Drop images, folders, or archives here,\nor open them from the File menu.
+cat.no_files=There are no files to show
+cat.load_failed=Couldn't load
+
+; ---- catalog menu bar
+menu.open=&Open...\tCtrl+O
+menu.openfolder=Open &Folder...\tCtrl+Shift+O
+menu.newcatalog=&New Catalog Window\tCtrl+N
+menu.newtab=&New Tab\tCtrl+N
+menu.up=&Up One Level\tBackspace
+menu.refresh=&Refresh\tF5
+menu.close=&Close\tCtrl+W
+menu.closetab=&Close Tab\tCtrl+W
+menu.exit=Close All and E&xit
+menu.file=&File
+menu.thumb.xs=Extra Small Thumbnails
+menu.thumb.s=Small Thumbnails
+menu.thumb.m=Medium Thumbnails
+menu.thumb.l=Large Thumbnails
+menu.thumb.xl=Extra Large Thumbnails
+menu.showtree=Folder &Tree\tCtrl+T
+menu.statusbar=&Status Bar
+menu.previewonly=&Previewable Images Only
+menu.makethumbs=Save Thumbnails to &Cache (.spz)\tF6
+menu.rebuildcache=Re&build Thumbnail Cache
+menu.markclear=Remove A&ll Bookmarks
+menu.marktoggle=Add/Remove B&ookmark\tM
+menu.markcolor=Bookmark Colo&r
+menu.marknext=Ne&xt Bookmark\tB
+menu.markprev=Pre&vious Bookmark\tShift+B
+menu.markfilter=Bookmar&ked Files Only
+menu.view=&View
+menu.settings=&Settings
+menu.about=&About spiviewer64
+menu.meminfo_blank=Memory in use: -
+menu.wincount_blank=Open windows: -
+menu.help=&Help
+
+; ---- catalog context menus
+ctx.tree.opentab=Open in New Tab
+ctx.tree.openwindow=Open in New Window
+ctx.tree.collapseothers=Collapse All Except Current Folder
+ctx.tree.collapseall=Collapse All Folders
+ctx.open=Open\tEnter
+ctx.opentab=Open in New Tab\tShift+Enter
+ctx.newtab=Open New Tab\tCtrl+N
+ctx.openwindow=Open in New Catalog Window\tShift+Enter
+ctx.explorer=Show in File Explorer
+ctx.markoff=Remove Bookmark\tM
+ctx.markon=Add Bookmark\tM
+ctx.markcolor=Bookmark Color
+ctx.up=Up One Level\tBackspace
+ctx.refresh=Refresh\tF5
+ctx.makethumbs=Save Thumbnails to Cache (.spz)\tF6
+ctx.sort=Sort By
+
+; ---- image window
+img.loading=Loading...
+img.rotation=Rotated {1}°
+img.paused=Paused
+img.size={1} × {2}
+img.zoom={1}%
+err.no_dib=Not enough memory (the display bitmap could not be created)
+img.load_failed=This image could not be loaded.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Next Image\t→ / Space
+imgctx.prev=Previous Image\t← / Backspace
+imgctx.first=First Image\tHome
+imgctx.last=Last Image\tEnd
+imgctx.fit=Fit to Window\t0
+imgctx.actual=Actual Size\t1
+imgctx.zoomin=Zoom In\t+
+imgctx.zoomout=Zoom Out\t-
+imgctx.fullscreen=Full Screen\tEnter
+imgctx.rotright=Rotate 90° Clockwise
+imgctx.rotleft=Rotate 90° Counterclockwise
+imgctx.animreplay=Replay GIF Animation\tDouble-click
+imgctx.animpause=Pause GIF Animation\tDouble-click
+ctx.marknext=Next Bookmark\tB
+ctx.markprev=Previous Bookmark\tShift+B
+imgctx.catalog=Open Catalog\tC
+imgctx.open=Open File...\tCtrl+O
+imgctx.settings=Settings
+imgctx.close=Close\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=The file can't be opened
+host.plugin_failed=The plug-in couldn't decode the file
+host.no_image_plugin=No image plug-in supports this file
+host.empty_data=The data is empty
+host.no_memory=Out of memory
+host.bad_path=The path contains characters the plug-ins can't handle (and no short file name is available to convert it)
+host.arc_failed=The archive couldn't be read
+host.no_arc_plugin=No archive plug-in supports this file
+host.arc_no_entry=The file wasn't found in the archive
+host.arc_extract_failed=The file couldn't be extracted from the archive
+host.no_extract_data=The extracted data couldn't be retrieved
+
+; ---- plug-in relay
+err.host_crash=The plug-in host (spihost32.exe) stopped unexpectedly.\nA plug-in may have crashed while processing this file. It restarts automatically the next time it is needed.
+err.host_missing=spihost32.exe was not found (place it in the same folder as spiviewer64.exe)
+err.pipe=A pipe couldn't be created
+err.host_start=spihost32.exe couldn't be started
+err.plugin_dir_unset=No plug-in folder is set ([Plugin] Dir in spiviewer64.ini)
+err.host_crash_load=spihost32.exe stopped while loading the plug-ins (one of them may be faulty)
+err.no_memory=Not enough memory
+err.bad_size=Invalid data size
+
+; ---- loading errors
+err.mem_limit=This image can't be loaded because the memory limit ({1} MB) has been reached.\nClose other image windows, or change [Memory] LimitMB in spiviewer64.ini.
+err.image_broken=The image can't be loaded (the file is damaged or its format isn't supported)
+err.image=The image can't be loaded
+err.cant_open=The file can't be opened
+err.cant_read=The file can't be read
+err.arc_no_entry=The file wasn't found in the archive
+err.too_large=The file is too large
+err.zip_bad=This isn't a readable ZIP file
+err.zip_password=Password-protected ZIP files aren't supported
+err.zip_extract=The file couldn't be extracted from the ZIP file (the compression method may not be supported)
+err.rar_password=Password-protected RAR files aren't supported
+err.rar_bad=This isn't a readable RAR file
+err.rar_list=The contents of the RAR file couldn't be read
+err.rar_read=The RAR file couldn't be read
+err.rar_extract=The file couldn't be extracted from the RAR file
+err.builtin_method=It uses a compression method the built-in reader doesn't support
+err.lzh_header=LZH files with this header format aren't supported
+err.lzh_bad=This isn't a readable LZH file
+err.lzh_method=Unsupported compression method: {1}
+err.lzh_extract=The file couldn't be extracted from the LZH file (the data may be damaged)
+err.folder_open=The folder can't be opened: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Folder of the language files. A relative path starts from the spiviewer64.exe folder ("." = the spiviewer64.exe folder itself).\nBlank: lang (the lang folder inside the spiviewer64.exe folder).
+ini.language=Language file for the text on screen (UTF-8 text with a BOM). A relative path starts from the Dir folder.\nIf the file isn't found, the Japanese built into the program is used. Default: ja_jp.txt\nChanges take effect the next time spiviewer64 starts.
+ini.plugin=Folder of the Susie plug-ins (*.spi). Edit it with a text editor.\nBlank: the spiviewer64.exe folder (a relative path starts from the spiviewer64.exe folder).
+ini.thumbsize=Thumbnail size in pixels (the longer side, {1} to {2}, default {3}).\nThis is the size at 100% display scaling in Windows (at 150%, thumbnails are 1.5 times as large).
+ini.closebuttonsize=Size of the close button of image windows (the × at the top left; the same number of pixels across and down, {1} to {2}, default {3}).\nThis is the size at 100% display scaling in Windows. It is not shown when the window is less than twice as wide or as high.\nWhether it is shown: [View] CloseButton (also in the Settings menu).
+ini.theme=Theme (0: use the Windows setting, 1: light, 2: dark. Default: 2)
+ini.foldercolor=Folder color: {1}. Default: Blue
+ini.archivecolor=Archive color: {1}. Default: Kraft
+ini.spzcolor=Thumbnail cache (.spz) color: {1}. Default: Teal
+ini.bookmarkcolor=Color of bookmarks added with the M key or [Add Bookmark] (you can change it later with right-click > [Bookmark Color]): {1}. Default: Purple
+ini.otherfiles=Files that can't be read as images (Hide: not shown, Show: shown with a document icon. Default: Hide)
+ini.brokenfiles=Damaged images that can't be loaded (Hide: removed from the catalog, Show: shown with an × icon. Default: Hide)
+ini.statusalign=Alignment of the status bar text (Left, Center or Right. Default: Right)
+ini.autorefresh=Reload automatically when files are added, deleted, or renamed in a folder open in a catalog (1: yes, 0: no)
+ini.delayms=How long to wait after a change before reloading (milliseconds, 200 to 10000, default 1000).\nEvery new change restarts the wait, so nothing is reloaded until a large copy has finished.
+ini.font=Font and size of the text in the folder tree and the catalog (file names and tooltips).\nBlank: the font.default font of the language file (if that is blank too, the standard Windows font).\nWrite the font name as it is, for example Segoe UI, Yu Gothic UI or Meiryo\n(English names are recommended; a name that isn't found falls back to the standard font).\nThe size is in points (6 to 72, decimals allowed), for example 14.
+ini.nowrite=Never write thumbnail caches (.spz) (1: never write, 0: write. Default: 0).\nWith 1, no .spz file is ever created, updated, or rebuilt (deleted), and F6 doesn't save one either.\nThis is for environments where writing files into the folders you open (and the folders of archives) isn't allowed.\nExisting .spz files are still read and used for the thumbnails (they aren't changed).\nChanges take effect the next time spiviewer64 starts.
+ini.singleinstance=Run only one spiviewer64 at a time (1: yes, 0: no. Default: 1).\nWith 1, starting spiviewer64 again while it is running opens the files in the running spiviewer64.\nWith 0, every start runs as a separate spiviewer64.
+ini.memory=Memory limit for images (MB). Edit it with a text editor. 0: no limit (minimum 256).\nAt the first start, it was set to the smallest of "50% of installed memory", "80% of the memory free at that time"\nand "installed memory - 4 GB" (at least 1024). Installed memory: {1} MB

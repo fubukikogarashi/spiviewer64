@@ -1,0 +1,273 @@
+﻿; spiviewer64 localization file: Deutsch (German)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=de
+fmt.thousands=.
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=Unterstützte Dateien
+dlg.filter_all=Alle Dateien
+dlg.open_folder=Ordner öffnen
+err.file_not_found=Die Datei wurde nicht gefunden:\n{1}
+err.spz_no_archive=Das Archiv zu diesem Miniaturansichts-Cache wurde nicht gefunden:\n{1}
+err.explorer=Der Datei-Explorer konnte nicht geöffnet werden:\n{1}
+err.plugin_start=Die Plug-Ins konnten nicht gestartet werden:\n{1}
+
+; ---- settings menu
+menu.pluginlist=&Liste der geladenen Plug-Ins
+menu.smooth=Vergrößerte Bilder &glätten
+menu.gifsmooth=Auch G&IF-Bilder glätten
+menu.autofit=Bilder &automatisch an das Fenster anpassen
+menu.smallat100=Kleine Bilder in &Originalgröße lassen
+menu.prefetch=Nächstes Bild &vorausladen
+menu.gifanim=GIF-Animationen a&bspielen
+menu.keeprotation=&Drehung für das nächste Bild beibehalten
+menu.reversekeys=Tasten für nächstes / vorheriges Bild &umkehren
+menu.closebutton=Schaltfläche „Schließen“ (×) an&zeigen
+menu.wheel.zoom=Oben: vergrößern / Unten: verkleinern / Gedrückt ziehen: Bild &verschieben
+menu.wheel.zoommag=Oben: vergrößern / Unten: verkleinern / Gedrückt halten: auf 200 % &zoomen
+menu.wheel.page=Oben: v&origes Bild / Unten: nächstes Bild / Gedrückt halten: auf 200 % zoomen
+menu.wheel.pagerev=Oben: &nächstes Bild / Unten: voriges Bild / Gedrückt halten: auf 200 % zoomen
+menu.wheel=&Mausrad im Bildfenster
+menu.catalogtabs=Kataloge als &Tabs öffnen
+menu.restorecatalogs=Kataloge der letzten &Sitzung wiederherstellen
+menu.windowlist=Fensterliste a&nzeigen
+menu.windowlisttopmost=Fensterliste imm&er im Vordergrund
+menu.theme.light=&Hell
+menu.theme.dark=&Dunkel
+menu.theme.system=&Systemeinstellung verwenden
+menu.theme=&Farbmodus
+menu.sort.name=Nach &Name sortieren\tStrg+1
+menu.sort.time=Nach Änderungs&datum sortieren\tStrg+2
+menu.sort.asc=&Aufsteigend\tStrg+3
+menu.sort.desc=A&bsteigend\tStrg+3
+
+; ---- plug-in list / version information
+plugins.title=Plug-Ins
+plugins.dir=Plug-In-Ordner: {1}
+plugins.dir_blank=([Plugin] Dir in spiviewer64.ini ist leer, daher wird der Ordner von spiviewer64.exe verwendet.)
+plugins.dir_missing=(Der Ordner „{1}“ aus [Plugin] Dir in spiviewer64.ini wurde nicht gefunden, daher wird der Ordner von spiviewer64.exe verwendet.)
+plugins.how_to_change=Zum Ändern [Plugin] Dir in spiviewer64.ini mit einem Texteditor bearbeiten (wirksam ab dem nächsten Start).
+plugins.none=Es sind keine Plug-Ins geladen.
+plugins.archive=[Archiv] {1}
+plugins.image=[Bild] {1}
+plugins.wic=PNG, JPEG, BMP, GIF, TIFF und andere gängige Formate werden ohne Plug-Ins mit der Bildverarbeitung von Windows (WIC) angezeigt.
+unit.mb={1} MB
+mem.used=Belegter Arbeitsspeicher: {1}
+mem.detail=(Programm {1} + Plug-In-Host {2})
+mem.images=   Bilder: {1} von {2}
+mem.images_nolimit=   Bilder: {1} (unbegrenzt)
+windows.count=Geöffnete Fenster: {1} ({2}, {3})
+windows.catalogs.one={1} Katalog
+windows.catalogs.other={1} Kataloge
+windows.images.one={1} Bild
+windows.images.other={1} Bilder
+about.ini=Einstellungsdatei: {1}
+about.lang=Sprachdatei: {1}
+about.lang_builtin=Sprachdatei: integriert (Japanisch)
+wl.title=Fensterliste
+
+; ---- catalog window
+cat.unknown_time=Unbekannt
+fmt.date={3}.{2}.{1}
+fmt.time={1}:{2}:{3}
+fmt.am=AM
+fmt.pm=PM
+fmt.datetime={1} {2}
+unit.bytes.one={1} Byte
+unit.bytes.other={1} Bytes
+cat.title_empty={1} - Katalog
+cat.tab_empty=Katalog
+err.spz_nowrite=Das Schreiben von Miniaturansichts-Caches (.spz) ist in den Einstellungen deaktiviert.\n([Cache] NoWrite=1 in der INI-Datei)
+err.spz_blocked=In diesem Ordner kann kein Miniaturansichts-Cache (.spz) gespeichert werden.\n(Im Stammverzeichnis eines Laufwerks, in Systemordnern wie Windows und Program Files sowie in versteckten Ordnern wird nie ein Cache gespeichert.)
+err.marks_save=Die Lesezeichen konnten nicht gespeichert werden (der Miniaturansichts-Cache (.spz) ist nicht beschreibbar):\n{1}
+err.no_marks=In diesem Ordner (Archiv) gibt es keine Dateien mit Lesezeichen.
+ask.clear_marks=Alle Lesezeichen in diesem Ordner (Archiv) entfernen?
+err.spz_save=Der Miniaturansichts-Cache konnte nicht gespeichert werden:\n{1}
+color.purple=Violett
+color.blue=Hellblau
+color.teal=Petrol
+color.green=Grün
+color.amber=Bernstein
+color.red=Rot
+color.kraft=Packpapierbraun
+color.graphite=Graphit
+color.navy=Marineblau
+color.pink=Rosa
+color.white=Weiß
+color.gray=Grau
+status.mark=Lesezeichen
+status.counts={1}    {2}
+status.files.one={1} Datei
+status.files.other={1} Dateien
+status.folders.one={1} Ordner
+status.folders.other={1} Ordner
+status.markfilter=(nur mit Lesezeichen)
+status.spz=[Miniaturansichts-Cache: {1} KB]
+cat.drop_hint=Bilder, Ordner oder Archive hierher ziehen\noder über das Menü „Datei“ öffnen.
+cat.no_files=Keine anzeigbaren Dateien
+cat.load_failed=Laden fehlgeschlagen
+
+; ---- catalog menu bar
+menu.open=&Öffnen...\tStrg+O
+menu.openfolder=Ordner ö&ffnen...\tStrg+Umschalt+O
+menu.newcatalog=&Neues Katalogfenster\tStrg+N
+menu.newtab=&Neuer Tab\tStrg+N
+menu.up=Ü&bergeordneter Ordner\tRücktaste
+menu.refresh=&Aktualisieren\tF5
+menu.close=&Schließen\tStrg+W
+menu.closetab=Tab &schließen\tStrg+W
+menu.exit=Alle schließen und b&eenden
+menu.file=&Datei
+menu.thumb.xs=Sehr kleine Miniaturansichten
+menu.thumb.s=Kleine Miniaturansichten
+menu.thumb.m=Mittelgroße Miniaturansichten
+menu.thumb.l=Große Miniaturansichten
+menu.thumb.xl=Sehr große Miniaturansichten
+menu.showtree=&Ordnerbaum\tStrg+T
+menu.statusbar=&Statusleiste
+menu.previewonly=Nur &vorschaubare Bilder
+menu.makethumbs=Miniaturansichten im &Cache speichern (.spz)\tF6
+menu.rebuildcache=Miniaturansichts-Cache neu &erstellen
+menu.markclear=Alle Lesezeichen ent&fernen
+menu.marktoggle=&Lesezeichen setzen/entfernen\tM
+menu.markcolor=Lesezeichen-Fa&rbe
+menu.marknext=Nächstes Lese&zeichen\tB
+menu.markprev=Vor&heriges Lesezeichen\tUmschalt+B
+menu.markfilter=Nur Dateien m&it Lesezeichen
+menu.view=&Ansicht
+menu.settings=&Einstellungen
+menu.about=&Info über spiviewer64
+menu.meminfo_blank=Belegter Arbeitsspeicher: -
+menu.wincount_blank=Geöffnete Fenster: -
+menu.help=&Hilfe
+
+; ---- catalog context menus
+ctx.tree.opentab=In neuem Tab öffnen
+ctx.tree.openwindow=In neuem Fenster öffnen
+ctx.tree.collapseothers=Alle außer dem aktuellen Ordner zuklappen
+ctx.tree.collapseall=Alle Ordner zuklappen
+ctx.open=Öffnen\tEingabe
+ctx.opentab=In neuem Tab öffnen\tUmschalt+Eingabe
+ctx.newtab=Neuen Tab öffnen\tStrg+N
+ctx.openwindow=In neuem Katalogfenster öffnen\tUmschalt+Eingabe
+ctx.explorer=Im Datei-Explorer anzeigen
+ctx.markoff=Lesezeichen entfernen\tM
+ctx.markon=Lesezeichen setzen\tM
+ctx.markcolor=Lesezeichen-Farbe
+ctx.up=Übergeordneter Ordner\tRücktaste
+ctx.refresh=Aktualisieren\tF5
+ctx.makethumbs=Miniaturansichten im Cache speichern (.spz)\tF6
+ctx.sort=Sortieren nach
+
+; ---- image window
+img.loading=Wird geladen...
+img.rotation=Um {1}° gedreht
+img.paused=Angehalten
+img.size={1} × {2}
+img.zoom={1} %
+err.no_dib=Nicht genügend Arbeitsspeicher (die Bitmap für die Anzeige kann nicht erstellt werden)
+img.load_failed=Dieses Bild konnte nicht geladen werden.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Nächstes Bild\t→ / Leertaste
+imgctx.prev=Voriges Bild\t← / Rücktaste
+imgctx.first=Erstes Bild\tPos1
+imgctx.last=Letztes Bild\tEnde
+imgctx.fit=An Fenster anpassen\t0
+imgctx.actual=Originalgröße\t1
+imgctx.zoomin=Vergrößern\t+
+imgctx.zoomout=Verkleinern\t-
+imgctx.fullscreen=Vollbild\tEingabe
+imgctx.rotright=90° im Uhrzeigersinn drehen
+imgctx.rotleft=90° gegen den Uhrzeigersinn drehen
+imgctx.animreplay=GIF-Animation erneut abspielen\tDoppelklick
+imgctx.animpause=GIF-Animation anhalten\tDoppelklick
+ctx.marknext=Nächstes Lesezeichen\tB
+ctx.markprev=Vorheriges Lesezeichen\tUmschalt+B
+imgctx.catalog=Katalog öffnen\tC
+imgctx.open=Datei öffnen...\tStrg+O
+imgctx.settings=Einstellungen
+imgctx.close=Schließen\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=Die Datei kann nicht geöffnet werden
+host.plugin_failed=Das Plug-In konnte die Datei nicht dekodieren
+host.no_image_plugin=Kein Bild-Plug-In unterstützt diese Datei
+host.empty_data=Die Daten sind leer
+host.no_memory=Nicht genügend Arbeitsspeicher
+host.bad_path=Der Pfad enthält Zeichen, die die Plug-Ins nicht verarbeiten können (und es gibt keinen kurzen Dateinamen, in den er umgewandelt werden könnte)
+host.arc_failed=Das Archiv konnte nicht gelesen werden
+host.no_arc_plugin=Kein Archiv-Plug-In unterstützt diese Datei
+host.arc_no_entry=Die Datei wurde im Archiv nicht gefunden
+host.arc_extract_failed=Die Datei konnte nicht aus dem Archiv entpackt werden
+host.no_extract_data=Die entpackten Daten konnten nicht abgerufen werden
+
+; ---- plug-in relay
+err.host_crash=Der Plug-In-Host (spihost32.exe) wurde unerwartet beendet.\nMöglicherweise ist ein Plug-In bei dieser Datei abgestürzt. Er wird beim nächsten Bedarf automatisch neu gestartet.
+err.host_missing=spihost32.exe wurde nicht gefunden (in denselben Ordner wie spiviewer64.exe legen)
+err.pipe=Es konnte keine Pipe erstellt werden
+err.host_start=spihost32.exe konnte nicht gestartet werden
+err.plugin_dir_unset=Es ist kein Plug-In-Ordner festgelegt ([Plugin] Dir in spiviewer64.ini)
+err.host_crash_load=spihost32.exe wurde beim Laden der Plug-Ins beendet (möglicherweise ist eines davon fehlerhaft)
+err.no_memory=Nicht genügend Arbeitsspeicher
+err.bad_size=Ungültige Datengröße
+
+; ---- loading errors
+err.mem_limit=Dieses Bild kann nicht geladen werden, da die Speichergrenze ({1} MB) erreicht ist.\nSchließen Sie andere Bildfenster, oder ändern Sie [Memory] LimitMB in spiviewer64.ini.
+err.image_broken=Das Bild kann nicht geladen werden (die Datei ist beschädigt, oder das Format wird nicht unterstützt)
+err.image=Das Bild kann nicht geladen werden
+err.cant_open=Die Datei kann nicht geöffnet werden
+err.cant_read=Die Datei kann nicht gelesen werden
+err.arc_no_entry=Die Datei wurde im Archiv nicht gefunden
+err.too_large=Die Datei ist zu groß
+err.zip_bad=Dies ist keine lesbare ZIP-Datei
+err.zip_password=Kennwortgeschützte ZIP-Dateien werden nicht unterstützt
+err.zip_extract=Die Datei konnte nicht aus der ZIP-Datei entpackt werden (möglicherweise wird das Komprimierungsverfahren nicht unterstützt)
+err.rar_password=Kennwortgeschützte RAR-Dateien werden nicht unterstützt
+err.rar_bad=Dies ist keine lesbare RAR-Datei
+err.rar_list=Der Inhalt der RAR-Datei konnte nicht gelesen werden
+err.rar_read=Die RAR-Datei konnte nicht gelesen werden
+err.rar_extract=Die Datei konnte nicht aus der RAR-Datei entpackt werden
+err.builtin_method=Sie verwendet ein Komprimierungsverfahren, das die integrierte Funktion nicht unterstützt
+err.lzh_header=LZH-Dateien mit diesem Header-Format werden nicht unterstützt
+err.lzh_bad=Dies ist keine lesbare LZH-Datei
+err.lzh_method=Nicht unterstütztes Komprimierungsverfahren: {1}
+err.lzh_extract=Die Datei konnte nicht aus der LZH-Datei entpackt werden (die Daten sind möglicherweise beschädigt)
+err.folder_open=Der Ordner kann nicht geöffnet werden: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Ordner der Sprachdateien. Ein relativer Pfad gilt ab dem Ordner von spiviewer64.exe („.“ = der Ordner von spiviewer64.exe selbst).\nLeer: lang (der Ordner „lang“ im Ordner von spiviewer64.exe).
+ini.language=Sprachdatei für die Texte auf dem Bildschirm (UTF-8-Text mit BOM). Ein relativer Pfad gilt ab dem Ordner unter Dir.\nWird die Datei nicht gefunden, wird das im Programm integrierte Japanisch verwendet. Standard: ja_jp.txt\nÄnderungen werden beim nächsten Start von spiviewer64 wirksam.
+ini.plugin=Ordner der Susie-Plug-Ins (*.spi). Mit einem Texteditor bearbeiten.\nLeer: der Ordner von spiviewer64.exe (ein relativer Pfad gilt ab dem Ordner von spiviewer64.exe).
+ini.thumbsize=Größe der Miniaturansichten in Pixel (längere Seite, {1} bis {2}, Standard {3}).\nDer Wert gilt für eine Anzeigeskalierung von 100 % in Windows (bei 150 % werden die Miniaturansichten 1,5-mal so groß angezeigt).
+ini.closebuttonsize=Größe der Schließen-Schaltfläche der Bildfenster (das × oben links; Breite = Höhe in Pixel, {1} bis {2}, Standard {3}).\nDer Wert gilt für eine Anzeigeskalierung von 100 % in Windows. Ist das Fenster weniger als doppelt so breit oder hoch, wird sie nicht angezeigt.\nOb sie angezeigt wird: [View] CloseButton (auch im Menü „Einstellungen“).
+ini.theme=Farbmodus (0: Windows-Einstellung verwenden, 1: hell, 2: dunkel. Standard: 2)
+ini.foldercolor=Ordnerfarbe: {1}. Standard: Blue
+ini.archivecolor=Archivfarbe: {1}. Standard: Kraft
+ini.spzcolor=Farbe des Miniaturansichts-Caches (.spz): {1}. Standard: Teal
+ini.bookmarkcolor=Farbe der Lesezeichen, die mit der Taste M oder [Lesezeichen setzen] gesetzt werden (später auch über Rechtsklick > [Lesezeichen-Farbe] änderbar): {1}. Standard: Purple
+ini.otherfiles=Dateien, die nicht als Bild gelesen werden können (Hide: nicht anzeigen, Show: mit Dokumentsymbol anzeigen. Standard: Hide)
+ini.brokenfiles=Beschädigte Bilder, die nicht geladen werden können (Hide: aus dem Katalog entfernen, Show: mit ×-Symbol anzeigen. Standard: Hide)
+ini.statusalign=Ausrichtung des Texts in der Statusleiste (Left, Center oder Right. Standard: Right)
+ini.autorefresh=Automatisch aktualisieren, wenn in einem im Katalog geöffneten Ordner Dateien hinzugefügt, gelöscht oder umbenannt werden (1: ja, 0: nein)
+ini.delayms=Wartezeit nach einer Änderung bis zur Aktualisierung (Millisekunden, 200 bis 10000, Standard 1000).\nJede neue Änderung startet die Wartezeit neu, daher wird während eines großen Kopiervorgangs erst nach dessen Ende aktualisiert.
+ini.font=Schriftart und -größe von Ordnerbaum und Katalog (Dateinamen und QuickInfos).\nLeer: die Schriftart font.default der Sprachdatei (ist auch diese leer, die Windows-Standardschrift).\nDen Schriftnamen unverändert eintragen, zum Beispiel Segoe UI, Yu Gothic UI oder Meiryo\n(englische Namen werden empfohlen; ein nicht gefundener Name ergibt die Standardschrift).\nDie Größe in Punkt (6 bis 72, Dezimalzahlen möglich), zum Beispiel 14.
+ini.nowrite=Niemals Miniaturansichts-Caches (.spz) schreiben (1: nie schreiben, 0: schreiben. Standard: 0).\nMit 1 wird keine .spz-Datei erstellt, aktualisiert oder neu erstellt (gelöscht), und auch F6 speichert keine.\nFür Umgebungen, in denen das Schreiben in geöffnete Ordner (und die Ordner von Archiven) nicht erlaubt ist.\nVorhandene .spz-Dateien werden weiterhin gelesen und für die Miniaturansichten verwendet (aber nicht verändert).\nÄnderungen werden beim nächsten Start von spiviewer64 wirksam.
+ini.singleinstance=Nur eine Instanz von spiviewer64 gleichzeitig ausführen (1: ja, 0: nein. Standard: 1).\nMit 1 öffnet ein erneuter Start die Dateien im bereits laufenden spiviewer64.\nMit 0 läuft jeder Start als eigenständiges spiviewer64.
+ini.memory=Speichergrenze für Bilder (MB). Mit einem Texteditor bearbeiten. 0: unbegrenzt (mindestens 256).\nBeim ersten Start wurde der kleinste Wert aus „50 % des installierten Arbeitsspeichers“, „80 % des damals freien Arbeitsspeichers“\nund „installierter Arbeitsspeicher − 4 GB“ (mindestens 1024) eingestellt. Installierter Arbeitsspeicher: {1} MB

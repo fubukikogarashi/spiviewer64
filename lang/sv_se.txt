@@ -1,0 +1,273 @@
+﻿; spiviewer64 localization file: Svenska (Swedish)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=sv
+fmt.thousands= 
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=Filer som stöds
+dlg.filter_all=Alla filer
+dlg.open_folder=Öppna mapp
+err.file_not_found=Filen hittades inte:\n{1}
+err.spz_no_archive=Arkivet för den här miniatyrcachen hittades inte:\n{1}
+err.explorer=Utforskaren kunde inte öppnas:\n{1}
+err.plugin_start=Insticksprogrammen kunde inte startas:\n{1}
+
+; ---- settings menu
+menu.pluginlist=&Lista över inlästa insticksprogram
+menu.smooth=&Jämna ut förstorade bilder
+menu.gifsmooth=Jämna ut även &GIF-bilder
+menu.autofit=&Anpassa bilder till fönstret automatiskt
+menu.smallat100=Behåll små bilder i &originalstorlek
+menu.prefetch=Läs in nästa bild i &förväg
+menu.gifanim=&Spela upp GIF-animeringar
+menu.keeprotation=Behåll &rotationen för nästa bild
+menu.reversekeys=&Vänd tangenterna för nästa / föregående bild
+menu.closebutton=V&isa stängningsknappen (×)
+menu.wheel.zoom=Upp: zooma in / Ned: zooma ut / Dra med hjulet nedtryckt: &flytta bilden
+menu.wheel.zoommag=Upp: zooma in / Ned: zooma ut / Håll nedtryckt: &zooma till 200 %
+menu.wheel.page=Upp: föregående &bild / Ned: nästa bild / Håll nedtryckt: zooma till 200 %
+menu.wheel.pagerev=Upp: &nästa bild / Ned: föregående bild / Håll nedtryckt: zooma till 200 %
+menu.wheel=&Mushjulet i bildfönstret
+menu.catalogtabs=Öppna gallerier i fli&kar
+menu.restorecatalogs=Återställ gallerier från föregående s&ession
+menu.windowlist=Visa fö&nsterlistan
+menu.windowlisttopmost=Fönsterlistan allti&d överst
+menu.theme.light=&Ljust
+menu.theme.dark=&Mörkt
+menu.theme.system=Använd &systeminställningen
+menu.theme=&Tema
+menu.sort.name=Sortera efter &namn\tCtrl+1
+menu.sort.time=Sortera efter &ändringsdatum\tCtrl+2
+menu.sort.asc=&Stigande\tCtrl+3
+menu.sort.desc=&Fallande\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Insticksprogram
+plugins.dir=Mapp för insticksprogram: {1}
+plugins.dir_blank=([Plugin] Dir i spiviewer64.ini är tomt, så mappen för spiviewer64.exe används.)
+plugins.dir_missing=(Mappen ”{1}” som anges i [Plugin] Dir i spiviewer64.ini hittades inte, så mappen för spiviewer64.exe används.)
+plugins.how_to_change=Om du vill ändra den redigerar du [Plugin] Dir i spiviewer64.ini i en textredigerare (ändringen gäller nästa gång spiviewer64 startas).
+plugins.none=Inga insticksprogram har lästs in.
+plugins.archive=[Arkiv] {1}
+plugins.image=[Bild] {1}
+plugins.wic=Vanliga format som PNG, JPEG, BMP, GIF och TIFF visas utan insticksprogram med bildfunktionen som är inbyggd i Windows (WIC).
+unit.mb={1} MB
+mem.used=Använt minne: {1}
+mem.detail=(program {1} + värd för insticksprogram {2})
+mem.images=   Bilder: {1} av {2}
+mem.images_nolimit=   Bilder: {1} (ingen gräns)
+windows.count=Öppna fönster: {1} ({2}, {3})
+windows.catalogs.one={1} galleri
+windows.catalogs.other={1} gallerier
+windows.images.one={1} bild
+windows.images.other={1} bilder
+about.ini=Inställningsfil: {1}
+about.lang=Språkfil: {1}
+about.lang_builtin=Språkfil: inbyggd (japanska)
+wl.title=Fönsterlista
+
+; ---- catalog window
+cat.unknown_time=Okänt
+fmt.date={1}-{2}-{3}
+fmt.time={1}:{2}:{3}
+fmt.am=fm
+fmt.pm=em
+fmt.datetime={1} {2}
+unit.bytes.one={1} byte
+unit.bytes.other={1} byte
+cat.title_empty={1} - Galleri
+cat.tab_empty=Galleri
+err.spz_nowrite=Skrivning av miniatyrcacher (.spz) är avstängd i inställningarna.\n([Cache] NoWrite=1 i INI-filen)
+err.spz_blocked=Det går inte att spara en miniatyrcache (.spz) i den här mappen.\n(Cacher sparas aldrig i roten på en enhet, i systemmappar som Windows och Program Files eller i dolda mappar.)
+err.marks_save=Bokmärkena kunde inte sparas (det går inte att skriva miniatyrcachen .spz):\n{1}
+err.no_marks=Det finns inga filer med bokmärken i den här mappen (det här arkivet).
+ask.clear_marks=Vill du ta bort alla bokmärken i den här mappen (det här arkivet)?
+err.spz_save=Miniatyrcachen kunde inte sparas:\n{1}
+color.purple=Lila
+color.blue=Ljusblå
+color.teal=Blågrön
+color.green=Grön
+color.amber=Bärnsten
+color.red=Röd
+color.kraft=Kraftpapper
+color.graphite=Grafit
+color.navy=Marinblå
+color.pink=Rosa
+color.white=Vit
+color.gray=Grå
+status.mark=Bokmärkt
+status.counts={1}    {2}
+status.files.one={1} fil
+status.files.other={1} filer
+status.folders.one={1} mapp
+status.folders.other={1} mappar
+status.markfilter=(endast bokmärkta)
+status.spz=[Miniatyrcache: {1} kB]
+cat.drop_hint=Släpp bilder, mappar eller arkiv här\neller öppna dem från menyn Arkiv.
+cat.no_files=Det finns inga filer att visa
+cat.load_failed=Kunde inte läsas in
+
+; ---- catalog menu bar
+menu.open=&Öppna...\tCtrl+O
+menu.openfolder=Öppna &mapp...\tCtrl+Skift+O
+menu.newcatalog=&Nytt gallerifönster\tCtrl+N
+menu.newtab=&Ny flik\tCtrl+N
+menu.up=&Upp en nivå\tBacksteg
+menu.refresh=Upp&datera\tF5
+menu.close=&Stäng\tCtrl+W
+menu.closetab=&Stäng flik\tCtrl+W
+menu.exit=Stäng alla och a&vsluta
+menu.file=&Arkiv
+menu.thumb.xs=Mycket små miniatyrer
+menu.thumb.s=Små miniatyrer
+menu.thumb.m=Medelstora miniatyrer
+menu.thumb.l=Stora miniatyrer
+menu.thumb.xl=Mycket stora miniatyrer
+menu.showtree=&Mappträd\tCtrl+T
+menu.statusbar=S&tatusfält
+menu.previewonly=Endast &bilder som kan förhandsvisas
+menu.makethumbs=Spara miniatyrer i &cachen (.spz)\tF6
+menu.rebuildcache=&Återskapa miniatyrcachen
+menu.markclear=Ta bort a&lla bokmärken
+menu.marktoggle=Lägg till/ta bort b&okmärke\tM
+menu.markcolor=Bokmärkesfä&rg
+menu.marknext=Nästa bokmär&ke\tB
+menu.markprev=Föregående bokmärk&e\tSkift+B
+menu.markfilter=Endast f&iler med bokmärke
+menu.view=&Visa
+menu.settings=&Inställningar
+menu.about=&Om spiviewer64
+menu.meminfo_blank=Använt minne: -
+menu.wincount_blank=Öppna fönster: -
+menu.help=&Hjälp
+
+; ---- catalog context menus
+ctx.tree.opentab=Öppna i ny flik
+ctx.tree.openwindow=Öppna i nytt fönster
+ctx.tree.collapseothers=Dölj alla utom den aktuella mappen
+ctx.tree.collapseall=Dölj alla mappar
+ctx.open=Öppna\tRetur
+ctx.opentab=Öppna i ny flik\tSkift+Retur
+ctx.newtab=Öppna ny flik\tCtrl+N
+ctx.openwindow=Öppna i nytt gallerifönster\tSkift+Retur
+ctx.explorer=Visa i Utforskaren
+ctx.markoff=Ta bort bokmärke\tM
+ctx.markon=Lägg till bokmärke\tM
+ctx.markcolor=Bokmärkesfärg
+ctx.up=Upp en nivå\tBacksteg
+ctx.refresh=Uppdatera\tF5
+ctx.makethumbs=Spara miniatyrer i cachen (.spz)\tF6
+ctx.sort=Sortera efter
+
+; ---- image window
+img.loading=Läser in...
+img.rotation=Roterad {1}°
+img.paused=Pausad
+img.size={1} × {2}
+img.zoom={1} %
+err.no_dib=Det finns inte tillräckligt med minne (bitmappen för visning kan inte skapas)
+img.load_failed=Den här bilden kunde inte läsas in.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Nästa bild\t→ / Blanksteg
+imgctx.prev=Föregående bild\t← / Backsteg
+imgctx.first=Första bilden\tHome
+imgctx.last=Sista bilden\tEnd
+imgctx.fit=Anpassa till fönstret\t0
+imgctx.actual=Verklig storlek\t1
+imgctx.zoomin=Zooma in\t+
+imgctx.zoomout=Zooma ut\t-
+imgctx.fullscreen=Helskärm\tRetur
+imgctx.rotright=Rotera 90° medurs
+imgctx.rotleft=Rotera 90° moturs
+imgctx.animreplay=Spela upp GIF-animeringen igen\tDubbelklick
+imgctx.animpause=Pausa GIF-animeringen\tDubbelklick
+ctx.marknext=Nästa bokmärke\tB
+ctx.markprev=Föregående bokmärke\tSkift+B
+imgctx.catalog=Öppna galleri\tC
+imgctx.open=Öppna fil...\tCtrl+O
+imgctx.settings=Inställningar
+imgctx.close=Stäng\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=Filen kan inte öppnas
+host.plugin_failed=Insticksprogrammet kunde inte avkoda filen
+host.no_image_plugin=Inget bildinsticksprogram har stöd för den här filen
+host.empty_data=Datan är tom
+host.no_memory=Slut på minne
+host.bad_path=Sökvägen innehåller tecken som insticksprogrammen inte kan hantera (och det finns inget kort filnamn att konvertera den till)
+host.arc_failed=Arkivet kunde inte läsas
+host.no_arc_plugin=Inget arkivinsticksprogram har stöd för den här filen
+host.arc_no_entry=Filen hittades inte i arkivet
+host.arc_extract_failed=Filen kunde inte extraheras från arkivet
+host.no_extract_data=Den extraherade datan kunde inte hämtas
+
+; ---- plug-in relay
+err.host_crash=Värden för insticksprogram (spihost32.exe) avslutades oväntat.\nEtt insticksprogram kan ha kraschat när den här filen bearbetades. Värden startas om automatiskt nästa gång den behövs.
+err.host_missing=spihost32.exe hittades inte (placera den i samma mapp som spiviewer64.exe)
+err.pipe=Det gick inte att skapa en pipe
+err.host_start=spihost32.exe kunde inte startas
+err.plugin_dir_unset=Ingen mapp för insticksprogram har angetts ([Plugin] Dir i spiviewer64.ini)
+err.host_crash_load=spihost32.exe avslutades när insticksprogrammen lästes in (ett av dem kan vara felaktigt)
+err.no_memory=Det finns inte tillräckligt med minne
+err.bad_size=Ogiltig datastorlek
+
+; ---- loading errors
+err.mem_limit=Den här bilden kan inte läsas in eftersom minnesgränsen ({1} MB) har nåtts.\nStäng andra bildfönster eller ändra [Memory] LimitMB i spiviewer64.ini.
+err.image_broken=Bilden kan inte läsas in (filen är skadad eller formatet stöds inte)
+err.image=Bilden kan inte läsas in
+err.cant_open=Filen kan inte öppnas
+err.cant_read=Filen kan inte läsas
+err.arc_no_entry=Filen hittades inte i arkivet
+err.too_large=Filen är för stor
+err.zip_bad=Det här är ingen läsbar ZIP-fil
+err.zip_password=Lösenordsskyddade ZIP-filer stöds inte
+err.zip_extract=Filen kunde inte extraheras från ZIP-filen (komprimeringsmetoden kanske inte stöds)
+err.rar_password=Lösenordsskyddade RAR-filer stöds inte
+err.rar_bad=Det här är ingen läsbar RAR-fil
+err.rar_list=Innehållet i RAR-filen kunde inte läsas
+err.rar_read=RAR-filen kunde inte läsas
+err.rar_extract=Filen kunde inte extraheras från RAR-filen
+err.builtin_method=Den använder en komprimeringsmetod som den inbyggda funktionen inte har stöd för
+err.lzh_header=LZH-filer med det här rubrikformatet stöds inte
+err.lzh_bad=Det här är ingen läsbar LZH-fil
+err.lzh_method=Komprimeringsmetoden stöds inte: {1}
+err.lzh_extract=Filen kunde inte extraheras från LZH-filen (datan kan vara skadad)
+err.folder_open=Mappen kan inte öppnas: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Mapp för språkfilerna. En relativ sökväg utgår från mappen för spiviewer64.exe (”.” = själva mappen för spiviewer64.exe).\nTomt: lang (mappen lang i mappen för spiviewer64.exe).
+ini.language=Språkfil för texten på skärmen (UTF-8-text med BOM). En relativ sökväg utgår från mappen i Dir.\nOm filen inte hittas används den japanska text som är inbyggd i programmet. Standard: ja_jp.txt\nÄndringar gäller nästa gång spiviewer64 startas.
+ini.plugin=Mapp för Susie-insticksprogram (*.spi). Redigera den i en textredigerare.\nTomt: mappen för spiviewer64.exe (en relativ sökväg utgår från mappen för spiviewer64.exe).
+ini.thumbsize=Miniatyrernas storlek i pixlar (den längre sidan, {1} till {2}, standard {3}).\nDet här är storleken vid skalningen 100 % i Windows (vid 150 % blir miniatyrerna 1,5 gånger så stora).
+ini.closebuttonsize=Storlek på stängningsknappen i bildfönster (× uppe till vänster; bredd = höjd i pixlar, {1} till {2}, standard {3}).\nVärdet gäller för 100 % skalning i Windows. Knappen visas inte när fönstret är mindre än dubbelt så brett eller högt.\nOm den visas: [View] CloseButton (även i menyn Inställningar).
+ini.theme=Tema (0: använd inställningen i Windows, 1: ljust, 2: mörkt. Standard: 2)
+ini.foldercolor=Mappfärg: {1}. Standard: Blue
+ini.archivecolor=Arkivfärg: {1}. Standard: Kraft
+ini.spzcolor=Färg för miniatyrcachen (.spz): {1}. Standard: Teal
+ini.bookmarkcolor=Färg på bokmärken som läggs till med M-tangenten eller [Lägg till bokmärke] (kan ändras senare med högerklick > [Bokmärkesfärg]): {1}. Standard: Purple
+ini.otherfiles=Filer som inte kan läsas som bilder (Hide: visas inte, Show: visas med en dokumentikon. Standard: Hide)
+ini.brokenfiles=Skadade bilder som inte kan läsas in (Hide: tas bort från galleriet, Show: visas med en ×-ikon. Standard: Hide)
+ini.statusalign=Justering av texten i statusfältet (Left, Center eller Right. Standard: Right)
+ini.autorefresh=Uppdatera automatiskt när filer läggs till, tas bort eller byter namn i en mapp som är öppen i ett galleri (1: ja, 0: nej)
+ini.delayms=Väntetid efter en ändring innan uppdateringen (millisekunder, 200 till 10000, standard 1000).\nVarje ny ändring startar om väntetiden, så under en stor kopiering uppdateras ingenting förrän den är klar.
+ini.font=Teckensnitt och storlek för texten i mappträdet och galleriet (filnamn och knappbeskrivningar).\nTomt: teckensnittet font.default i språkfilen (om även det är tomt, standardteckensnittet i Windows).\nSkriv teckensnittets namn som det är, till exempel Segoe UI, Yu Gothic UI eller Meiryo\n(engelska namn rekommenderas; ett namn som inte hittas ger standardteckensnittet).\nStorleken anges i punkter (6 till 72, decimaler tillåts), till exempel 14.
+ini.nowrite=Skriv aldrig miniatyrcacher (.spz) (1: skriv aldrig, 0: skriv. Standard: 0).\nMed 1 skapas, uppdateras eller återskapas (tas bort) ingen .spz-fil, och F6 sparar inte heller någon.\nFör miljöer där det inte är tillåtet att skriva filer i de mappar som öppnas (och arkivens mappar).\nBefintliga .spz-filer läses fortfarande och används för miniatyrerna (de ändras inte).\nÄndringar gäller nästa gång spiviewer64 startas.
+ini.singleinstance=Kör bara en instans av spiviewer64 åt gången (1: ja, 0: nej. Standard: 1).\nMed 1 öppnas filerna i den spiviewer64 som redan körs när du startar spiviewer64 igen.\nMed 0 körs varje start som ett separat spiviewer64.
+ini.memory=Minnesgräns för bilder (MB). Redigera den i en textredigerare. 0: ingen gräns (minst 256).\nVid första starten valdes det minsta av ”50 % av det installerade minnet”, ”80 % av det minne som var ledigt då”\noch ”installerat minne − 4 GB” (minst 1024). Installerat minne: {1} MB

@@ -1,0 +1,268 @@
+﻿; spiviewer64 localization file: 한국어 (Korean)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Malgun Gothic
+plural.rule=ko
+fmt.thousands=,
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=지원되는 파일
+dlg.filter_all=모든 파일
+dlg.open_folder=폴더 열기
+err.file_not_found=파일을 찾을 수 없습니다:\n{1}
+err.spz_no_archive=이 캐시에 해당하는 압축 파일을 찾을 수 없습니다:\n{1}
+err.explorer=파일 탐색기를 열 수 없습니다:\n{1}
+err.plugin_start=플러그인을 준비하지 못했습니다:\n{1}
+
+; ---- settings menu
+menu.pluginlist=불러온 플러그인 목록(&L)
+menu.smooth=확대할 때 부드럽게 표시(&I)
+menu.gifsmooth=GIF 이미지도 부드럽게 표시(&G)
+menu.autofit=이미지를 창에 자동으로 맞추기(&A)
+menu.smallat100=작은 이미지는 원래 크기로 열기(&O)
+menu.prefetch=다음 이미지를 미리 불러오기(&R)
+menu.gifanim=GIF 애니메이션 재생(&P)
+menu.keeprotation=다음 이미지에서도 회전 유지(&K)
+menu.reversekeys=다음/이전 이미지 키 반대로(&V)
+menu.closebutton=닫기 버튼(×) 표시(&X)
+menu.wheel.zoom=위: 확대 / 아래: 축소 / 누르고 드래그: 창 안에서 이동(&M)
+menu.wheel.zoommag=위: 확대 / 아래: 축소 / 누르고 있는 동안: 2배 확대(&Z)
+menu.wheel.page=위: 이전 이미지 / 아래: 다음 이미지 / 누르고 있는 동안: 2배 확대(&P)
+menu.wheel.pagerev=위: 다음 이미지 / 아래: 이전 이미지 / 누르고 있는 동안: 2배 확대(&N)
+menu.wheel=이미지 창의 마우스 휠(&W)
+menu.catalogtabs=카탈로그를 탭으로 표시(&B)
+menu.restorecatalogs=시작할 때 이전 카탈로그 복원(&S)
+menu.windowlist=현재 창 목록 표시(&N)
+menu.windowlisttopmost=창 목록 항상 위에 표시(&Y)
+menu.theme.light=라이트(&L)
+menu.theme.dark=다크(&D)
+menu.theme.system=Windows 설정에 맞추기(&S)
+menu.theme=테마(&T)
+menu.sort.name=파일 이름순(&N)\tCtrl+1
+menu.sort.time=수정한 날짜순(&U)\tCtrl+2
+menu.sort.asc=오름차순(&A)\tCtrl+3
+menu.sort.desc=내림차순(&D)\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=플러그인 목록
+plugins.dir=플러그인 폴더: {1}
+plugins.dir_blank=(spiviewer64.ini의 [Plugin] Dir가 비어 있어 spiviewer64.exe의 폴더를 사용합니다.)
+plugins.dir_missing=(spiviewer64.ini의 [Plugin] Dir에 지정한 폴더 "{1}"을(를) 찾을 수 없어 spiviewer64.exe의 폴더를 사용합니다.)
+plugins.how_to_change=변경하려면 spiviewer64.ini의 [Plugin] Dir를 텍스트 편집기로 수정하세요(다음 시작 때 적용).
+plugins.none=불러온 플러그인이 없습니다.
+plugins.archive=[압축] {1}
+plugins.image=[이미지] {1}
+plugins.wic=PNG, JPEG, BMP, GIF, TIFF 등의 일반적인 형식은 플러그인 없이 Windows에 기본 제공되는 이미지 기능(WIC)으로 표시합니다.
+unit.mb={1} MB
+mem.used=사용 메모리: {1}
+mem.detail=(프로그램 {1} + 플러그인 호스트 {2})
+mem.images=   이미지: {1} / 상한 {2}
+mem.images_nolimit=   이미지: {1} / 상한 없음
+windows.count=열린 창: {1}개 ({2}, {3})
+windows.catalogs=카탈로그 {1}개
+windows.images=이미지 {1}개
+about.ini=설정 파일: {1}
+about.lang=언어 파일: {1}
+about.lang_builtin=언어 파일: 내장(일본어)
+wl.title=창 목록
+
+; ---- catalog window
+cat.unknown_time=알 수 없음
+fmt.date={1}. {4}. {5}.
+fmt.time={5} {4}:{2}:{3}
+fmt.am=오전
+fmt.pm=오후
+fmt.datetime={1} {2}
+unit.bytes={1}바이트
+cat.title_empty={1} - 카탈로그
+cat.tab_empty=카탈로그
+err.spz_nowrite=썸네일 캐시(.spz) 쓰기가 설정에서 금지되어 있습니다.\n(INI 파일의 [Cache] NoWrite=1)
+err.spz_blocked=이 폴더에는 썸네일 캐시(.spz)를 저장할 수 없습니다.\n(드라이브의 루트, Windows·Program Files 등의 폴더, 숨김 폴더에는 저장하지 않습니다)
+err.marks_save=책갈피를 저장하지 못했습니다(썸네일 캐시(.spz)에 쓸 수 없습니다):\n{1}
+err.no_marks=이 폴더(압축 파일)에는 책갈피가 달린 파일이 없습니다.
+ask.clear_marks=이 폴더(압축 파일)의 책갈피를 모두 제거하시겠습니까?
+err.spz_save=썸네일 캐시를 저장하지 못했습니다:\n{1}
+color.purple=보라 (Purple)
+color.blue=하늘색 (Blue)
+color.teal=청록 (Teal)
+color.green=초록 (Green)
+color.amber=호박색 (Amber)
+color.red=빨강 (Red)
+color.kraft=크라프트 (Kraft)
+color.graphite=흑연색 (Graphite)
+color.navy=남색 (Navy)
+color.pink=분홍 (Pink)
+color.white=흰색 (White)
+color.gray=회색 (Gray)
+status.mark=책갈피
+status.counts={1}    {2}
+status.files=파일 {1}개
+status.folders=폴더 {1}개
+status.markfilter=(책갈피만 표시)
+status.spz=[썸네일 캐시: {1}KB]
+cat.drop_hint=이미지·폴더·압축 파일을 여기에 끌어다 놓거나\n[파일] 메뉴에서 여세요.
+cat.no_files=표시할 파일이 없습니다
+cat.load_failed=불러오지 못함
+
+; ---- catalog menu bar
+menu.open=열기(&O)...\tCtrl+O
+menu.openfolder=폴더 열기(&F)...\tCtrl+Shift+O
+menu.newcatalog=새 카탈로그 창(&N)\tCtrl+N
+menu.newtab=새 탭(&N)\tCtrl+N
+menu.up=상위 폴더로(&U)\tBackspace
+menu.refresh=새로 고침(&R)\tF5
+menu.close=닫기(&C)\tCtrl+W
+menu.closetab=탭 닫기(&C)\tCtrl+W
+menu.exit=모두 닫고 종료(&X)
+menu.file=파일(&F)
+menu.thumb.xs=썸네일 아주 작게
+menu.thumb.s=썸네일 작게
+menu.thumb.m=썸네일 보통
+menu.thumb.l=썸네일 크게
+menu.thumb.xl=썸네일 아주 크게
+menu.showtree=폴더 트리(&T)\tCtrl+T
+menu.statusbar=상태 표시줄(&S)
+menu.previewonly=미리 볼 수 있는 이미지만 보기(&P)
+menu.makethumbs=썸네일을 캐시(.spz)에 저장(&M)\tF6
+menu.rebuildcache=썸네일 캐시 다시 만들기(&B)
+menu.markclear=책갈피 모두 제거(&L)
+menu.marktoggle=책갈피 달기 / 제거(&O)\tM
+menu.markcolor=책갈피 색(&G)
+menu.marknext=다음 책갈피로(&X)\tB
+menu.markprev=이전 책갈피로(&R)\tShift+B
+menu.markfilter=책갈피가 있는 파일만 보기(&K)
+menu.view=보기(&V)
+menu.settings=설정(&S)
+menu.about=spiviewer64 정보(&A)
+menu.meminfo_blank=사용 메모리: -
+menu.wincount_blank=열린 창: -
+menu.help=도움말(&H)
+
+; ---- catalog context menus
+ctx.tree.opentab=새 탭에서 열기
+ctx.tree.openwindow=새 창에서 열기
+ctx.tree.collapseothers=현재 열린 폴더 외에는 모두 접기
+ctx.tree.collapseall=모든 폴더 접기
+ctx.open=열기\tEnter
+ctx.opentab=새 탭에서 열기\tShift+Enter
+ctx.newtab=새 탭 열기\tCtrl+N
+ctx.openwindow=새 카탈로그 창에서 열기\tShift+Enter
+ctx.explorer=파일 탐색기에서 보기
+ctx.markoff=책갈피 제거\tM
+ctx.markon=책갈피 달기\tM
+ctx.markcolor=책갈피 색
+ctx.up=상위 폴더로\tBackspace
+ctx.refresh=새로 고침\tF5
+ctx.makethumbs=썸네일을 캐시(.spz)에 저장\tF6
+ctx.sort=정렬
+
+; ---- image window
+img.loading=불러오는 중...
+img.rotation=회전 {1}°
+img.paused=일시 정지됨
+img.size={1}x{2}
+img.zoom={1}%
+err.no_dib=메모리가 부족합니다(표시용 비트맵을 만들 수 없습니다)
+img.load_failed=이 이미지를 불러오지 못했습니다.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=다음 이미지\t→ / Space
+imgctx.prev=이전 이미지\t← / Backspace
+imgctx.first=첫 이미지\tHome
+imgctx.last=마지막 이미지\tEnd
+imgctx.fit=창에 맞추기\t0
+imgctx.actual=원래 크기\t1
+imgctx.zoomin=확대\t+
+imgctx.zoomout=축소\t-
+imgctx.fullscreen=전체 화면\tEnter
+imgctx.rotright=오른쪽으로 90도 회전
+imgctx.rotleft=왼쪽으로 90도 회전
+imgctx.animreplay=GIF 애니메이션 다시 재생\t더블 클릭
+imgctx.animpause=GIF 애니메이션 일시 정지\t더블 클릭
+ctx.marknext=다음 책갈피로\tB
+ctx.markprev=이전 책갈피로\tShift+B
+imgctx.catalog=카탈로그 열기\tC
+imgctx.open=파일 열기...\tCtrl+O
+imgctx.settings=설정
+imgctx.close=닫기\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=파일을 열 수 없습니다
+host.plugin_failed=플러그인으로 디코딩하지 못했습니다
+host.no_image_plugin=지원하는 이미지 플러그인이 없습니다
+host.empty_data=데이터가 비어 있습니다
+host.no_memory=메모리 부족
+host.bad_path=경로에 플러그인이 처리할 수 없는 문자가 있습니다(짧은 파일 이름도 없어 변환할 수 없습니다)
+host.arc_failed=압축 파일을 읽지 못했습니다
+host.no_arc_plugin=지원하는 압축 플러그인이 없습니다
+host.arc_no_entry=압축 파일 안에서 파일을 찾을 수 없습니다
+host.arc_extract_failed=압축 파일에서 추출하지 못했습니다
+host.no_extract_data=추출한 데이터를 가져올 수 없습니다
+
+; ---- plug-in relay
+err.host_crash=플러그인 호스트(spihost32.exe)가 예기치 않게 종료되었습니다.\n이 파일을 처리하는 중에 플러그인이 중단되었을 수 있습니다. 다음에 필요할 때 자동으로 다시 시작됩니다.
+err.host_missing=spihost32.exe를 찾을 수 없습니다(spiviewer64.exe와 같은 폴더에 두세요)
+err.pipe=파이프를 만들 수 없습니다
+err.host_start=spihost32.exe를 시작할 수 없습니다
+err.plugin_dir_unset=플러그인 폴더가 설정되어 있지 않습니다(spiviewer64.ini의 [Plugin] Dir)
+err.host_crash_load=플러그인을 불러오는 중에 spihost32.exe가 비정상 종료되었습니다(문제가 있는 플러그인이 포함되어 있을 수 있습니다)
+err.no_memory=메모리가 부족합니다
+err.bad_size=데이터 크기가 올바르지 않습니다
+
+; ---- loading errors
+err.mem_limit=메모리 사용 상한({1} MB)에 도달하여 불러올 수 없습니다.\n다른 이미지 창을 닫거나 spiviewer64.ini의 [Memory] LimitMB를 변경하세요.
+err.image_broken=이미지를 불러올 수 없습니다(파일이 손상되었거나 지원하지 않는 형식입니다)
+err.image=이미지를 불러올 수 없습니다
+err.cant_open=파일을 열 수 없습니다
+err.cant_read=파일을 읽을 수 없습니다
+err.arc_no_entry=압축 파일 안에서 파일을 찾을 수 없습니다
+err.too_large=파일이 너무 큽니다
+err.zip_bad=ZIP 파일로 읽을 수 없습니다
+err.zip_password=암호가 걸린 ZIP은 지원하지 않습니다
+err.zip_extract=ZIP에서 추출하지 못했습니다(지원하지 않는 압축 방식일 수 있습니다)
+err.rar_password=암호가 걸린 RAR은 지원하지 않습니다
+err.rar_bad=RAR 파일로 읽을 수 없습니다
+err.rar_list=RAR 목록을 읽을 수 없습니다
+err.rar_read=RAR을 읽지 못했습니다
+err.rar_extract=RAR에서 추출하지 못했습니다
+err.builtin_method=내장 기능에서 지원하지 않는 압축 방식이 포함되어 있습니다
+err.lzh_header=이 헤더 형식의 LZH는 지원하지 않습니다
+err.lzh_bad=LZH 파일로 읽을 수 없습니다
+err.lzh_method=지원하지 않는 압축 방식입니다: {1}
+err.lzh_extract=LZH에서 추출하지 못했습니다(데이터가 손상되었을 수 있습니다)
+err.folder_open=폴더를 열 수 없습니다: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=언어 파일이 있는 폴더. 상대 경로는 spiviewer64.exe 폴더 기준입니다(“.”이면 spiviewer64.exe와 같은 폴더).\n비어 있으면 lang(spiviewer64.exe 폴더 안의 lang 폴더)을 사용합니다.
+ini.language=화면에 표시하는 글자의 언어 파일(BOM이 있는 UTF-8 텍스트). 상대 경로는 Dir 폴더 기준입니다.\n찾을 수 없으면 프로그램에 내장된 일본어로 표시합니다. 기본값 ja_jp.txt\n변경은 spiviewer64를 다시 시작할 때부터 적용됩니다.
+ini.plugin=Susie 플러그인(*.spi)이 있는 폴더. 텍스트 편집기로 수정하세요.\n비어 있으면 spiviewer64.exe와 같은 폴더를 사용합니다(상대 경로는 spiviewer64.exe 폴더 기준).
+ini.thumbsize=썸네일 크기(가로세로 중 긴 쪽의 픽셀 수, {1}~{2}, 기본값 {3}).\nWindows 디스플레이 배율이 100%일 때의 크기입니다(150%이면 1.5배 크기로 표시됩니다).
+ini.closebuttonsize=이미지 창 닫기 버튼(왼쪽 위의 ×)의 크기(가로세로 같은 픽셀 수, {1}~{2}, 기본값 {3}).\nWindows 디스플레이 배율이 100%일 때의 값입니다. 창의 너비나 높이가 이 크기의 2배보다 작으면 표시하지 않습니다.\n표시 여부는 [View] CloseButton([설정] 메뉴에서도 바꿀 수 있습니다).
+ini.theme=테마(0: Windows 설정에 맞추기, 1: 라이트, 2: 다크. 기본값 2)
+ini.foldercolor=폴더 색: {1}. 기본값 Blue
+ini.archivecolor=압축 파일 색: {1}. 기본값 Kraft
+ini.spzcolor=썸네일 캐시(.spz) 색: {1}. 기본값 Teal
+ini.bookmarkcolor=M 키나 [책갈피 달기]로 책갈피를 달 때의 색(단 후에 오른쪽 클릭 → [책갈피 색]으로도 바꿀 수 있습니다): {1}. 기본값 Purple
+ini.otherfiles=이미지로 읽을 수 없는 종류의 파일(Hide: 표시하지 않음, Show: 문서 아이콘으로 표시. 기본값 Hide)
+ini.brokenfiles=손상되어 불러올 수 없는 이미지(Hide: 카탈로그에서 제외, Show: × 아이콘으로 표시. 기본값 Hide)
+ini.statusalign=상태 표시줄 글자 위치(Left: 왼쪽, Center: 가운데, Right: 오른쪽. 기본값 Right)
+ini.autorefresh=카탈로그에 열린 폴더에서 파일이 추가·삭제·이름 변경되면 자동으로 다시 읽기(1: 함, 0: 안 함)
+ini.delayms=변화를 감지한 후 다시 읽을 때까지의 대기 시간(밀리초, 200~10000, 기본값 1000).\n기다리는 동안 다음 변화가 있으면 다시 기다리므로, 대량 복사 중에는 끝날 때까지 다시 읽지 않습니다.
+ini.font=폴더 트리와 카탈로그(파일 이름과 도구 설명)의 글꼴과 크기.\n비어 있으면 언어 파일의 font.default 글꼴(그것도 비어 있으면 Windows 기본 글꼴)을 사용합니다.\n글꼴 이름은 Malgun Gothic, Segoe UI처럼 그대로 씁니다\n(영어 이름을 권장합니다. 찾을 수 없는 이름이면 기본 글꼴을 사용합니다).\n크기는 포인트(6~72, 소수 가능) 단위로, 예를 들어 14처럼 씁니다.
+ini.nowrite=썸네일 캐시(.spz)를 전혀 쓰지 않음(1: 쓰지 않음, 0: 씀. 기본값 0).\n1이면 .spz의 새로 만들기·자동 업데이트·다시 만들기(삭제)를 모두 하지 않습니다(F6 저장도 하지 않습니다).\n연 폴더(와 압축 파일이 있는 폴더)에 파일을 쓰는 것이 운영상 금지된 환경용입니다.\n이미 있는 .spz는 읽어서 썸네일 표시에 사용합니다(변경하지 않습니다).\n변경은 spiviewer64를 다시 시작할 때부터 적용됩니다.
+ini.singleinstance=spiviewer64를 동시에 하나만 실행(1: 함, 0: 안 함. 기본값 1).\n1이면 실행 중에 다시 시작했을 때 그 파일을 실행 중인 spiviewer64에서 엽니다.\n0이면 시작할 때마다 별개의 spiviewer64로 실행됩니다.
+ini.memory=이미지에 사용하는 메모리 상한(MB). 텍스트 편집기로 수정하세요. 0이면 상한 없음(최소 256).\n처음 시작할 때 "설치된 메모리의 50%", "그 시점 여유 메모리의 80%", "설치된 메모리 - 4GB"\n중 가장 작은 값(최소 1024)을 자동으로 설정했습니다. 설치된 메모리: {1} MB

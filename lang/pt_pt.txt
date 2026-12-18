@@ -1,0 +1,278 @@
+﻿; spiviewer64 localization file: Português (Portuguese, Portugal)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=pt_pt
+fmt.thousands= 
+fmt.group_min=2
+
+; ---- dialogs
+dlg.filter_supported=Ficheiros suportados
+dlg.filter_all=Todos os ficheiros
+dlg.open_folder=Abrir pasta
+err.file_not_found=Não foi possível encontrar o ficheiro:\n{1}
+err.spz_no_archive=Não foi possível encontrar o arquivo desta cache de miniaturas:\n{1}
+err.explorer=Não foi possível abrir o Explorador de Ficheiros:\n{1}
+err.plugin_start=Não foi possível iniciar os plug-ins:\n{1}
+
+; ---- settings menu
+menu.pluginlist=&Lista de plug-ins carregados
+menu.smooth=&Suavizar as imagens ampliadas
+menu.gifsmooth=Suavizar também as imagens &GIF
+menu.autofit=&Ajustar automaticamente as imagens à janela
+menu.smallat100=Manter as imagens pequenas no tamanho &original
+menu.prefetch=&Pré-carregar a imagem seguinte
+menu.gifanim=&Reproduzir animações GIF
+menu.keeprotation=Manter a rotação na imagem segu&inte
+menu.reversekeys=In&verter as teclas de imagem seguinte / anterior
+menu.closebutton=Mostrar o &botão de fechar (×)
+menu.wheel.zoom=Para cima: ampliar / Para baixo: reduzir / Arrastar com a roda premida: &mover a imagem
+menu.wheel.zoommag=Para cima: ampliar / Para baixo: reduzir / Manter premida: &zoom a 200%
+menu.wheel.page=Para cima: imagem &anterior / Para baixo: imagem seguinte / Manter premida: zoom a 200%
+menu.wheel.pagerev=Para cima: imagem &seguinte / Para baixo: imagem anterior / Manter premida: zoom a 200%
+menu.wheel=Roda do rato na janela de i&magem
+menu.catalogtabs=Abrir os catálogos em separa&dores
+menu.restorecatalogs=R&estaurar os catálogos da última sessão
+menu.windowlist=Mostrar a lista de &janelas
+menu.windowlisttopmost=Lista de janelas sempre por &cima
+menu.theme.light=&Claro
+menu.theme.dark=&Escuro
+menu.theme.system=Usar a definição do &sistema
+menu.theme=&Tema
+menu.sort.name=Ordenar por &nome\tCtrl+1
+menu.sort.time=Ordenar por data de &modificação\tCtrl+2
+menu.sort.asc=&Ascendente\tCtrl+3
+menu.sort.desc=&Descendente\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Plug-ins
+plugins.dir=Pasta dos plug-ins: {1}
+plugins.dir_blank=([Plugin] Dir no spiviewer64.ini está vazio, por isso é utilizada a pasta do spiviewer64.exe.)
+plugins.dir_missing=(Não foi encontrada a pasta "{1}" indicada em [Plugin] Dir no spiviewer64.ini, por isso é utilizada a pasta do spiviewer64.exe.)
+plugins.how_to_change=Para a alterar, edite [Plugin] Dir no spiviewer64.ini com um editor de texto (a alteração tem efeito no próximo arranque do spiviewer64).
+plugins.none=Não há plug-ins carregados.
+plugins.archive=[Arquivo] {1}
+plugins.image=[Imagem] {1}
+plugins.wic=Os formatos mais comuns, como PNG, JPEG, BMP, GIF e TIFF, são apresentados sem plug-ins através do componente de imagens incorporado no Windows (WIC).
+unit.mb={1} MB
+mem.used=Memória em utilização: {1}
+mem.detail=(programa {1} + anfitrião de plug-ins {2})
+mem.images=   Imagens: {1} de {2}
+mem.images_nolimit=   Imagens: {1} (sem limite)
+windows.count=Janelas abertas: {1} ({2}, {3})
+windows.catalogs.one={1} catálogo
+windows.catalogs.many={1} de catálogos
+windows.catalogs.other={1} catálogos
+windows.images.one={1} imagem
+windows.images.many={1} de imagens
+windows.images.other={1} imagens
+about.ini=Ficheiro de definições: {1}
+about.lang=Ficheiro de idioma: {1}
+about.lang_builtin=Ficheiro de idioma: incorporado (japonês)
+wl.title=Lista de janelas
+
+; ---- catalog window
+cat.unknown_time=Desconhecida
+fmt.date={3}/{2}/{1}
+fmt.time={1}:{2}:{3}
+fmt.am=AM
+fmt.pm=PM
+fmt.datetime={1} {2}
+unit.bytes.one={1} byte
+unit.bytes.many={1} de bytes
+unit.bytes.other={1} bytes
+cat.title_empty={1} - Catálogo
+cat.tab_empty=Catálogo
+err.spz_nowrite=A escrita de caches de miniaturas (.spz) está desativada nas definições.\n([Cache] NoWrite=1 no ficheiro INI)
+err.spz_blocked=Não é possível guardar uma cache de miniaturas (.spz) nesta pasta.\n(Nunca são guardadas na raiz de uma unidade, em pastas do sistema como Windows e Program Files, nem em pastas ocultas.)
+err.marks_save=Não foi possível guardar os marcadores (não é possível escrever a cache de miniaturas .spz):\n{1}
+err.no_marks=Nenhum ficheiro desta pasta (ou arquivo) tem marcador.
+ask.clear_marks=Remover todos os marcadores desta pasta (ou arquivo)?
+err.spz_save=Não foi possível guardar a cache de miniaturas:\n{1}
+color.purple=Roxo
+color.blue=Azul-claro
+color.teal=Azul-petróleo
+color.green=Verde
+color.amber=Âmbar
+color.red=Vermelho
+color.kraft=Papel kraft
+color.graphite=Grafite
+color.navy=Azul-marinho
+color.pink=Cor-de-rosa
+color.white=Branco
+color.gray=Cinzento
+status.mark=Com marcador
+status.counts={1}    {2}
+status.files.one={1} ficheiro
+status.files.many={1} de ficheiros
+status.files.other={1} ficheiros
+status.folders.one={1} pasta
+status.folders.many={1} de pastas
+status.folders.other={1} pastas
+status.markfilter=(só com marcador)
+status.spz=[Cache de miniaturas: {1} KB]
+cat.drop_hint=Largue aqui imagens, pastas ou arquivos\nou abra-os a partir do menu Ficheiro.
+cat.no_files=Não há ficheiros para mostrar
+cat.load_failed=Falha ao carregar
+
+; ---- catalog menu bar
+menu.open=&Abrir...\tCtrl+O
+menu.openfolder=Abrir &pasta...\tCtrl+Shift+O
+menu.newcatalog=&Nova janela de catálogo\tCtrl+N
+menu.newtab=&Novo separador\tCtrl+N
+menu.up=&Subir um nível\tRetrocesso
+menu.refresh=A&tualizar\tF5
+menu.close=&Fechar\tCtrl+W
+menu.closetab=&Fechar separador\tCtrl+W
+menu.exit=Fechar tudo e sa&ir
+menu.file=&Ficheiro
+menu.thumb.xs=Miniaturas muito pequenas
+menu.thumb.s=Miniaturas pequenas
+menu.thumb.m=Miniaturas médias
+menu.thumb.l=Miniaturas grandes
+menu.thumb.xl=Miniaturas muito grandes
+menu.showtree=Árvore de &pastas\tCtrl+T
+menu.statusbar=Barra de &estado
+menu.previewonly=Só imagens com pré-&visualização
+menu.makethumbs=&Guardar miniaturas na cache (.spz)\tF6
+menu.rebuildcache=&Reconstruir a cache de miniaturas
+menu.markclear=Remover &todos os marcadores
+menu.marktoggle=Adi&cionar/remover marcador\tM
+menu.markcolor=C&or do marcador
+menu.marknext=Marcador &seguinte\tB
+menu.markprev=Marcador anter&ior\tShift+B
+menu.markfilter=Só &ficheiros com marcador
+menu.view=&Ver
+menu.settings=&Definições
+menu.about=&Acerca do spiviewer64
+menu.meminfo_blank=Memória em utilização: -
+menu.wincount_blank=Janelas abertas: -
+menu.help=Aj&uda
+
+; ---- catalog context menus
+ctx.tree.opentab=Abrir num novo separador
+ctx.tree.openwindow=Abrir numa nova janela
+ctx.tree.collapseothers=Fechar todas exceto a pasta atual
+ctx.tree.collapseall=Fechar todas as pastas
+ctx.open=Abrir\tEnter
+ctx.opentab=Abrir num novo separador\tShift+Enter
+ctx.newtab=Abrir um novo separador\tCtrl+N
+ctx.openwindow=Abrir numa nova janela de catálogo\tShift+Enter
+ctx.explorer=Mostrar no Explorador de Ficheiros
+ctx.markoff=Remover marcador\tM
+ctx.markon=Adicionar marcador\tM
+ctx.markcolor=Cor do marcador
+ctx.up=Subir um nível\tRetrocesso
+ctx.refresh=Atualizar\tF5
+ctx.makethumbs=Guardar miniaturas na cache (.spz)\tF6
+ctx.sort=Ordenar por
+
+; ---- image window
+img.loading=A carregar...
+img.rotation=Rodada {1}°
+img.paused=Em pausa
+img.size={1} × {2}
+img.zoom={1}%
+err.no_dib=Memória insuficiente (não é possível criar o mapa de bits para apresentação)
+img.load_failed=Não foi possível carregar esta imagem.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Imagem seguinte\t→ / Espaço
+imgctx.prev=Imagem anterior\t← / Retrocesso
+imgctx.first=Primeira imagem\tHome
+imgctx.last=Última imagem\tEnd
+imgctx.fit=Ajustar à janela\t0
+imgctx.actual=Tamanho real\t1
+imgctx.zoomin=Ampliar\t+
+imgctx.zoomout=Reduzir\t-
+imgctx.fullscreen=Ecrã inteiro\tEnter
+imgctx.rotright=Rodar 90° para a direita
+imgctx.rotleft=Rodar 90° para a esquerda
+imgctx.animreplay=Reproduzir novamente a animação GIF\tDuplo clique
+imgctx.animpause=Colocar a animação GIF em pausa\tDuplo clique
+ctx.marknext=Marcador seguinte\tB
+ctx.markprev=Marcador anterior\tShift+B
+imgctx.catalog=Abrir catálogo\tC
+imgctx.open=Abrir ficheiro...\tCtrl+O
+imgctx.settings=Definições
+imgctx.close=Fechar\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=Não é possível abrir o ficheiro
+host.plugin_failed=O plug-in não conseguiu descodificar o ficheiro
+host.no_image_plugin=Nenhum plug-in de imagem suporta este ficheiro
+host.empty_data=Os dados estão vazios
+host.no_memory=Memória esgotada
+host.bad_path=O caminho contém carateres que os plug-ins não conseguem processar (e não há um nome curto disponível para o converter)
+host.arc_failed=Não foi possível ler o arquivo
+host.no_arc_plugin=Nenhum plug-in de arquivo suporta este ficheiro
+host.arc_no_entry=O ficheiro não foi encontrado no arquivo
+host.arc_extract_failed=Não foi possível extrair o ficheiro do arquivo
+host.no_extract_data=Não é possível obter os dados extraídos
+
+; ---- plug-in relay
+err.host_crash=O anfitrião de plug-ins (spihost32.exe) terminou inesperadamente.\nUm plug-in poderá ter falhado ao processar este ficheiro. Será reiniciado automaticamente quando for necessário.
+err.host_missing=Não foi possível encontrar o spihost32.exe (coloque-o na mesma pasta que o spiviewer64.exe)
+err.pipe=Não é possível criar um pipe
+err.host_start=Não é possível iniciar o spihost32.exe
+err.plugin_dir_unset=Não está definida nenhuma pasta de plug-ins ([Plugin] Dir no spiviewer64.ini)
+err.host_crash_load=O spihost32.exe terminou ao carregar os plug-ins (um deles poderá estar danificado)
+err.no_memory=Memória insuficiente
+err.bad_size=Tamanho de dados inválido
+
+; ---- loading errors
+err.mem_limit=Não é possível carregar esta imagem porque foi atingido o limite de memória ({1} MB).\nFeche outras janelas de imagem ou altere [Memory] LimitMB no spiviewer64.ini.
+err.image_broken=Não é possível carregar a imagem (o ficheiro está danificado ou o formato não é suportado)
+err.image=Não é possível carregar a imagem
+err.cant_open=Não é possível abrir o ficheiro
+err.cant_read=Não é possível ler o ficheiro
+err.arc_no_entry=O ficheiro não foi encontrado no arquivo
+err.too_large=O ficheiro é demasiado grande
+err.zip_bad=Não é um ficheiro ZIP legível
+err.zip_password=Os ficheiros ZIP protegidos por palavra-passe não são suportados
+err.zip_extract=Não foi possível extrair o ficheiro do ZIP (o método de compressão poderá não ser suportado)
+err.rar_password=Os ficheiros RAR protegidos por palavra-passe não são suportados
+err.rar_bad=Não é um ficheiro RAR legível
+err.rar_list=Não foi possível ler o conteúdo do ficheiro RAR
+err.rar_read=Não foi possível ler o ficheiro RAR
+err.rar_extract=Não foi possível extrair o ficheiro do RAR
+err.builtin_method=Utiliza um método de compressão que a função incorporada não suporta
+err.lzh_header=Os ficheiros LZH com este formato de cabeçalho não são suportados
+err.lzh_bad=Não é um ficheiro LZH legível
+err.lzh_method=Método de compressão não suportado: {1}
+err.lzh_extract=Não foi possível extrair o ficheiro do LZH (os dados poderão estar danificados)
+err.folder_open=Não é possível abrir a pasta: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Pasta dos ficheiros de idioma. Um caminho relativo parte da pasta do spiviewer64.exe («.» = a própria pasta do spiviewer64.exe).\nVazio: lang (a pasta lang dentro da pasta do spiviewer64.exe).
+ini.language=Ficheiro de idioma dos textos apresentados (texto UTF-8 com BOM). Um caminho relativo parte da pasta indicada em Dir.\nSe o ficheiro não for encontrado, é utilizado o japonês incorporado no programa. Predefinição: ja_jp.txt\nAs alterações têm efeito no próximo arranque do spiviewer64.
+ini.plugin=Pasta dos plug-ins do Susie (*.spi). Edite-a com um editor de texto.\nVazio: a pasta do spiviewer64.exe (um caminho relativo parte da pasta do spiviewer64.exe).
+ini.thumbsize=Tamanho das miniaturas em píxeis (lado mais comprido, de {1} a {2}, predefinição {3}).\nÉ o tamanho com o dimensionamento do ecrã do Windows a 100% (a 150%, as miniaturas são 1,5 vezes maiores).
+ini.closebuttonsize=Tamanho do botão de fechar das janelas de imagem (o × no canto superior esquerdo; largura = altura em píxeis, de {1} a {2}, predefinição {3}).\nValor para uma escala de apresentação de 100% no Windows. Não é apresentado se a janela tiver menos do dobro da largura ou da altura.\nApresentar ou não: [View] CloseButton (também no menu Definições).
+ini.theme=Tema (0: usar a definição do Windows, 1: claro, 2: escuro. Predefinição: 2)
+ini.foldercolor=Cor das pastas: {1}. Predefinição: Blue
+ini.archivecolor=Cor dos arquivos: {1}. Predefinição: Kraft
+ini.spzcolor=Cor da cache de miniaturas (.spz): {1}. Predefinição: Teal
+ini.bookmarkcolor=Cor dos marcadores adicionados com a tecla M ou com [Adicionar marcador] (pode ser alterada depois com o botão direito > [Cor do marcador]): {1}. Predefinição: Purple
+ini.otherfiles=Ficheiros que não podem ser lidos como imagens (Hide: não são mostrados, Show: são mostrados com um ícone de documento. Predefinição: Hide)
+ini.brokenfiles=Imagens danificadas que não podem ser carregadas (Hide: são retiradas do catálogo, Show: são mostradas com um ícone ×. Predefinição: Hide)
+ini.statusalign=Alinhamento do texto na barra de estado (Left, Center ou Right. Predefinição: Right)
+ini.autorefresh=Atualizar automaticamente quando são adicionados, eliminados ou mudados de nome ficheiros numa pasta aberta num catálogo (1: sim, 0: não)
+ini.delayms=Tempo de espera após uma alteração antes de atualizar (milissegundos, de 200 a 10000, predefinição 1000).\nCada nova alteração reinicia a espera, por isso, durante uma cópia grande, nada é atualizado até terminar.
+ini.font=Tipo de letra e tamanho do texto da árvore de pastas e do catálogo (nomes de ficheiros e descrições).\nVazio: o tipo de letra font.default do ficheiro de idioma (se também estiver vazio, o tipo de letra padrão do Windows).\nEscreva o nome do tipo de letra tal como está, por exemplo Segoe UI, Yu Gothic UI ou Meiryo\n(recomendam-se os nomes em inglês; um nome que não seja encontrado dá lugar ao tipo de letra padrão).\nO tamanho é em pontos (de 6 a 72, são permitidas casas decimais), por exemplo 14.
+ini.nowrite=Nunca escrever caches de miniaturas (.spz) (1: nunca escrever, 0: escrever. Predefinição: 0).\nCom 1, nenhum ficheiro .spz é criado, atualizado ou reconstruído (eliminado), e a tecla F6 também não guarda nenhum.\nPara ambientes onde não é permitido escrever ficheiros nas pastas abertas (nem nas pastas dos arquivos).\nOs ficheiros .spz existentes continuam a ser lidos e utilizados nas miniaturas (sem serem alterados).\nAs alterações têm efeito no próximo arranque do spiviewer64.
+ini.singleinstance=Executar apenas uma instância do spiviewer64 de cada vez (1: sim, 0: não. Predefinição: 1).\nCom 1, se iniciar o spiviewer64 novamente enquanto está em execução, os ficheiros são abertos no spiviewer64 que já está aberto.\nCom 0, cada arranque é executado como um spiviewer64 independente.
+ini.memory=Limite de memória para as imagens (MB). Edite-o com um editor de texto. 0: sem limite (mínimo 256).\nNo primeiro arranque, foi definido o menor dos valores "50% da memória instalada", "80% da memória livre nesse momento"\ne "memória instalada - 4 GB" (pelo menos 1024). Memória instalada: {1} MB

@@ -1,0 +1,268 @@
+﻿; spiviewer64 localization file: Magyar (Hungarian)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=hu
+fmt.thousands= 
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=Támogatott fájlok
+dlg.filter_all=Minden fájl
+dlg.open_folder=Mappa megnyitása
+err.file_not_found=A fájl nem található:\n{1}
+err.spz_no_archive=A miniatűr-gyorsítótárhoz tartozó archívum nem található:\n{1}
+err.explorer=Nem sikerült megnyitni a Fájlkezelőt:\n{1}
+err.plugin_start=Nem sikerült elindítani a beépülő modulokat:\n{1}
+
+; ---- settings menu
+menu.pluginlist=Betöltött beépülő modulok &listája
+menu.smooth=Nagyított képek &simítása
+menu.gifsmooth=&GIF-képek simítása is
+menu.autofit=Képek automatikus &igazítása az ablakhoz
+menu.smallat100=Kis képek megtartása &eredeti méretben
+menu.prefetch=Következő kép elő&töltése
+menu.gifanim=GIF-animációk lej&átszása
+menu.keeprotation=&Forgatás megtartása a következő képnél
+menu.reversekeys=Következő / előző kép &billentyűinek felcserélése
+menu.closebutton=Be&zárás gomb (×) megjelenítése
+menu.wheel.zoom=Fel: nagyítás / Le: kicsinyítés / Húzás lenyomott görgővel: kép &mozgatása
+menu.wheel.zoommag=Fel: nagyítás / Le: kicsinyítés / Lenyomva tartás: &nagyítás 200%-ra
+menu.wheel.page=Fel: &előző kép / Le: következő kép / Lenyomva tartás: nagyítás 200%-ra
+menu.wheel.pagerev=Fel: &következő kép / Le: előző kép / Lenyomva tartás: nagyítás 200%-ra
+menu.wheel=Egérgö&rgő a képablakban
+menu.catalogtabs=Katalógusok megnyitása la&pokon
+menu.restorecatalogs=Az előző &munkamenet katalógusainak visszaállítása
+menu.windowlist=Abla&klista megjelenítése
+menu.windowlisttopmost=Ablaklista mi&ndig felül
+menu.theme.light=&Világos
+menu.theme.dark=&Sötét
+menu.theme.system=&Rendszerbeállítás használata
+menu.theme=Tém&a
+menu.sort.name=Rendezés &név szerint\tCtrl+1
+menu.sort.time=Rendezés &módosítás dátuma szerint\tCtrl+2
+menu.sort.asc=Nö&vekvő\tCtrl+3
+menu.sort.desc=&Csökkenő\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Beépülő modulok
+plugins.dir=Beépülő modulok mappája: {1}
+plugins.dir_blank=(A spiviewer64.ini [Plugin] Dir értéke üres, ezért a spiviewer64.exe mappája lesz használva.)
+plugins.dir_missing=(A spiviewer64.ini [Plugin] Dir értékében megadott „{1}” mappa nem található, ezért a spiviewer64.exe mappája lesz használva.)
+plugins.how_to_change=A módosításához szerkessze a spiviewer64.ini [Plugin] Dir értékét egy szövegszerkesztővel (a változás a spiviewer64 következő indításakor lép érvénybe).
+plugins.none=Nincs betöltött beépülő modul.
+plugins.archive=[Archívum] {1}
+plugins.image=[Kép] {1}
+plugins.wic=A gyakori formátumokat, például a PNG, JPEG, BMP, GIF és TIFF fájlokat beépülő modulok nélkül, a Windows beépített képkezelő összetevőjével (WIC) jeleníti meg.
+unit.mb={1} MB
+mem.used=Használt memória: {1}
+mem.detail=(program {1} + beépülőmodul-gazda {2})
+mem.images=   Képek: {1} / {2}
+mem.images_nolimit=   Képek: {1} (korlátlan)
+windows.count=Megnyitott ablakok: {1} ({2}, {3})
+windows.catalogs={1} katalógus
+windows.images={1} kép
+about.ini=Beállításfájl: {1}
+about.lang=Nyelvi fájl: {1}
+about.lang_builtin=Nyelvi fájl: beépített (japán)
+wl.title=Ablaklista
+
+; ---- catalog window
+cat.unknown_time=Ismeretlen
+fmt.date={1}. {2}. {3}.
+fmt.time={6}:{2}:{3}
+fmt.am=de.
+fmt.pm=du.
+fmt.datetime={1} {2}
+unit.bytes={1} bájt
+cat.title_empty={1} - Katalógus
+cat.tab_empty=Katalógus
+err.spz_nowrite=A miniatűr-gyorsítótárak (.spz) írása ki van kapcsolva a beállításokban.\n([Cache] NoWrite=1 az INI-fájlban)
+err.spz_blocked=Ebbe a mappába nem menthető miniatűr-gyorsítótár (.spz).\n(Gyorsítótár sosem kerül meghajtó gyökerébe, rendszermappákba, például a Windows és a Program Files mappába, sem rejtett mappákba.)
+err.marks_save=Nem sikerült menteni a könyvjelzőket (a miniatűr-gyorsítótár [.spz] nem írható):\n{1}
+err.no_marks=Ebben a mappában (archívumban) nincs könyvjelzővel ellátott fájl.
+ask.clear_marks=Törli a mappa (archívum) összes könyvjelzőjét?
+err.spz_save=Nem sikerült menteni a miniatűr-gyorsítótárat:\n{1}
+color.purple=Lila
+color.blue=Világoskék
+color.teal=Kékeszöld
+color.green=Zöld
+color.amber=Borostyán
+color.red=Piros
+color.kraft=Csomagolópapír
+color.graphite=Grafit
+color.navy=Sötétkék
+color.pink=Rózsaszín
+color.white=Fehér
+color.gray=Szürke
+status.mark=Könyvjelzős
+status.counts={1}    {2}
+status.files={1} fájl
+status.folders={1} mappa
+status.markfilter=(csak könyvjelzősek)
+status.spz=[Miniatűr-gyorsítótár: {1} KB]
+cat.drop_hint=Húzzon ide képeket, mappákat vagy archívumokat,\nvagy nyissa meg őket a Fájl menüből.
+cat.no_files=Nincsenek megjeleníthető fájlok
+cat.load_failed=Betöltés sikertelen
+
+; ---- catalog menu bar
+menu.open=&Megnyitás...\tCtrl+O
+menu.openfolder=Mappa megn&yitása...\tCtrl+Shift+O
+menu.newcatalog=Ú&j katalógusablak\tCtrl+N
+menu.newtab=Ú&j lap\tCtrl+N
+menu.up=Egy szinttel &feljebb\tBackspace
+menu.refresh=Fr&issítés\tF5
+menu.close=&Bezárás\tCtrl+W
+menu.closetab=Lap &bezárása\tCtrl+W
+menu.exit=Az összes bezárása és &kilépés
+menu.file=&Fájl
+menu.thumb.xs=Nagyon kis miniatűrök
+menu.thumb.s=Kis miniatűrök
+menu.thumb.m=Közepes miniatűrök
+menu.thumb.l=Nagy miniatűrök
+menu.thumb.xl=Nagyon nagy miniatűrök
+menu.showtree=M&appafa\tCtrl+T
+menu.statusbar=Állapot&sor
+menu.previewonly=Csak &előnézettel rendelkező képek
+menu.makethumbs=Miniatűrök mentése a &gyorsítótárba (.spz)\tF6
+menu.rebuildcache=Miniatűr-gyorsítótár új&raépítése
+menu.markclear=Összes könyvjelző &törlése
+menu.marktoggle=Könyvjelző &hozzáadása/eltávolítása\tM
+menu.markcolor=Könyvjelző s&zíne
+menu.marknext=&Következő könyvjelző\tB
+menu.markprev=Előző könyv&jelző\tShift+B
+menu.markfilter=Csak könyvjelzős &fájlok
+menu.view=&Nézet
+menu.settings=&Beállítások
+menu.about=&A spiviewer64 névjegye
+menu.meminfo_blank=Használt memória: -
+menu.wincount_blank=Megnyitott ablakok: -
+menu.help=&Súgó
+
+; ---- catalog context menus
+ctx.tree.opentab=Megnyitás új lapon
+ctx.tree.openwindow=Megnyitás új ablakban
+ctx.tree.collapseothers=Az aktuális mappán kívül az összes összecsukása
+ctx.tree.collapseall=Az összes mappa összecsukása
+ctx.open=Megnyitás\tEnter
+ctx.opentab=Megnyitás új lapon\tShift+Enter
+ctx.newtab=Új lap megnyitása\tCtrl+N
+ctx.openwindow=Megnyitás új katalógusablakban\tShift+Enter
+ctx.explorer=Megjelenítés a Fájlkezelőben
+ctx.markoff=Könyvjelző eltávolítása\tM
+ctx.markon=Könyvjelző hozzáadása\tM
+ctx.markcolor=Könyvjelző színe
+ctx.up=Egy szinttel feljebb\tBackspace
+ctx.refresh=Frissítés\tF5
+ctx.makethumbs=Miniatűrök mentése a gyorsítótárba (.spz)\tF6
+ctx.sort=Rendezés
+
+; ---- image window
+img.loading=Betöltés...
+img.rotation=Elforgatva: {1}°
+img.paused=Szüneteltetve
+img.size={1} × {2}
+img.zoom={1}%
+err.no_dib=Nincs elég memória (a megjelenítéshez szükséges bitkép nem hozható létre)
+img.load_failed=Nem sikerült betölteni ezt a képet.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Következő kép\t→ / Szóköz
+imgctx.prev=Előző kép\t← / Backspace
+imgctx.first=Első kép\tHome
+imgctx.last=Utolsó kép\tEnd
+imgctx.fit=Igazítás az ablakhoz\t0
+imgctx.actual=Tényleges méret\t1
+imgctx.zoomin=Nagyítás\t+
+imgctx.zoomout=Kicsinyítés\t-
+imgctx.fullscreen=Teljes képernyő\tEnter
+imgctx.rotright=Forgatás 90°-kal jobbra
+imgctx.rotleft=Forgatás 90°-kal balra
+imgctx.animreplay=GIF-animáció lejátszása újra\tDupla kattintás
+imgctx.animpause=GIF-animáció szüneteltetése\tDupla kattintás
+ctx.marknext=Következő könyvjelző\tB
+ctx.markprev=Előző könyvjelző\tShift+B
+imgctx.catalog=Katalógus megnyitása\tC
+imgctx.open=Fájl megnyitása...\tCtrl+O
+imgctx.settings=Beállítások
+imgctx.close=Bezárás\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=A fájl nem nyitható meg
+host.plugin_failed=A beépülő modul nem tudta dekódolni a fájlt
+host.no_image_plugin=Egyik képkezelő beépülő modul sem támogatja ezt a fájlt
+host.empty_data=Az adatok üresek
+host.no_memory=Elfogyott a memória
+host.bad_path=Az elérési út olyan karaktereket tartalmaz, amelyeket a beépülő modulok nem tudnak kezelni (és nincs rövid fájlnév, amelyre át lehetne alakítani)
+host.arc_failed=Nem sikerült olvasni az archívumot
+host.no_arc_plugin=Egyik archívumkezelő beépülő modul sem támogatja ezt a fájlt
+host.arc_no_entry=A fájl nem található az archívumban
+host.arc_extract_failed=Nem sikerült kibontani a fájlt az archívumból
+host.no_extract_data=A kibontott adatok nem kérhetők le
+
+; ---- plug-in relay
+err.host_crash=A beépülőmodul-gazda (spihost32.exe) váratlanul leállt.\nElőfordulhat, hogy egy beépülő modul összeomlott a fájl feldolgozása közben. A gazda automatikusan újraindul, amikor legközelebb szükség van rá.
+err.host_missing=A spihost32.exe nem található (helyezze ugyanabba a mappába, ahol a spiviewer64.exe van)
+err.pipe=Nem hozható létre csővezeték
+err.host_start=A spihost32.exe nem indítható el
+err.plugin_dir_unset=Nincs megadva a beépülő modulok mappája ([Plugin] Dir a spiviewer64.ini fájlban)
+err.host_crash_load=A spihost32.exe leállt a beépülő modulok betöltése közben (lehet, hogy valamelyik hibás)
+err.no_memory=Nincs elég memória
+err.bad_size=Érvénytelen adatméret
+
+; ---- loading errors
+err.mem_limit=Ez a kép nem tölthető be, mert elérte a memóriakorlátot ({1} MB).\nZárjon be más képablakokat, vagy módosítsa a spiviewer64.ini [Memory] LimitMB értékét.
+err.image_broken=A kép nem tölthető be (a fájl sérült, vagy a formátuma nem támogatott)
+err.image=A kép nem tölthető be
+err.cant_open=A fájl nem nyitható meg
+err.cant_read=A fájl nem olvasható
+err.arc_no_entry=A fájl nem található az archívumban
+err.too_large=A fájl túl nagy
+err.zip_bad=Ez nem olvasható ZIP-fájl
+err.zip_password=A jelszóval védett ZIP-fájlok nem támogatottak
+err.zip_extract=Nem sikerült kibontani a fájlt a ZIP-fájlból (lehet, hogy a tömörítési módszer nem támogatott)
+err.rar_password=A jelszóval védett RAR-fájlok nem támogatottak
+err.rar_bad=Ez nem olvasható RAR-fájl
+err.rar_list=Nem sikerült olvasni a RAR-fájl tartalmát
+err.rar_read=Nem sikerült olvasni a RAR-fájlt
+err.rar_extract=Nem sikerült kibontani a fájlt a RAR-fájlból
+err.builtin_method=Olyan tömörítési módszert használ, amelyet a beépített funkció nem támogat
+err.lzh_header=Az ilyen fejlécformátumú LZH-fájlok nem támogatottak
+err.lzh_bad=Ez nem olvasható LZH-fájl
+err.lzh_method=Nem támogatott tömörítési módszer: {1}
+err.lzh_extract=Nem sikerült kibontani a fájlt az LZH-fájlból (lehet, hogy az adatok sérültek)
+err.folder_open=A mappa nem nyitható meg: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=A nyelvi fájlok mappája. A relatív elérési út a spiviewer64.exe mappájától számít („.” = maga a spiviewer64.exe mappája).\nÜres: lang (a spiviewer64.exe mappájában lévő lang mappa).
+ini.language=A képernyőn megjelenő szövegek nyelvi fájlja (UTF-8 szöveg BOM-mal). A relatív elérési út a Dir mappától számít.\nHa a fájl nem található, a programba beépített japán nyelv lesz használva. Alapértelmezés: ja_jp.txt\nA változások a spiviewer64 következő indításakor lépnek érvénybe.
+ini.plugin=A Susie beépülő modulok (*.spi) mappája. Szövegszerkesztővel módosítható.\nÜres: a spiviewer64.exe mappája (a relatív elérési út a spiviewer64.exe mappájától számít).
+ini.thumbsize=A miniatűrök mérete képpontban (a hosszabb oldal, {1}–{2}, alapértelmezés {3}).\nEz a méret a Windows 100%-os megjelenítési méretezésére vonatkozik (150%-nál a miniatűrök 1,5-szer nagyobbak).
+ini.closebuttonsize=A képablakok bezárás gombjának mérete (a bal felső ×; szélesség = magasság képpontban, {1}–{2}, alapértelmezés {3}).\nAz érték 100%-os Windows-méretezésre vonatkozik. Nem jelenik meg, ha az ablak kevesebb mint kétszer olyan széles vagy magas.\nMegjelenítés: [View] CloseButton (a Beállítások menüben is).
+ini.theme=Téma (0: a Windows beállításának használata, 1: világos, 2: sötét. Alapértelmezés: 2)
+ini.foldercolor=A mappák színe: {1}. Alapértelmezés: Blue
+ini.archivecolor=Az archívumok színe: {1}. Alapértelmezés: Kraft
+ini.spzcolor=A miniatűr-gyorsítótár (.spz) színe: {1}. Alapértelmezés: Teal
+ini.bookmarkcolor=Az M billentyűvel vagy a [Könyvjelző hozzáadása] paranccsal hozzáadott könyvjelzők színe (később jobb gombbal > [Könyvjelző színe] is módosítható): {1}. Alapértelmezés: Purple
+ini.otherfiles=Képként nem olvasható fájlok (Hide: nem jelennek meg, Show: dokumentumikonnal jelennek meg. Alapértelmezés: Hide)
+ini.brokenfiles=Sérült, be nem tölthető képek (Hide: kikerülnek a katalógusból, Show: ×-ikonnal jelennek meg. Alapértelmezés: Hide)
+ini.statusalign=Az állapotsor szövegének igazítása (Left, Center vagy Right. Alapértelmezés: Right)
+ini.autorefresh=Automatikus frissítés, ha egy katalógusban megnyitott mappában fájlokat adnak hozzá, törölnek vagy átneveznek (1: igen, 0: nem)
+ini.delayms=Várakozási idő egy változás után a frissítésig (ezredmásodperc, 200–10000, alapértelmezés 1000).\nMinden újabb változás újraindítja a várakozást, így egy nagy másolás közben semmi sem frissül, amíg be nem fejeződik.
+ini.font=A mappafa és a katalógus szövegének (fájlnevek és elemleírások) betűtípusa és mérete.\nÜres: a nyelvi fájl font.default betűtípusa (ha az is üres, a Windows szabványos betűtípusa).\nA betűtípus nevét változatlanul írja be, például Segoe UI, Yu Gothic UI vagy Meiryo\n(az angol nevek ajánlottak; ha a név nem található, a szabványos betűtípus lesz használva).\nA méret pontban értendő (6–72, tizedes tört is lehet), például 14.
+ini.nowrite=Soha ne írjon miniatűr-gyorsítótárat (.spz) (1: soha, 0: írjon. Alapértelmezés: 0).\n1 esetén egyetlen .spz-fájl sem jön létre, frissül vagy épül újra (törlődik), és az F6 billentyű sem ment ilyet.\nOlyan környezetekhez, ahol nem szabad fájlokat írni a megnyitott mappákba (és az archívumok mappáiba).\nA meglévő .spz-fájlokat továbbra is beolvassa és használja a miniatűrökhöz (módosítás nélkül).\nA változások a spiviewer64 következő indításakor lépnek érvénybe.
+ini.singleinstance=Egyszerre csak egy spiviewer64 fusson (1: igen, 0: nem. Alapértelmezés: 1).\n1 esetén, ha futás közben újra elindítja a spiviewer64-et, a fájlok a már futó példányban nyílnak meg.\n0 esetén minden indítás külön spiviewer64-ként fut.
+ini.memory=A képek memóriakorlátja (MB). Szövegszerkesztővel módosítható. 0: korlátlan (legalább 256).\nAz első indításkor a következők közül a legkisebb érték lett beállítva: „a telepített memória 50%-a”, „az akkor szabad memória 80%-a”\nés „telepített memória − 4 GB” (legalább 1024). Telepített memória: {1} MB

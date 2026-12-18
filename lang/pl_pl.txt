@@ -1,0 +1,278 @@
+﻿; spiviewer64 localization file: Polski (Polish)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=pl
+fmt.thousands= 
+fmt.group_min=2
+
+; ---- dialogs
+dlg.filter_supported=Obsługiwane pliki
+dlg.filter_all=Wszystkie pliki
+dlg.open_folder=Otwórz folder
+err.file_not_found=Nie można odnaleźć pliku:\n{1}
+err.spz_no_archive=Nie można odnaleźć archiwum dla tej pamięci podręcznej miniatur:\n{1}
+err.explorer=Nie można otworzyć Eksploratora plików:\n{1}
+err.plugin_start=Nie można uruchomić wtyczek:\n{1}
+
+; ---- settings menu
+menu.pluginlist=&Lista wczytanych wtyczek
+menu.smooth=&Wygładzaj powiększone obrazy
+menu.gifsmooth=Wygładzaj także obrazy &GIF
+menu.autofit=&Automatycznie dopasowuj obrazy do okna
+menu.smallat100=Małe obrazy w &oryginalnym rozmiarze
+menu.prefetch=Wczytuj &następny obraz z wyprzedzeniem
+menu.gifanim=Odtwar&zaj animacje GIF
+menu.keeprotation=Zachowaj o&brót dla następnego obrazu
+menu.reversekeys=O&dwróć klawisze następnego / poprzedniego obrazu
+menu.closebutton=&Pokaż przycisk zamykania (×)
+menu.wheel.zoom=Do góry: powiększenie / W dół: pomniejszenie / Przeciąganie z wciśniętym kółkiem: &przesuwanie obrazu
+menu.wheel.zoommag=Do góry: powiększenie / W dół: pomniejszenie / Przytrzymanie: po&większenie do 200%
+menu.wheel.page=Do góry: poprze&dni obraz / W dół: następny obraz / Przytrzymanie: powiększenie do 200%
+menu.wheel.pagerev=Do góry: &następny obraz / W dół: poprzedni obraz / Przytrzymanie: powiększenie do 200%
+menu.wheel=&Kółko myszy w oknie obrazu
+menu.catalogtabs=Otwieraj galerie w ka&rtach
+menu.restorecatalogs=Przywracaj galerie z poprzedniej &sesji
+menu.windowlist=Pokaż l&istę okien
+menu.windowlisttopmost=Lista okien zawsze na wi&erzchu
+menu.theme.light=&Jasny
+menu.theme.dark=&Ciemny
+menu.theme.system=Zgodnie z ustawieniem &systemu
+menu.theme=&Motyw
+menu.sort.name=Sortuj według &nazwy\tCtrl+1
+menu.sort.time=Sortuj według daty &modyfikacji\tCtrl+2
+menu.sort.asc=&Rosnąco\tCtrl+3
+menu.sort.desc=Male&jąco\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Wtyczki
+plugins.dir=Folder wtyczek: {1}
+plugins.dir_blank=(Wartość [Plugin] Dir w pliku spiviewer64.ini jest pusta, więc używany jest folder spiviewer64.exe).
+plugins.dir_missing=(Nie znaleziono folderu „{1}” podanego w [Plugin] Dir w pliku spiviewer64.ini, więc używany jest folder spiviewer64.exe).
+plugins.how_to_change=Aby go zmienić, zmodyfikuj [Plugin] Dir w pliku spiviewer64.ini w edytorze tekstu (zmiana zacznie obowiązywać przy następnym uruchomieniu).
+plugins.none=Nie wczytano żadnych wtyczek.
+plugins.archive=[Archiwum] {1}
+plugins.image=[Obraz] {1}
+plugins.wic=Popularne formaty, takie jak PNG, JPEG, BMP, GIF i TIFF, są wyświetlane bez wtyczek przez wbudowany w system Windows składnik obrazów (WIC).
+unit.mb={1} MB
+mem.used=Używana pamięć: {1}
+mem.detail=(program {1} + host wtyczek {2})
+mem.images=   Obrazy: {1} z {2}
+mem.images_nolimit=   Obrazy: {1} (bez limitu)
+windows.count=Otwarte okna: {1} ({2}, {3})
+windows.catalogs.one={1} galeria
+windows.catalogs.few={1} galerie
+windows.catalogs.many={1} galerii
+windows.images.one={1} obraz
+windows.images.few={1} obrazy
+windows.images.many={1} obrazów
+about.ini=Plik ustawień: {1}
+about.lang=Plik języka: {1}
+about.lang_builtin=Plik języka: wbudowany (japoński)
+wl.title=Lista okien
+
+; ---- catalog window
+cat.unknown_time=Nieznana
+fmt.date={3}.{2}.{1}
+fmt.time={1}:{2}:{3}
+fmt.am=AM
+fmt.pm=PM
+fmt.datetime={1} {2}
+unit.bytes.one={1} bajt
+unit.bytes.few={1} bajty
+unit.bytes.many={1} bajtów
+cat.title_empty={1} - Galeria
+cat.tab_empty=Galeria
+err.spz_nowrite=Zapisywanie pamięci podręcznej miniatur (.spz) jest wyłączone w ustawieniach.\n([Cache] NoWrite=1 w pliku INI)
+err.spz_blocked=W tym folderze nie można zapisać pamięci podręcznej miniatur (.spz).\n(Nie jest ona nigdy zapisywana w katalogu głównym dysku, w folderach systemowych, takich jak Windows i Program Files, ani w folderach ukrytych).
+err.marks_save=Nie można zapisać zakładek (nie można zapisać pamięci podręcznej miniatur .spz):\n{1}
+err.no_marks=W tym folderze (archiwum) nie ma plików z zakładką.
+ask.clear_marks=Usunąć wszystkie zakładki w tym folderze (archiwum)?
+err.spz_save=Nie można zapisać pamięci podręcznej miniatur:\n{1}
+color.purple=Fioletowy
+color.blue=Jasnoniebieski
+color.teal=Morski
+color.green=Zielony
+color.amber=Bursztynowy
+color.red=Czerwony
+color.kraft=Papier pakowy
+color.graphite=Grafitowy
+color.navy=Granatowy
+color.pink=Różowy
+color.white=Biały
+color.gray=Szary
+status.mark=Z zakładką
+status.counts={1}    {2}
+status.files.one={1} plik
+status.files.few={1} pliki
+status.files.many={1} plików
+status.folders.one={1} folder
+status.folders.few={1} foldery
+status.folders.many={1} folderów
+status.markfilter=(tylko z zakładką)
+status.spz=[Pamięć podręczna miniatur: {1} KB]
+cat.drop_hint=Upuść tutaj obrazy, foldery lub archiwa\nalbo otwórz je z menu Plik.
+cat.no_files=Brak plików do wyświetlenia
+cat.load_failed=Błąd wczytywania
+
+; ---- catalog menu bar
+menu.open=&Otwórz...\tCtrl+O
+menu.openfolder=Otwórz &folder...\tCtrl+Shift+O
+menu.newcatalog=Nowe okno &galerii\tCtrl+N
+menu.newtab=Nowa &karta\tCtrl+N
+menu.up=Folder &nadrzędny\tBackspace
+menu.refresh=Odś&wież\tF5
+menu.close=&Zamknij\tCtrl+W
+menu.closetab=&Zamknij kartę\tCtrl+W
+menu.exit=Zamknij wszystko i wyjd&ź
+menu.file=&Plik
+menu.thumb.xs=Bardzo małe miniatury
+menu.thumb.s=Małe miniatury
+menu.thumb.m=Średnie miniatury
+menu.thumb.l=Duże miniatury
+menu.thumb.xl=Bardzo duże miniatury
+menu.showtree=Drzewo &folderów\tCtrl+T
+menu.statusbar=Pasek &stanu
+menu.previewonly=Tylko obrazy z &podglądem
+menu.makethumbs=Zapisz m&iniatury w pamięci podręcznej (.spz)\tF6
+menu.rebuildcache=&Odbuduj pamięć podręczną miniatur
+menu.markclear=Usuń wszystkie &zakładki
+menu.marktoggle=&Dodaj/usuń zakładkę\tM
+menu.markcolor=&Kolor zakładki
+menu.marknext=Nast&ępna zakładka\tB
+menu.markprev=Poprzednia z&akładka\tShift+B
+menu.markfilter=Tylko p&liki z zakładką
+menu.view=&Widok
+menu.settings=&Ustawienia
+menu.about=&O programie spiviewer64
+menu.meminfo_blank=Używana pamięć: -
+menu.wincount_blank=Otwarte okna: -
+menu.help=Pomo&c
+
+; ---- catalog context menus
+ctx.tree.opentab=Otwórz w nowej karcie
+ctx.tree.openwindow=Otwórz w nowym oknie
+ctx.tree.collapseothers=Zwiń wszystkie oprócz bieżącego folderu
+ctx.tree.collapseall=Zwiń wszystkie foldery
+ctx.open=Otwórz\tEnter
+ctx.opentab=Otwórz w nowej karcie\tShift+Enter
+ctx.newtab=Otwórz nową kartę\tCtrl+N
+ctx.openwindow=Otwórz w nowym oknie galerii\tShift+Enter
+ctx.explorer=Pokaż w Eksploratorze plików
+ctx.markoff=Usuń zakładkę\tM
+ctx.markon=Dodaj zakładkę\tM
+ctx.markcolor=Kolor zakładki
+ctx.up=Folder nadrzędny\tBackspace
+ctx.refresh=Odśwież\tF5
+ctx.makethumbs=Zapisz miniatury w pamięci podręcznej (.spz)\tF6
+ctx.sort=Sortuj według
+
+; ---- image window
+img.loading=Wczytywanie...
+img.rotation=Obrócono o {1}°
+img.paused=Wstrzymano
+img.size={1} × {2}
+img.zoom={1}%
+err.no_dib=Za mało pamięci (nie można utworzyć mapy bitowej do wyświetlenia)
+img.load_failed=Nie można wczytać tego obrazu.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Następny obraz\t→ / Spacja
+imgctx.prev=Poprzedni obraz\t← / Backspace
+imgctx.first=Pierwszy obraz\tHome
+imgctx.last=Ostatni obraz\tEnd
+imgctx.fit=Dopasuj do okna\t0
+imgctx.actual=Rzeczywisty rozmiar\t1
+imgctx.zoomin=Powiększ\t+
+imgctx.zoomout=Pomniejsz\t-
+imgctx.fullscreen=Pełny ekran\tEnter
+imgctx.rotright=Obróć o 90° w prawo
+imgctx.rotleft=Obróć o 90° w lewo
+imgctx.animreplay=Odtwórz ponownie animację GIF\tDwukrotne kliknięcie
+imgctx.animpause=Wstrzymaj animację GIF\tDwukrotne kliknięcie
+ctx.marknext=Następna zakładka\tB
+ctx.markprev=Poprzednia zakładka\tShift+B
+imgctx.catalog=Otwórz galerię\tC
+imgctx.open=Otwórz plik...\tCtrl+O
+imgctx.settings=Ustawienia
+imgctx.close=Zamknij\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=Nie można otworzyć pliku
+host.plugin_failed=Wtyczka nie zdołała zdekodować pliku
+host.no_image_plugin=Żadna wtyczka obrazów nie obsługuje tego pliku
+host.empty_data=Dane są puste
+host.no_memory=Za mało pamięci
+host.bad_path=Ścieżka zawiera znaki, których wtyczki nie obsługują (i nie ma krótkiej nazwy pliku, na którą można by ją zamienić)
+host.arc_failed=Nie można odczytać archiwum
+host.no_arc_plugin=Żadna wtyczka archiwów nie obsługuje tego pliku
+host.arc_no_entry=Nie znaleziono pliku w archiwum
+host.arc_extract_failed=Nie można wyodrębnić pliku z archiwum
+host.no_extract_data=Nie można pobrać wyodrębnionych danych
+
+; ---- plug-in relay
+err.host_crash=Host wtyczek (spihost32.exe) nieoczekiwanie zakończył działanie.\nByć może wtyczka uległa awarii podczas przetwarzania tego pliku. Host uruchomi się ponownie automatycznie, gdy będzie potrzebny.
+err.host_missing=Nie znaleziono pliku spihost32.exe (umieść go w tym samym folderze co spiviewer64.exe)
+err.pipe=Nie można utworzyć potoku
+err.host_start=Nie można uruchomić spihost32.exe
+err.plugin_dir_unset=Nie ustawiono folderu wtyczek ([Plugin] Dir w pliku spiviewer64.ini)
+err.host_crash_load=spihost32.exe zakończył działanie podczas wczytywania wtyczek (być może któraś z nich jest wadliwa)
+err.no_memory=Za mało pamięci
+err.bad_size=Nieprawidłowy rozmiar danych
+
+; ---- loading errors
+err.mem_limit=Nie można wczytać tego obrazu, ponieważ osiągnięto limit pamięci ({1} MB).\nZamknij inne okna obrazów lub zmień [Memory] LimitMB w pliku spiviewer64.ini.
+err.image_broken=Nie można wczytać obrazu (plik jest uszkodzony lub jego format nie jest obsługiwany)
+err.image=Nie można wczytać obrazu
+err.cant_open=Nie można otworzyć pliku
+err.cant_read=Nie można odczytać pliku
+err.arc_no_entry=Nie znaleziono pliku w archiwum
+err.too_large=Plik jest za duży
+err.zip_bad=To nie jest prawidłowy plik ZIP
+err.zip_password=Pliki ZIP chronione hasłem nie są obsługiwane
+err.zip_extract=Nie można wyodrębnić pliku z archiwum ZIP (metoda kompresji może nie być obsługiwana)
+err.rar_password=Pliki RAR chronione hasłem nie są obsługiwane
+err.rar_bad=To nie jest prawidłowy plik RAR
+err.rar_list=Nie można odczytać zawartości pliku RAR
+err.rar_read=Nie można odczytać pliku RAR
+err.rar_extract=Nie można wyodrębnić pliku z archiwum RAR
+err.builtin_method=Używa metody kompresji, której nie obsługuje wbudowana funkcja
+err.lzh_header=Pliki LZH z tym formatem nagłówka nie są obsługiwane
+err.lzh_bad=To nie jest prawidłowy plik LZH
+err.lzh_method=Nieobsługiwana metoda kompresji: {1}
+err.lzh_extract=Nie można wyodrębnić pliku z archiwum LZH (dane mogą być uszkodzone)
+err.folder_open=Nie można otworzyć folderu: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Folder plików językowych. Ścieżka względna liczy się od folderu spiviewer64.exe („.” = sam folder spiviewer64.exe).\nPuste: lang (folder lang w folderze spiviewer64.exe).
+ini.language=Plik języka tekstów wyświetlanych na ekranie (tekst UTF-8 ze znacznikiem BOM). Ścieżka względna liczy się od folderu podanego w Dir.\nJeśli plik nie zostanie znaleziony, używany jest japoński wbudowany w program. Domyślnie: ja_jp.txt\nZmiany zaczną obowiązywać przy następnym uruchomieniu spiviewer64.
+ini.plugin=Folder wtyczek Susie (*.spi). Zmień go w edytorze tekstu.\nPuste: folder spiviewer64.exe (ścieżka względna liczy się od folderu spiviewer64.exe).
+ini.thumbsize=Rozmiar miniatur w pikselach (dłuższy bok, od {1} do {2}, domyślnie {3}).\nTo rozmiar przy skalowaniu ekranu Windows 100% (przy 150% miniatury są 1,5 raza większe).
+ini.closebuttonsize=Rozmiar przycisku zamykania okien obrazów (× w lewym górnym rogu; szerokość = wysokość w pikselach, od {1} do {2}, domyślnie {3}).\nWartość dla skalowania ekranu 100% w systemie Windows. Przycisk nie jest wyświetlany, gdy okno jest mniej niż dwa razy szersze lub wyższe.\nWyświetlanie: [View] CloseButton (także w menu Ustawienia).
+ini.theme=Motyw (0: zgodnie z ustawieniem systemu Windows, 1: jasny, 2: ciemny. Domyślnie: 2)
+ini.foldercolor=Kolor folderów: {1}. Domyślnie: Blue
+ini.archivecolor=Kolor archiwów: {1}. Domyślnie: Kraft
+ini.spzcolor=Kolor pamięci podręcznej miniatur (.spz): {1}. Domyślnie: Teal
+ini.bookmarkcolor=Kolor zakładek dodawanych klawiszem M lub poleceniem [Dodaj zakładkę] (można go później zmienić prawym przyciskiem > [Kolor zakładki]): {1}. Domyślnie: Purple
+ini.otherfiles=Pliki, których nie da się odczytać jako obrazów (Hide: nie są pokazywane, Show: są pokazywane z ikoną dokumentu. Domyślnie: Hide)
+ini.brokenfiles=Uszkodzone obrazy, których nie da się wczytać (Hide: są usuwane z galerii, Show: są pokazywane z ikoną ×. Domyślnie: Hide)
+ini.statusalign=Wyrównanie tekstu na pasku stanu (Left, Center lub Right. Domyślnie: Right)
+ini.autorefresh=Odświeżaj automatycznie, gdy w folderze otwartym w galerii pliki zostaną dodane, usunięte lub zmienią nazwę (1: tak, 0: nie)
+ini.delayms=Czas oczekiwania po zmianie przed odświeżeniem (milisekundy, od 200 do 10000, domyślnie 1000).\nKażda nowa zmiana rozpoczyna oczekiwanie od nowa, więc podczas kopiowania dużej liczby plików nic nie jest odświeżane do jego zakończenia.
+ini.font=Czcionka i rozmiar tekstu drzewa folderów i galerii (nazwy plików i etykietki).\nPuste: czcionka font.default z pliku języka (jeśli również jest pusta, standardowa czcionka systemu Windows).\nNazwę czcionki wpisz bez zmian, na przykład Segoe UI, Yu Gothic UI lub Meiryo\n(zalecane są nazwy angielskie; jeśli nazwa nie zostanie znaleziona, używana jest czcionka standardowa).\nRozmiar podaj w punktach (od 6 do 72, dozwolone ułamki), na przykład 14.
+ini.nowrite=Nigdy nie zapisuj pamięci podręcznej miniatur (.spz) (1: nie zapisuj, 0: zapisuj. Domyślnie: 0).\nPrzy 1 żaden plik .spz nie jest tworzony, aktualizowany ani odbudowywany (usuwany), a klawisz F6 także go nie zapisuje.\nDla środowisk, w których zapisywanie plików w otwieranych folderach (i folderach archiwów) jest niedozwolone.\nIstniejące pliki .spz są nadal odczytywane i używane do miniatur (bez zmieniania ich).\nZmiany zaczną obowiązywać przy następnym uruchomieniu spiviewer64.
+ini.singleinstance=Uruchamiaj tylko jedną kopię spiviewer64 naraz (1: tak, 0: nie. Domyślnie: 1).\nPrzy 1 ponowne uruchomienie spiviewer64 w trakcie jego działania otwiera pliki w już działającym spiviewer64.\nPrzy 0 każde uruchomienie działa jako osobny spiviewer64.
+ini.memory=Limit pamięci na obrazy (MB). Zmień go w edytorze tekstu. 0: bez limitu (minimum 256).\nPrzy pierwszym uruchomieniu ustawiono najmniejszą z wartości: „50% zainstalowanej pamięci”, „80% pamięci wolnej w tamtej chwili”\ni „zainstalowana pamięć − 4 GB” (co najmniej 1024). Zainstalowana pamięć: {1} MB

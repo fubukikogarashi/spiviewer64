@@ -1,0 +1,293 @@
+﻿; spiviewer64 localization file: Cymraeg (Welsh)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=cy
+fmt.thousands=,
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=Ffeiliau a gefnogir
+dlg.filter_all=Pob ffeil
+dlg.open_folder=Agor ffolder
+err.file_not_found=Methu dod o hyd i'r ffeil:\n{1}
+err.spz_no_archive=Methu dod o hyd i archif y storfa bawdluniau hon:\n{1}
+err.explorer=Methu agor yr Archwiliwr Ffeiliau:\n{1}
+err.plugin_start=Methu cychwyn yr ategion:\n{1}
+
+; ---- settings menu
+menu.pluginlist=&Rhestr o'r ategion a lwythwyd
+menu.smooth=Llyfnhau &delweddau wedi'u chwyddo
+menu.gifsmooth=Llyfnhau delweddau &GIF hefyd
+menu.autofit=Ffitio delweddau i'r ffenestr yn &awtomatig
+menu.smallat100=Cadw delweddau bach yn eu &maint gwreiddiol
+menu.prefetch=Rhag&lwytho'r ddelwedd nesaf
+menu.gifanim=Chwara&e animeiddiadau GIF
+menu.keeprotation=Cadw'r &cylchdro ar gyfer y ddelwedd nesaf
+menu.reversekeys=G&wrthdroi bysellau'r ddelwedd nesaf / flaenorol
+menu.closebutton=Dangos y &botwm cau (×)
+menu.wheel.zoom=I fyny: chwyddo / I lawr: lleihau / Llusgo â'r olwyn wedi'i phwyso: &symud y ddelwedd
+menu.wheel.zoommag=I fyny: chwyddo / I lawr: lleihau / Dal i lawr: &chwyddo i 200%
+menu.wheel.page=I fyny: delwedd &flaenorol / I lawr: delwedd nesaf / Dal i lawr: chwyddo i 200%
+menu.wheel.pagerev=I fyny: delwedd &nesaf / I lawr: delwedd flaenorol / Dal i lawr: chwyddo i 200%
+menu.wheel=Olwyn y ll&ygoden yn y ffenestr ddelwedd
+menu.catalogtabs=Agor catalogau mewn &tabiau
+menu.restorecatalogs=Adfer catalogau'r &sesiwn ddiwethaf
+menu.windowlist=Dangos y rhestr &ffenestri
+menu.windowlisttopmost=Rhestr ffenestri ar be&n bob amser
+menu.theme.light=&Golau
+menu.theme.dark=&Tywyll
+menu.theme.system=Defnyddio gosodiad y &system
+menu.theme=T&hema
+menu.sort.name=Trefnu yn ôl &enw\tCtrl+1
+menu.sort.time=Trefnu yn ôl dyddiad &addasu\tCtrl+2
+menu.sort.asc=E&sgynnol\tCtrl+3
+menu.sort.desc=&Disgynnol\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Ategion
+plugins.dir=Ffolder yr ategion: {1}
+plugins.dir_blank=(Mae [Plugin] Dir yn spiviewer64.ini yn wag, felly defnyddir ffolder spiviewer64.exe.)
+plugins.dir_missing=(Methu dod o hyd i'r ffolder "{1}" a osodwyd yn [Plugin] Dir yn spiviewer64.ini, felly defnyddir ffolder spiviewer64.exe.)
+plugins.how_to_change=I'w newid, golygwch [Plugin] Dir yn spiviewer64.ini gyda golygydd testun (daw'r newid i rym y tro nesaf y bydd spiviewer64 yn cychwyn).
+plugins.none=Does dim ategion wedi'u llwytho.
+plugins.archive=[Archif] {1}
+plugins.image=[Delwedd] {1}
+plugins.wic=Mae fformatau cyffredin fel PNG, JPEG, BMP, GIF a TIFF yn cael eu dangos heb ategion gan swyddogaeth delweddau Windows ei hun (WIC).
+unit.mb={1} MB
+mem.used=Cof sy'n cael ei ddefnyddio: {1}
+mem.detail=(rhaglen {1} + gwesteiwr yr ategion {2})
+mem.images=   Delweddau: {1} o {2}
+mem.images_nolimit=   Delweddau: {1} (dim terfyn)
+windows.count=Ffenestri ar agor: {1} ({2}, {3})
+windows.catalogs.zero={1} catalog
+windows.catalogs.one={1} catalog
+windows.catalogs.two={1} gatalog
+windows.catalogs.few={1} chatalog
+windows.catalogs.many={1} chatalog
+windows.catalogs.other={1} catalog
+windows.images.zero={1} delwedd
+windows.images.one={1} ddelwedd
+windows.images.two={1} ddelwedd
+windows.images.few={1} delwedd
+windows.images.many={1} delwedd
+windows.images.other={1} delwedd
+about.ini=Ffeil gosodiadau: {1}
+about.lang=Ffeil iaith: {1}
+about.lang_builtin=Ffeil iaith: wedi'i chynnwys (Japaneeg)
+wl.title=Rhestr ffenestri
+
+; ---- catalog window
+cat.unknown_time=Anhysbys
+fmt.date={3}/{2}/{1}
+fmt.time={1}:{2}:{3}
+fmt.am=yb
+fmt.pm=yh
+fmt.datetime={1} {2}
+unit.bytes.zero={1} beit
+unit.bytes.one={1} beit
+unit.bytes.two={1} feit
+unit.bytes.few={1} beit
+unit.bytes.many={1} beit
+unit.bytes.other={1} beit
+cat.title_empty={1} - Catalog
+cat.tab_empty=Catalog
+err.spz_nowrite=Mae ysgrifennu storfeydd bawdluniau (.spz) wedi'i ddiffodd yn y gosodiadau.\n([Cache] NoWrite=1 yn y ffeil INI)
+err.spz_blocked=Does dim modd cadw storfa bawdluniau (.spz) yn y ffolder hon.\n(Ni fydd storfa byth yn cael ei chadw yng ngwraidd gyriant, mewn ffolderi system fel Windows a Program Files, nac mewn ffolderi cudd.)
+err.marks_save=Methu cadw'r nodau tudalen (does dim modd ysgrifennu i'r storfa bawdluniau .spz):\n{1}
+err.no_marks=Does dim ffeiliau â nod tudalen yn y ffolder (archif) hon.
+ask.clear_marks=Tynnu pob nod tudalen yn y ffolder (archif) hon?
+err.spz_save=Methu cadw'r storfa bawdluniau:\n{1}
+color.purple=Porffor
+color.blue=Glas golau
+color.teal=Gwyrddlas
+color.green=Gwyrdd
+color.amber=Ambr
+color.red=Coch
+color.kraft=Papur kraft
+color.graphite=Graffit
+color.navy=Glas tywyll
+color.pink=Pinc
+color.white=Gwyn
+color.gray=Llwyd
+status.mark=Â nod tudalen
+status.counts={1}    {2}
+status.files.zero={1} ffeil
+status.files.one={1} ffeil
+status.files.two={1} ffeil
+status.files.few={1} ffeil
+status.files.many={1} ffeil
+status.files.other={1} ffeil
+status.folders.zero={1} ffolder
+status.folders.one={1} ffolder
+status.folders.two={1} ffolder
+status.folders.few={1} ffolder
+status.folders.many={1} ffolder
+status.folders.other={1} ffolder
+status.markfilter=(â nod tudalen yn unig)
+status.spz=[Storfa bawdluniau: {1} KB]
+cat.drop_hint=Gollyngwch ddelweddau, ffolderi neu archifau yma,\nneu agorwch nhw o'r ddewislen Ffeil.
+cat.no_files=Does dim ffeiliau i'w dangos
+cat.load_failed=Methu llwytho
+
+; ---- catalog menu bar
+menu.open=&Agor...\tCtrl+O
+menu.openfolder=Agor &ffolder...\tCtrl+Shift+O
+menu.newcatalog=Ffenestr catalog &newydd\tCtrl+N
+menu.newtab=Tab &newydd\tCtrl+N
+menu.up=I f&yny un lefel\tBackspace
+menu.refresh=A&dnewyddu\tF5
+menu.close=&Cau\tCtrl+W
+menu.closetab=&Cau'r tab\tCtrl+W
+menu.exit=Cau'r cyfan a &gadael
+menu.file=&Ffeil
+menu.thumb.xs=Bawdluniau bach iawn
+menu.thumb.s=Bawdluniau bach
+menu.thumb.m=Bawdluniau canolig
+menu.thumb.l=Bawdluniau mawr
+menu.thumb.xl=Bawdluniau mawr iawn
+menu.showtree=&Coeden ffolderi\tCtrl+T
+menu.statusbar=&Bar statws
+menu.previewonly=Delweddau y gellir eu &rhagweld yn unig
+menu.makethumbs=Cadw bawdluniau yn y s&torfa (.spz)\tF6
+menu.rebuildcache=Ail&greu storfa'r bawdluniau
+menu.markclear=Tynnu pob nod t&udalen
+menu.marktoggle=&Ychwanegu/tynnu nod tudalen\tM
+menu.markcolor=&Lliw'r nod tudalen
+menu.marknext=Nod tudalen &nesaf\tB
+menu.markprev=Nod tudalen blaen&orol\tShift+B
+menu.markfilter=Ffe&iliau â nod tudalen yn unig
+menu.view=&Golwg
+menu.settings=Go&sodiadau
+menu.about=&Ynghylch spiviewer64
+menu.meminfo_blank=Cof sy'n cael ei ddefnyddio: -
+menu.wincount_blank=Ffenestri ar agor: -
+menu.help=C&ymorth
+
+; ---- catalog context menus
+ctx.tree.opentab=Agor mewn tab newydd
+ctx.tree.openwindow=Agor mewn ffenestr newydd
+ctx.tree.collapseothers=Cau pob un ond y ffolder gyfredol
+ctx.tree.collapseall=Cau pob ffolder
+ctx.open=Agor\tEnter
+ctx.opentab=Agor mewn tab newydd\tShift+Enter
+ctx.newtab=Agor tab newydd\tCtrl+N
+ctx.openwindow=Agor mewn ffenestr catalog newydd\tShift+Enter
+ctx.explorer=Dangos yn yr Archwiliwr Ffeiliau
+ctx.markoff=Tynnu'r nod tudalen\tM
+ctx.markon=Ychwanegu nod tudalen\tM
+ctx.markcolor=Lliw'r nod tudalen
+ctx.up=I fyny un lefel\tBackspace
+ctx.refresh=Adnewyddu\tF5
+ctx.makethumbs=Cadw bawdluniau yn y storfa (.spz)\tF6
+ctx.sort=Trefnu yn ôl
+
+; ---- image window
+img.loading=Wrthi'n llwytho...
+img.rotation=Wedi'i chylchdroi {1}°
+img.paused=Wedi'i oedi
+img.size={1} × {2}
+img.zoom={1}%
+err.no_dib=Dim digon o gof (methu creu'r didfap i'w ddangos)
+img.load_failed=Methu llwytho'r ddelwedd hon.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Delwedd nesaf\t→ / Space
+imgctx.prev=Delwedd flaenorol\t← / Backspace
+imgctx.first=Delwedd gyntaf\tHome
+imgctx.last=Delwedd olaf\tEnd
+imgctx.fit=Ffitio i'r ffenestr\t0
+imgctx.actual=Maint gwirioneddol\t1
+imgctx.zoomin=Chwyddo\t+
+imgctx.zoomout=Lleihau\t-
+imgctx.fullscreen=Sgrin lawn\tEnter
+imgctx.rotright=Cylchdroi 90° clocwedd
+imgctx.rotleft=Cylchdroi 90° gwrthglocwedd
+imgctx.animreplay=Chwarae'r animeiddiad GIF eto\tClicio ddwywaith
+imgctx.animpause=Oedi'r animeiddiad GIF\tClicio ddwywaith
+ctx.marknext=Nod tudalen nesaf\tB
+ctx.markprev=Nod tudalen blaenorol\tShift+B
+imgctx.catalog=Agor y catalog\tC
+imgctx.open=Agor ffeil...\tCtrl+O
+imgctx.settings=Gosodiadau
+imgctx.close=Cau\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=Methu agor y ffeil
+host.plugin_failed=Methodd yr ategyn ddatgodio'r ffeil
+host.no_image_plugin=Does dim ategyn delweddau sy'n cefnogi'r ffeil hon
+host.empty_data=Mae'r data'n wag
+host.no_memory=Mae'r cof wedi dod i ben
+host.bad_path=Mae'r llwybr yn cynnwys nodau na all yr ategion eu trin (a does dim enw ffeil byr ar gael i'w drosi)
+host.arc_failed=Methu darllen yr archif
+host.no_arc_plugin=Does dim ategyn archifau sy'n cefnogi'r ffeil hon
+host.arc_no_entry=Methu dod o hyd i'r ffeil yn yr archif
+host.arc_extract_failed=Methu echdynnu'r ffeil o'r archif
+host.no_extract_data=Methu cael y data a echdynnwyd
+
+; ---- plug-in relay
+err.host_crash=Daeth gwesteiwr yr ategion (spihost32.exe) i ben yn annisgwyl.\nEfallai fod ategyn wedi chwalu wrth brosesu'r ffeil hon. Bydd yn ailgychwyn yn awtomatig y tro nesaf y bydd ei angen.
+err.host_missing=Methu dod o hyd i spihost32.exe (rhowch hi yn yr un ffolder â spiviewer64.exe)
+err.pipe=Methu creu pibell
+err.host_start=Methu cychwyn spihost32.exe
+err.plugin_dir_unset=Does dim ffolder ategion wedi'i gosod ([Plugin] Dir yn spiviewer64.ini)
+err.host_crash_load=Daeth spihost32.exe i ben wrth lwytho'r ategion (efallai fod un ohonyn nhw'n ddiffygiol)
+err.no_memory=Dim digon o gof
+err.bad_size=Maint data annilys
+
+; ---- loading errors
+err.mem_limit=Methu llwytho'r ddelwedd hon gan fod y terfyn cof ({1} MB) wedi'i gyrraedd.\nCaewch ffenestri delweddau eraill, neu newidiwch [Memory] LimitMB yn spiviewer64.ini.
+err.image_broken=Methu llwytho'r ddelwedd (mae'r ffeil wedi'i difrodi neu does dim cefnogaeth i'w fformat)
+err.image=Methu llwytho'r ddelwedd
+err.cant_open=Methu agor y ffeil
+err.cant_read=Methu darllen y ffeil
+err.arc_no_entry=Methu dod o hyd i'r ffeil yn yr archif
+err.too_large=Mae'r ffeil yn rhy fawr
+err.zip_bad=Nid yw hon yn ffeil ZIP ddarllenadwy
+err.zip_password=Does dim cefnogaeth i ffeiliau ZIP wedi'u diogelu â chyfrinair
+err.zip_extract=Methu echdynnu'r ffeil o'r ffeil ZIP (efallai nad oes cefnogaeth i'r dull cywasgu)
+err.rar_password=Does dim cefnogaeth i ffeiliau RAR wedi'u diogelu â chyfrinair
+err.rar_bad=Nid yw hon yn ffeil RAR ddarllenadwy
+err.rar_list=Methu darllen cynnwys y ffeil RAR
+err.rar_read=Methu darllen y ffeil RAR
+err.rar_extract=Methu echdynnu'r ffeil o'r ffeil RAR
+err.builtin_method=Mae'n defnyddio dull cywasgu nad yw'r swyddogaeth gynwysedig yn ei gefnogi
+err.lzh_header=Does dim cefnogaeth i ffeiliau LZH sydd â'r fformat pennyn hwn
+err.lzh_bad=Nid yw hon yn ffeil LZH ddarllenadwy
+err.lzh_method=Dull cywasgu heb ei gefnogi: {1}
+err.lzh_extract=Methu echdynnu'r ffeil o'r ffeil LZH (efallai fod y data wedi'i ddifrodi)
+err.folder_open=Methu agor y ffolder: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Ffolder y ffeiliau iaith. Mae llwybr cymharol yn dechrau o ffolder spiviewer64.exe ("." = ffolder spiviewer64.exe ei hun).\nGwag: lang (y ffolder lang yn ffolder spiviewer64.exe).
+ini.language=Ffeil iaith ar gyfer y testun ar y sgrin (testun UTF-8 gyda BOM). Mae llwybr cymharol yn dechrau o'r ffolder yn Dir.\nOs nad oes modd dod o hyd i'r ffeil, defnyddir y Japaneeg sydd wedi'i chynnwys yn y rhaglen. Rhagosodiad: ja_jp.txt\nDaw newidiadau i rym y tro nesaf y bydd spiviewer64 yn cychwyn.
+ini.plugin=Ffolder ategion Susie (*.spi). Golygwch hi gyda golygydd testun.\nGwag: ffolder spiviewer64.exe (mae llwybr cymharol yn dechrau o ffolder spiviewer64.exe).
+ini.thumbsize=Maint y bawdluniau mewn picseli (yr ochr hiraf, {1} i {2}, rhagosodiad {3}).\nDyma'r maint pan fydd graddio'r sgrin yn Windows yn 100% (ar 150%, mae'r bawdluniau 1.5 gwaith yn fwy).
+ini.closebuttonsize=Maint y botwm cau mewn ffenestri delweddau (yr × ar y chwith uchaf; lled = uchder mewn picseli, {1} i {2}, rhagosodiad {3}).\nMae’r gwerth ar gyfer graddio 100% yn Windows. Nid yw’n cael ei ddangos os yw’r ffenestr yn llai na dwywaith mor llydan neu mor uchel.\nA yw’n cael ei ddangos: [View] CloseButton (hefyd yn y ddewislen Gosodiadau).
+ini.theme=Thema (0: defnyddio gosodiad Windows, 1: golau, 2: tywyll. Rhagosodiad: 2)
+ini.foldercolor=Lliw'r ffolderi: {1}. Rhagosodiad: Blue
+ini.archivecolor=Lliw'r archifau: {1}. Rhagosodiad: Kraft
+ini.spzcolor=Lliw'r storfa bawdluniau (.spz): {1}. Rhagosodiad: Teal
+ini.bookmarkcolor=Lliw'r nodau tudalen sy'n cael eu hychwanegu â'r fysell M neu [Ychwanegu nod tudalen] (gallwch ei newid wedyn drwy dde-glicio > [Lliw'r nod tudalen]): {1}. Rhagosodiad: Purple
+ini.otherfiles=Ffeiliau na ellir eu darllen fel delweddau (Hide: ddim yn cael eu dangos, Show: yn cael eu dangos ag eicon dogfen. Rhagosodiad: Hide)
+ini.brokenfiles=Delweddau wedi'u difrodi na ellir eu llwytho (Hide: yn cael eu tynnu o'r catalog, Show: yn cael eu dangos ag eicon ×. Rhagosodiad: Hide)
+ini.statusalign=Alinio'r testun yn y bar statws (Left, Center neu Right. Rhagosodiad: Right)
+ini.autorefresh=Adnewyddu'n awtomatig pan fydd ffeiliau'n cael eu hychwanegu, eu dileu neu eu hailenwi mewn ffolder sydd ar agor mewn catalog (1: ie, 0: na)
+ini.delayms=Faint i aros ar ôl newid cyn adnewyddu (milieiliadau, 200 i 10000, rhagosodiad 1000).\nMae pob newid newydd yn ailgychwyn yr aros, felly ni fydd dim yn cael ei adnewyddu yn ystod copïo mawr nes iddo orffen.
+ini.font=Ffont a maint y testun yn y goeden ffolderi a'r catalog (enwau ffeiliau a chynghorion).\nGwag: ffont font.default y ffeil iaith (os yw hwnnw'n wag hefyd, ffont safonol Windows).\nYsgrifennwch enw'r ffont fel y mae, er enghraifft Segoe UI, Yu Gothic UI neu Meiryo\n(argymhellir yr enwau Saesneg; os nad oes modd dod o hyd i enw, defnyddir y ffont safonol).\nMae'r maint mewn pwyntiau (6 i 72, caniateir degolion), er enghraifft 14.
+ini.nowrite=Peidio byth ag ysgrifennu storfeydd bawdluniau (.spz) (1: byth, 0: ysgrifennu. Rhagosodiad: 0).\nGyda 1, ni chaiff unrhyw ffeil .spz ei chreu, ei diweddaru na'i hailgreu (ei dileu), ac ni fydd F6 yn cadw un chwaith.\nAr gyfer amgylcheddau lle nad oes caniatâd i ysgrifennu ffeiliau yn y ffolderi sy'n cael eu hagor (na ffolderi'r archifau).\nMae ffeiliau .spz sy'n bodoli'n barod yn dal i gael eu darllen a'u defnyddio ar gyfer y bawdluniau (heb eu newid).\nDaw newidiadau i rym y tro nesaf y bydd spiviewer64 yn cychwyn.
+ini.singleinstance=Rhedeg dim ond un spiviewer64 ar y tro (1: ie, 0: na. Rhagosodiad: 1).\nGyda 1, os byddwch yn cychwyn spiviewer64 eto tra mae'n rhedeg, bydd y ffeiliau'n agor yn y spiviewer64 sydd eisoes yn rhedeg.\nGyda 0, mae pob cychwyn yn rhedeg fel spiviewer64 ar wahân.
+ini.memory=Terfyn cof ar gyfer delweddau (MB). Golygwch ef gyda golygydd testun. 0: dim terfyn (256 o leiaf).\nAr y cychwyn cyntaf, gosodwyd y lleiaf o "50% o'r cof sydd wedi'i osod", "80% o'r cof a oedd yn rhydd bryd hynny"\na "cof wedi'i osod - 4 GB" (1024 o leiaf). Cof wedi'i osod: {1} MB

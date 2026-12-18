@@ -1,0 +1,273 @@
+﻿; spiviewer64 localization file: Suomi (Finnish)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=fi
+fmt.thousands= 
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=Tuetut tiedostot
+dlg.filter_all=Kaikki tiedostot
+dlg.open_folder=Avaa kansio
+err.file_not_found=Tiedostoa ei löytynyt:\n{1}
+err.spz_no_archive=Tämän pikkukuvavälimuistin arkistoa ei löytynyt:\n{1}
+err.explorer=Resurssienhallintaa ei voitu avata:\n{1}
+err.plugin_start=Laajennuksia ei voitu käynnistää:\n{1}
+
+; ---- settings menu
+menu.pluginlist=&Ladattujen laajennusten luettelo
+menu.smooth=&Pehmennä suurennetut kuvat
+menu.gifsmooth=Pehmennä myös &GIF-kuvat
+menu.autofit=&Sovita kuvat ikkunaan automaattisesti
+menu.smallat100=Pidä pienet kuvat &alkuperäisessä koossa
+menu.prefetch=Lataa seuraava kuva &etukäteen
+menu.gifanim=&Toista GIF-animaatiot
+menu.keeprotation=Säilytä &kierto seuraavalle kuvalle
+menu.reversekeys=Kää&nnä seuraavan / edellisen kuvan näppäimet
+menu.closebutton=Näytä s&ulkemispainike (×)
+menu.wheel.zoom=Ylös: lähennä / Alas: loitonna / Vedä rulla painettuna: &siirrä kuvaa
+menu.wheel.zoommag=Ylös: lähennä / Alas: loitonna / Pidä painettuna: &zoomaa 200 %:iin
+menu.wheel.page=Ylös: &edellinen kuva / Alas: seuraava kuva / Pidä painettuna: zoomaa 200 %:iin
+menu.wheel.pagerev=Ylös: seuraava &kuva / Alas: edellinen kuva / Pidä painettuna: zoomaa 200 %:iin
+menu.wheel=&Hiiren rulla kuvaikkunassa
+menu.catalogtabs=Avaa galleriat &välilehtiin
+menu.restorecatalogs=Palauta edellisen istunnon galle&riat
+menu.windowlist=Näytä &ikkunaluettelo
+menu.windowlisttopmost=Ikkunaluettel&o aina päällimmäisenä
+menu.theme.light=&Vaalea
+menu.theme.dark=&Tumma
+menu.theme.system=Käytä &järjestelmän asetusta
+menu.theme=Tee&ma
+menu.sort.name=Lajittele &nimen mukaan\tCtrl+1
+menu.sort.time=Lajittele &muokkauspäivän mukaan\tCtrl+2
+menu.sort.asc=N&ouseva\tCtrl+3
+menu.sort.desc=&Laskeva\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Laajennukset
+plugins.dir=Laajennusten kansio: {1}
+plugins.dir_blank=(spiviewer64.ini-tiedoston [Plugin] Dir on tyhjä, joten käytetään spiviewer64.exe-tiedoston kansiota.)
+plugins.dir_missing=(spiviewer64.ini-tiedoston [Plugin] Dir -kohdassa määritettyä kansiota ”{1}” ei löytynyt, joten käytetään spiviewer64.exe-tiedoston kansiota.)
+plugins.how_to_change=Jos haluat muuttaa sitä, muokkaa spiviewer64.ini-tiedoston [Plugin] Dir -kohtaa tekstieditorilla (muutos tulee voimaan, kun spiviewer64 käynnistetään seuraavan kerran).
+plugins.none=Laajennuksia ei ole ladattu.
+plugins.archive=[Arkisto] {1}
+plugins.image=[Kuva] {1}
+plugins.wic=Yleiset muodot, kuten PNG, JPEG, BMP, GIF ja TIFF, näytetään ilman laajennuksia Windowsin sisäisellä kuvatoiminnolla (WIC).
+unit.mb={1} Mt
+mem.used=Käytetty muisti: {1}
+mem.detail=(ohjelma {1} + laajennusten isäntä {2})
+mem.images=   Kuvat: {1} / {2}
+mem.images_nolimit=   Kuvat: {1} (ei rajaa)
+windows.count=Avoimet ikkunat: {1} ({2}, {3})
+windows.catalogs.one={1} galleria
+windows.catalogs.other={1} galleriaa
+windows.images.one={1} kuva
+windows.images.other={1} kuvaa
+about.ini=Asetustiedosto: {1}
+about.lang=Kielitiedosto: {1}
+about.lang_builtin=Kielitiedosto: sisäinen (japani)
+wl.title=Ikkunaluettelo
+
+; ---- catalog window
+cat.unknown_time=Tuntematon
+fmt.date={5}.{4}.{1}
+fmt.time={6}.{2}.{3}
+fmt.am=ap.
+fmt.pm=ip.
+fmt.datetime={1} {2}
+unit.bytes.one={1} tavu
+unit.bytes.other={1} tavua
+cat.title_empty={1} - Galleria
+cat.tab_empty=Galleria
+err.spz_nowrite=Pikkukuvavälimuistien (.spz) kirjoittaminen on poistettu käytöstä asetuksissa.\n([Cache] NoWrite=1 INI-tiedostossa)
+err.spz_blocked=Tähän kansioon ei voi tallentaa pikkukuvavälimuistia (.spz).\n(Välimuistia ei koskaan tallenneta aseman juureen, järjestelmäkansioihin, kuten Windows ja Program Files, eikä piilotettuihin kansioihin.)
+err.marks_save=Kirjanmerkkejä ei voitu tallentaa (pikkukuvavälimuistiin .spz ei voi kirjoittaa):\n{1}
+err.no_marks=Tässä kansiossa (arkistossa) ei ole kirjanmerkittyjä tiedostoja.
+ask.clear_marks=Poistetaanko kaikki tämän kansion (arkiston) kirjanmerkit?
+err.spz_save=Pikkukuvavälimuistia ei voitu tallentaa:\n{1}
+color.purple=Violetti
+color.blue=Vaaleansininen
+color.teal=Sinivihreä
+color.green=Vihreä
+color.amber=Meripihka
+color.red=Punainen
+color.kraft=Voimapaperi
+color.graphite=Grafiitti
+color.navy=Laivastonsininen
+color.pink=Vaaleanpunainen
+color.white=Valkoinen
+color.gray=Harmaa
+status.mark=Kirjanmerkitty
+status.counts={1}    {2}
+status.files.one={1} tiedosto
+status.files.other={1} tiedostoa
+status.folders.one={1} kansio
+status.folders.other={1} kansiota
+status.markfilter=(vain kirjanmerkityt)
+status.spz=[Pikkukuvavälimuisti: {1} kt]
+cat.drop_hint=Pudota kuvia, kansioita tai arkistoja tähän\ntai avaa ne Tiedosto-valikosta.
+cat.no_files=Ei näytettäviä tiedostoja
+cat.load_failed=Lataus epäonnistui
+
+; ---- catalog menu bar
+menu.open=&Avaa...\tCtrl+O
+menu.openfolder=Avaa &kansio...\tCtrl+Vaihto+O
+menu.newcatalog=&Uusi galleriaikkuna\tCtrl+N
+menu.newtab=&Uusi välilehti\tCtrl+N
+menu.up=&Ylös yksi taso\tAskelpalautin
+menu.refresh=&Päivitä\tF5
+menu.close=&Sulje\tCtrl+W
+menu.closetab=&Sulje välilehti\tCtrl+W
+menu.exit=Sulje kaikki ja &lopeta
+menu.file=&Tiedosto
+menu.thumb.xs=Erittäin pienet pikkukuvat
+menu.thumb.s=Pienet pikkukuvat
+menu.thumb.m=Keskikokoiset pikkukuvat
+menu.thumb.l=Suuret pikkukuvat
+menu.thumb.xl=Erittäin suuret pikkukuvat
+menu.showtree=&Kansiopuu\tCtrl+T
+menu.statusbar=&Tilarivi
+menu.previewonly=Vain &esikatseltavat kuvat
+menu.makethumbs=Tallenna pikkukuvat &välimuistiin (.spz)\tF6
+menu.rebuildcache=Luo pikkukuvavälimuisti &uudelleen
+menu.markclear=&Poista kaikki kirjanmerkit
+menu.marktoggle=Lisää/poista k&irjanmerkki\tM
+menu.markcolor=Kirjanmerkin vä&ri
+menu.marknext=&Seuraava kirjanmerkki\tB
+menu.markprev=E&dellinen kirjanmerkki\tVaihto+B
+menu.markfilter=Vain kirj&anmerkityt tiedostot
+menu.view=&Näytä
+menu.settings=&Asetukset
+menu.about=&Tietoja spiviewer64:stä
+menu.meminfo_blank=Käytetty muisti: -
+menu.wincount_blank=Avoimet ikkunat: -
+menu.help=&Ohje
+
+; ---- catalog context menus
+ctx.tree.opentab=Avaa uudessa välilehdessä
+ctx.tree.openwindow=Avaa uudessa ikkunassa
+ctx.tree.collapseothers=Kutista kaikki paitsi nykyinen kansio
+ctx.tree.collapseall=Kutista kaikki kansiot
+ctx.open=Avaa\tEnter
+ctx.opentab=Avaa uudessa välilehdessä\tVaihto+Enter
+ctx.newtab=Avaa uusi välilehti\tCtrl+N
+ctx.openwindow=Avaa uudessa galleriaikkunassa\tVaihto+Enter
+ctx.explorer=Näytä Resurssienhallinnassa
+ctx.markoff=Poista kirjanmerkki\tM
+ctx.markon=Lisää kirjanmerkki\tM
+ctx.markcolor=Kirjanmerkin väri
+ctx.up=Ylös yksi taso\tAskelpalautin
+ctx.refresh=Päivitä\tF5
+ctx.makethumbs=Tallenna pikkukuvat välimuistiin (.spz)\tF6
+ctx.sort=Lajitteluperuste
+
+; ---- image window
+img.loading=Ladataan...
+img.rotation=Kierretty {1}°
+img.paused=Pysäytetty
+img.size={1} × {2}
+img.zoom={1} %
+err.no_dib=Muisti ei riitä (näyttämiseen tarvittavaa bittikarttaa ei voi luoda)
+img.load_failed=Tätä kuvaa ei voitu ladata.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Seuraava kuva\t→ / Välilyönti
+imgctx.prev=Edellinen kuva\t← / Askelpalautin
+imgctx.first=Ensimmäinen kuva\tHome
+imgctx.last=Viimeinen kuva\tEnd
+imgctx.fit=Sovita ikkunaan\t0
+imgctx.actual=Todellinen koko\t1
+imgctx.zoomin=Lähennä\t+
+imgctx.zoomout=Loitonna\t-
+imgctx.fullscreen=Koko näyttö\tEnter
+imgctx.rotright=Kierrä 90° myötäpäivään
+imgctx.rotleft=Kierrä 90° vastapäivään
+imgctx.animreplay=Toista GIF-animaatio uudelleen\tKaksoisnapsautus
+imgctx.animpause=Pysäytä GIF-animaatio\tKaksoisnapsautus
+ctx.marknext=Seuraava kirjanmerkki\tB
+ctx.markprev=Edellinen kirjanmerkki\tVaihto+B
+imgctx.catalog=Avaa galleria\tC
+imgctx.open=Avaa tiedosto...\tCtrl+O
+imgctx.settings=Asetukset
+imgctx.close=Sulje\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=Tiedostoa ei voi avata
+host.plugin_failed=Laajennus ei pystynyt purkamaan tiedostoa
+host.no_image_plugin=Mikään kuvalaajennus ei tue tätä tiedostoa
+host.empty_data=Tiedot ovat tyhjiä
+host.no_memory=Muisti loppui
+host.bad_path=Polku sisältää merkkejä, joita laajennukset eivät pysty käsittelemään (eikä käytettävissä ole lyhyttä tiedostonimeä, johon sen voisi muuntaa)
+host.arc_failed=Arkistoa ei voitu lukea
+host.no_arc_plugin=Mikään arkistolaajennus ei tue tätä tiedostoa
+host.arc_no_entry=Tiedostoa ei löytynyt arkistosta
+host.arc_extract_failed=Tiedostoa ei voitu purkaa arkistosta
+host.no_extract_data=Purettuja tietoja ei voi noutaa
+
+; ---- plug-in relay
+err.host_crash=Laajennusten isäntä (spihost32.exe) lopetti toimintansa odottamatta.\nJokin laajennus saattoi kaatua tätä tiedostoa käsiteltäessä. Isäntä käynnistyy automaattisesti uudelleen, kun sitä seuraavan kerran tarvitaan.
+err.host_missing=Tiedostoa spihost32.exe ei löytynyt (sijoita se samaan kansioon kuin spiviewer64.exe)
+err.pipe=Putkea ei voi luoda
+err.host_start=Ohjelmaa spihost32.exe ei voi käynnistää
+err.plugin_dir_unset=Laajennusten kansiota ei ole määritetty ([Plugin] Dir spiviewer64.ini-tiedostossa)
+err.host_crash_load=spihost32.exe lopetti toimintansa laajennuksia ladattaessa (jokin niistä saattaa olla viallinen)
+err.no_memory=Muisti ei riitä
+err.bad_size=Virheellinen tietojen koko
+
+; ---- loading errors
+err.mem_limit=Tätä kuvaa ei voi ladata, koska muistiraja ({1} Mt) on saavutettu.\nSulje muita kuvaikkunoita tai muuta spiviewer64.ini-tiedoston [Memory] LimitMB -arvoa.
+err.image_broken=Kuvaa ei voi ladata (tiedosto on vioittunut tai sen muotoa ei tueta)
+err.image=Kuvaa ei voi ladata
+err.cant_open=Tiedostoa ei voi avata
+err.cant_read=Tiedostoa ei voi lukea
+err.arc_no_entry=Tiedostoa ei löytynyt arkistosta
+err.too_large=Tiedosto on liian suuri
+err.zip_bad=Tämä ei ole luettava ZIP-tiedosto
+err.zip_password=Salasanalla suojattuja ZIP-tiedostoja ei tueta
+err.zip_extract=Tiedostoa ei voitu purkaa ZIP-tiedostosta (pakkausmenetelmää ei ehkä tueta)
+err.rar_password=Salasanalla suojattuja RAR-tiedostoja ei tueta
+err.rar_bad=Tämä ei ole luettava RAR-tiedosto
+err.rar_list=RAR-tiedoston sisältöä ei voitu lukea
+err.rar_read=RAR-tiedostoa ei voitu lukea
+err.rar_extract=Tiedostoa ei voitu purkaa RAR-tiedostosta
+err.builtin_method=Se käyttää pakkausmenetelmää, jota sisäinen toiminto ei tue
+err.lzh_header=LZH-tiedostoja, joiden otsikko on tässä muodossa, ei tueta
+err.lzh_bad=Tämä ei ole luettava LZH-tiedosto
+err.lzh_method=Pakkausmenetelmää ei tueta: {1}
+err.lzh_extract=Tiedostoa ei voitu purkaa LZH-tiedostosta (tiedot saattavat olla vioittuneet)
+err.folder_open=Kansiota ei voi avata: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Kielitiedostojen kansio. Suhteellinen polku alkaa spiviewer64.exe-tiedoston kansiosta (”.” = itse spiviewer64.exe-tiedoston kansio).\nTyhjä: lang (spiviewer64.exe-tiedoston kansiossa oleva lang-kansio).
+ini.language=Näytöllä näkyvän tekstin kielitiedosto (UTF-8-teksti, jossa on BOM). Suhteellinen polku alkaa Dir-asetuksen kansiosta.\nJos tiedostoa ei löydy, käytetään ohjelmaan sisäänrakennettua japania. Oletus: ja_jp.txt\nMuutokset tulevat voimaan, kun spiviewer64 käynnistetään seuraavan kerran.
+ini.plugin=Susie-laajennusten (*.spi) kansio. Muokkaa sitä tekstieditorilla.\nTyhjä: spiviewer64.exe-tiedoston kansio (suhteellinen polku alkaa spiviewer64.exe-tiedoston kansiosta).
+ini.thumbsize=Pikkukuvien koko kuvapisteinä (pidempi sivu, {1}–{2}, oletus {3}).\nTämä on koko, kun Windowsin näytön skaalaus on 100 % (150 %:n skaalauksella pikkukuvat ovat 1,5 kertaa suurempia).
+ini.closebuttonsize=Kuvaikkunoiden sulkemispainikkeen koko (× vasemmassa yläkulmassa; leveys = korkeus pikseleinä, {1}–{2}, oletus {3}).\nArvo koskee Windowsin 100 %:n skaalausta. Painiketta ei näytetä, jos ikkuna on alle kaksi kertaa niin leveä tai korkea.\nNäytetäänkö: [View] CloseButton (myös Asetukset-valikossa).
+ini.theme=Teema (0: käytä Windowsin asetusta, 1: vaalea, 2: tumma. Oletus: 2)
+ini.foldercolor=Kansioiden väri: {1}. Oletus: Blue
+ini.archivecolor=Arkistojen väri: {1}. Oletus: Kraft
+ini.spzcolor=Pikkukuvavälimuistin (.spz) väri: {1}. Oletus: Teal
+ini.bookmarkcolor=M-näppäimellä tai komennolla [Lisää kirjanmerkki] lisättävien kirjanmerkkien väri (voit muuttaa sitä myöhemmin napsauttamalla hiiren kakkospainikkeella > [Kirjanmerkin väri]): {1}. Oletus: Purple
+ini.otherfiles=Tiedostot, joita ei voi lukea kuvina (Hide: ei näytetä, Show: näytetään asiakirjakuvakkeella. Oletus: Hide)
+ini.brokenfiles=Vioittuneet kuvat, joita ei voi ladata (Hide: poistetaan galleriasta, Show: näytetään ×-kuvakkeella. Oletus: Hide)
+ini.statusalign=Tilarivin tekstin tasaus (Left, Center tai Right. Oletus: Right)
+ini.autorefresh=Päivitä automaattisesti, kun galleriassa avoinna olevaan kansioon lisätään tiedostoja tai siitä poistetaan tai nimetään uudelleen tiedostoja (1: kyllä, 0: ei)
+ini.delayms=Odotusaika muutoksen jälkeen ennen päivitystä (millisekunteina, 200–10000, oletus 1000).\nJokainen uusi muutos aloittaa odotuksen alusta, joten suuren kopioinnin aikana mitään ei päivitetä ennen kuin se on valmis.
+ini.font=Kansiopuun ja gallerian tekstin (tiedostonimet ja työkaluvihjeet) fontti ja koko.\nTyhjä: kielitiedoston font.default-fontti (jos sekin on tyhjä, Windowsin vakiofontti).\nKirjoita fontin nimi sellaisenaan, esimerkiksi Segoe UI, Yu Gothic UI tai Meiryo\n(englanninkielisiä nimiä suositellaan; jos nimeä ei löydy, käytetään vakiofonttia).\nKoko annetaan pisteinä (6–72, desimaalit sallittu), esimerkiksi 14.
+ini.nowrite=Älä koskaan kirjoita pikkukuvavälimuisteja (.spz) (1: älä koskaan kirjoita, 0: kirjoita. Oletus: 0).\nArvolla 1 mitään .spz-tiedostoa ei luoda, päivitetä eikä luoda uudelleen (poisteta), eikä F6-näppäinkään tallenna sellaista.\nTarkoitettu ympäristöihin, joissa tiedostojen kirjoittaminen avattuihin kansioihin (ja arkistojen kansioihin) ei ole sallittua.\nOlemassa olevia .spz-tiedostoja luetaan edelleen ja käytetään pikkukuvissa (niitä ei muuteta).\nMuutokset tulevat voimaan, kun spiviewer64 käynnistetään seuraavan kerran.
+ini.singleinstance=Suorita vain yksi spiviewer64 kerrallaan (1: kyllä, 0: ei. Oletus: 1).\nArvolla 1 spiviewer64:n uudelleenkäynnistys avaa tiedostot jo käynnissä olevassa spiviewer64:ssä.\nArvolla 0 jokainen käynnistys toimii erillisenä spiviewer64:nä.
+ini.memory=Kuvien muistiraja (Mt). Muokkaa sitä tekstieditorilla. 0: ei rajaa (vähintään 256).\nEnsimmäisellä käynnistyskerralla valittiin pienin arvoista ”50 % asennetusta muistista”, ”80 % silloin vapaana olleesta muistista”\nja ”asennettu muisti − 4 Gt” (vähintään 1024). Asennettu muisti: {1} Mt

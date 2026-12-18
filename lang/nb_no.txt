@@ -1,0 +1,273 @@
+﻿; spiviewer64 localization file: Norsk bokmål (Norwegian)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=nb
+fmt.thousands= 
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=Støttede filer
+dlg.filter_all=Alle filer
+dlg.open_folder=Åpne mappe
+err.file_not_found=Finner ikke filen:\n{1}
+err.spz_no_archive=Finner ikke arkivet for denne hurtigbufferen for miniatyrbilder:\n{1}
+err.explorer=Kunne ikke åpne Filutforsker:\n{1}
+err.plugin_start=Kunne ikke starte programtilleggene:\n{1}
+
+; ---- settings menu
+menu.pluginlist=&Liste over innlastede programtillegg
+menu.smooth=&Jevn ut forstørrede bilder
+menu.gifsmooth=Jevn ut også &GIF-bilder
+menu.autofit=&Tilpass bilder til vinduet automatisk
+menu.smallat100=Behold små bilder i &originalstørrelse
+menu.prefetch=Last inn neste bilde på &forhånd
+menu.gifanim=&Spill av GIF-animasjoner
+menu.keeprotation=Behold &rotasjonen for neste bilde
+menu.reversekeys=Sn&u tastene for neste / forrige bilde
+menu.closebutton=&Vis lukkeknappen (×)
+menu.wheel.zoom=Opp: zoom inn / Ned: zoom ut / Dra med hjulet trykket inn: &flytt bildet
+menu.wheel.zoommag=Opp: zoom inn / Ned: zoom ut / Hold inne: &zoom til 200 %
+menu.wheel.page=Opp: forrige &bilde / Ned: neste bilde / Hold inne: zoom til 200 %
+menu.wheel.pagerev=Opp: &neste bilde / Ned: forrige bilde / Hold inne: zoom til 200 %
+menu.wheel=&Musehjulet i bildevinduet
+menu.catalogtabs=Åpne gallerier i fa&ner
+menu.restorecatalogs=Gjenopprett gallerier fra forrige ø&kt
+menu.windowlist=Vis v&induslisten
+menu.windowlisttopmost=Vinduslisten allti&d øverst
+menu.theme.light=&Lyst
+menu.theme.dark=&Mørkt
+menu.theme.system=Bruk &systeminnstillingen
+menu.theme=T&ema
+menu.sort.name=Sorter etter &navn\tCtrl+1
+menu.sort.time=Sorter etter &endringsdato\tCtrl+2
+menu.sort.asc=&Stigende\tCtrl+3
+menu.sort.desc=S&ynkende\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Programtillegg
+plugins.dir=Mappe for programtillegg: {1}
+plugins.dir_blank=([Plugin] Dir i spiviewer64.ini er tom, så mappen til spiviewer64.exe brukes.)
+plugins.dir_missing=(Finner ikke mappen «{1}» som er angitt i [Plugin] Dir i spiviewer64.ini, så mappen til spiviewer64.exe brukes.)
+plugins.how_to_change=Hvis du vil endre den, redigerer du [Plugin] Dir i spiviewer64.ini i et redigeringsprogram for tekst (endringen gjelder neste gang spiviewer64 startes).
+plugins.none=Ingen programtillegg er lastet inn.
+plugins.archive=[Arkiv] {1}
+plugins.image=[Bilde] {1}
+plugins.wic=Vanlige formater som PNG, JPEG, BMP, GIF og TIFF vises uten programtillegg ved hjelp av bildefunksjonen som er innebygd i Windows (WIC).
+unit.mb={1} MB
+mem.used=Minne i bruk: {1}
+mem.detail=(program {1} + vert for programtillegg {2})
+mem.images=   Bilder: {1} av {2}
+mem.images_nolimit=   Bilder: {1} (ingen grense)
+windows.count=Åpne vinduer: {1} ({2}, {3})
+windows.catalogs.one={1} galleri
+windows.catalogs.other={1} gallerier
+windows.images.one={1} bilde
+windows.images.other={1} bilder
+about.ini=Innstillingsfil: {1}
+about.lang=Språkfil: {1}
+about.lang_builtin=Språkfil: innebygd (japansk)
+wl.title=Vindusliste
+
+; ---- catalog window
+cat.unknown_time=Ukjent
+fmt.date={3}.{2}.{1}
+fmt.time={1}:{2}:{3}
+fmt.am=a.m.
+fmt.pm=p.m.
+fmt.datetime={1} {2}
+unit.bytes.one={1} byte
+unit.bytes.other={1} byte
+cat.title_empty={1} - Galleri
+cat.tab_empty=Galleri
+err.spz_nowrite=Skriving av hurtigbuffere for miniatyrbilder (.spz) er slått av i innstillingene.\n([Cache] NoWrite=1 i INI-filen)
+err.spz_blocked=Kan ikke lagre en hurtigbuffer for miniatyrbilder (.spz) i denne mappen.\n(Hurtigbuffere lagres aldri i roten av en stasjon, i systemmapper som Windows og Program Files eller i skjulte mapper.)
+err.marks_save=Kunne ikke lagre bokmerkene (kan ikke skrive til hurtigbufferen for miniatyrbilder .spz):\n{1}
+err.no_marks=Det finnes ingen filer med bokmerke i denne mappen (dette arkivet).
+ask.clear_marks=Vil du fjerne alle bokmerker i denne mappen (dette arkivet)?
+err.spz_save=Kunne ikke lagre hurtigbufferen for miniatyrbilder:\n{1}
+color.purple=Lilla
+color.blue=Lyseblå
+color.teal=Blågrønn
+color.green=Grønn
+color.amber=Rav
+color.red=Rød
+color.kraft=Kraftpapir
+color.graphite=Grafitt
+color.navy=Marineblå
+color.pink=Rosa
+color.white=Hvit
+color.gray=Grå
+status.mark=Bokmerket
+status.counts={1}    {2}
+status.files.one={1} fil
+status.files.other={1} filer
+status.folders.one={1} mappe
+status.folders.other={1} mapper
+status.markfilter=(bare bokmerkede)
+status.spz=[Hurtigbuffer for miniatyrbilder: {1} kB]
+cat.drop_hint=Slipp bilder, mapper eller arkiver her,\neller åpne dem fra Fil-menyen.
+cat.no_files=Det finnes ingen filer å vise
+cat.load_failed=Kunne ikke lastes inn
+
+; ---- catalog menu bar
+menu.open=&Åpne...\tCtrl+O
+menu.openfolder=Åpne &mappe...\tCtrl+Skift+O
+menu.newcatalog=&Nytt gallerivindu\tCtrl+N
+menu.newtab=&Ny fane\tCtrl+N
+menu.up=&Opp ett nivå\tTilbake
+menu.refresh=Oppdate&r\tF5
+menu.close=&Lukk\tCtrl+W
+menu.closetab=&Lukk fane\tCtrl+W
+menu.exit=Lukk alle og a&vslutt
+menu.file=&Fil
+menu.thumb.xs=Svært små miniatyrbilder
+menu.thumb.s=Små miniatyrbilder
+menu.thumb.m=Mellomstore miniatyrbilder
+menu.thumb.l=Store miniatyrbilder
+menu.thumb.xl=Svært store miniatyrbilder
+menu.showtree=&Mappetre\tCtrl+T
+menu.statusbar=S&tatuslinje
+menu.previewonly=Bare bilder med &forhåndsvisning
+menu.makethumbs=Lagre miniatyrbilder i &hurtigbufferen (.spz)\tF6
+menu.rebuildcache=&Gjenoppbygg hurtigbufferen for miniatyrbilder
+menu.markclear=Fjern a&lle bokmerker
+menu.marktoggle=Legg til / fjern b&okmerke\tM
+menu.markcolor=Bokmerkefa&rge
+menu.marknext=Neste bokmer&ke\tB
+menu.markprev=Forr&ige bokmerke\tSkift+B
+menu.markfilter=&Bare filer med bokmerke
+menu.view=&Vis
+menu.settings=&Innstillinger
+menu.about=&Om spiviewer64
+menu.meminfo_blank=Minne i bruk: -
+menu.wincount_blank=Åpne vinduer: -
+menu.help=&Hjelp
+
+; ---- catalog context menus
+ctx.tree.opentab=Åpne i ny fane
+ctx.tree.openwindow=Åpne i nytt vindu
+ctx.tree.collapseothers=Skjul alle unntatt gjeldende mappe
+ctx.tree.collapseall=Skjul alle mapper
+ctx.open=Åpne\tEnter
+ctx.opentab=Åpne i ny fane\tSkift+Enter
+ctx.newtab=Åpne ny fane\tCtrl+N
+ctx.openwindow=Åpne i nytt gallerivindu\tSkift+Enter
+ctx.explorer=Vis i Filutforsker
+ctx.markoff=Fjern bokmerke\tM
+ctx.markon=Legg til bokmerke\tM
+ctx.markcolor=Bokmerkefarge
+ctx.up=Opp ett nivå\tTilbake
+ctx.refresh=Oppdater\tF5
+ctx.makethumbs=Lagre miniatyrbilder i hurtigbufferen (.spz)\tF6
+ctx.sort=Sorter etter
+
+; ---- image window
+img.loading=Laster inn...
+img.rotation=Rotert {1}°
+img.paused=Satt på pause
+img.size={1} × {2}
+img.zoom={1} %
+err.no_dib=Ikke nok minne (kan ikke opprette punktgrafikken for visning)
+img.load_failed=Kunne ikke laste inn dette bildet.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Neste bilde\t→ / Mellomrom
+imgctx.prev=Forrige bilde\t← / Tilbake
+imgctx.first=Første bilde\tHome
+imgctx.last=Siste bilde\tEnd
+imgctx.fit=Tilpass til vinduet\t0
+imgctx.actual=Faktisk størrelse\t1
+imgctx.zoomin=Zoom inn\t+
+imgctx.zoomout=Zoom ut\t-
+imgctx.fullscreen=Fullskjerm\tEnter
+imgctx.rotright=Roter 90° med klokken
+imgctx.rotleft=Roter 90° mot klokken
+imgctx.animreplay=Spill av GIF-animasjonen på nytt\tDobbeltklikk
+imgctx.animpause=Sett GIF-animasjonen på pause\tDobbeltklikk
+ctx.marknext=Neste bokmerke\tB
+ctx.markprev=Forrige bokmerke\tSkift+B
+imgctx.catalog=Åpne galleri\tC
+imgctx.open=Åpne fil...\tCtrl+O
+imgctx.settings=Innstillinger
+imgctx.close=Lukk\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=Kan ikke åpne filen
+host.plugin_failed=Programtillegget kunne ikke dekode filen
+host.no_image_plugin=Ingen bildeprogramtillegg støtter denne filen
+host.empty_data=Dataene er tomme
+host.no_memory=Tomt for minne
+host.bad_path=Banen inneholder tegn som programtilleggene ikke kan håndtere (og det finnes ikke noe kort filnavn å konvertere den til)
+host.arc_failed=Kunne ikke lese arkivet
+host.no_arc_plugin=Ingen arkivprogramtillegg støtter denne filen
+host.arc_no_entry=Finner ikke filen i arkivet
+host.arc_extract_failed=Kunne ikke pakke ut filen fra arkivet
+host.no_extract_data=Kan ikke hente de utpakkede dataene
+
+; ---- plug-in relay
+err.host_crash=Verten for programtillegg (spihost32.exe) ble avsluttet uventet.\nEt programtillegg kan ha krasjet under behandlingen av denne filen. Verten startes automatisk på nytt neste gang den trengs.
+err.host_missing=Finner ikke spihost32.exe (legg den i samme mappe som spiviewer64.exe)
+err.pipe=Kan ikke opprette et datarør
+err.host_start=Kan ikke starte spihost32.exe
+err.plugin_dir_unset=Ingen mappe for programtillegg er angitt ([Plugin] Dir i spiviewer64.ini)
+err.host_crash_load=spihost32.exe ble avsluttet under innlasting av programtilleggene (ett av dem kan være feil)
+err.no_memory=Ikke nok minne
+err.bad_size=Ugyldig datastørrelse
+
+; ---- loading errors
+err.mem_limit=Dette bildet kan ikke lastes inn fordi minnegrensen ({1} MB) er nådd.\nLukk andre bildevinduer, eller endre [Memory] LimitMB i spiviewer64.ini.
+err.image_broken=Bildet kan ikke lastes inn (filen er skadet, eller formatet støttes ikke)
+err.image=Bildet kan ikke lastes inn
+err.cant_open=Kan ikke åpne filen
+err.cant_read=Kan ikke lese filen
+err.arc_no_entry=Finner ikke filen i arkivet
+err.too_large=Filen er for stor
+err.zip_bad=Dette er ikke en lesbar ZIP-fil
+err.zip_password=Passordbeskyttede ZIP-filer støttes ikke
+err.zip_extract=Kunne ikke pakke ut filen fra ZIP-filen (komprimeringsmetoden støttes kanskje ikke)
+err.rar_password=Passordbeskyttede RAR-filer støttes ikke
+err.rar_bad=Dette er ikke en lesbar RAR-fil
+err.rar_list=Kunne ikke lese innholdet i RAR-filen
+err.rar_read=Kunne ikke lese RAR-filen
+err.rar_extract=Kunne ikke pakke ut filen fra RAR-filen
+err.builtin_method=Den bruker en komprimeringsmetode som den innebygde funksjonen ikke støtter
+err.lzh_header=LZH-filer med dette hodeformatet støttes ikke
+err.lzh_bad=Dette er ikke en lesbar LZH-fil
+err.lzh_method=Komprimeringsmetoden støttes ikke: {1}
+err.lzh_extract=Kunne ikke pakke ut filen fra LZH-filen (dataene kan være skadet)
+err.folder_open=Kan ikke åpne mappen: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Mappe for språkfilene. En relativ bane går ut fra mappen til spiviewer64.exe («.» = selve mappen til spiviewer64.exe).\nTom: lang (mappen lang i mappen til spiviewer64.exe).
+ini.language=Språkfil for teksten på skjermen (UTF-8-tekst med BOM). En relativ bane går ut fra mappen i Dir.\nHvis filen ikke finnes, brukes den japanske teksten som er innebygd i programmet. Standard: ja_jp.txt\nEndringer gjelder neste gang spiviewer64 startes.
+ini.plugin=Mappe for Susie-programtillegg (*.spi). Rediger den i et redigeringsprogram for tekst.\nTom: mappen til spiviewer64.exe (en relativ bane går ut fra mappen til spiviewer64.exe).
+ini.thumbsize=Størrelsen på miniatyrbildene i piksler (den lengste siden, {1} til {2}, standard {3}).\nDette er størrelsen ved skalering på 100 % i Windows (ved 150 % blir miniatyrbildene 1,5 ganger så store).
+ini.closebuttonsize=Størrelse på lukkeknappen i bildevinduer (× øverst til venstre; bredde = høyde i piksler, {1} til {2}, standard {3}).\nVerdien gjelder for 100 % skalering i Windows. Knappen vises ikke når vinduet er mindre enn dobbelt så bredt eller høyt.\nOm den vises: [View] CloseButton (også i Innstillinger-menyen).
+ini.theme=Tema (0: bruk innstillingen i Windows, 1: lyst, 2: mørkt. Standard: 2)
+ini.foldercolor=Mappefarge: {1}. Standard: Blue
+ini.archivecolor=Arkivfarge: {1}. Standard: Kraft
+ini.spzcolor=Farge på hurtigbufferen for miniatyrbilder (.spz): {1}. Standard: Teal
+ini.bookmarkcolor=Farge på bokmerker som legges til med M-tasten eller [Legg til bokmerke] (kan endres senere med høyreklikk > [Bokmerkefarge]): {1}. Standard: Purple
+ini.otherfiles=Filer som ikke kan leses som bilder (Hide: vises ikke, Show: vises med et dokumentikon. Standard: Hide)
+ini.brokenfiles=Skadede bilder som ikke kan lastes inn (Hide: fjernes fra galleriet, Show: vises med et ×-ikon. Standard: Hide)
+ini.statusalign=Justering av teksten på statuslinjen (Left, Center eller Right. Standard: Right)
+ini.autorefresh=Oppdater automatisk når filer legges til, slettes eller får nytt navn i en mappe som er åpen i et galleri (1: ja, 0: nei)
+ini.delayms=Ventetid etter en endring før oppdateringen (millisekunder, 200 til 10000, standard 1000).\nHver nye endring starter ventetiden på nytt, så under en stor kopiering oppdateres ingenting før den er ferdig.
+ini.font=Skrift og størrelse for teksten i mappetreet og galleriet (filnavn og verktøytips).\nTom: skriften font.default i språkfilen (hvis også den er tom, standardskriften i Windows).\nSkriv navnet på skriften slik det er, for eksempel Segoe UI, Yu Gothic UI eller Meiryo\n(engelske navn anbefales; et navn som ikke finnes, gir standardskriften).\nStørrelsen angis i punkter (6 til 72, desimaler er tillatt), for eksempel 14.
+ini.nowrite=Skriv aldri hurtigbuffere for miniatyrbilder (.spz) (1: skriv aldri, 0: skriv. Standard: 0).\nMed 1 blir ingen .spz-fil opprettet, oppdatert eller gjenoppbygd (slettet), og F6 lagrer heller ingen.\nFor miljøer der det ikke er tillatt å skrive filer i mappene som åpnes (og mappene til arkivene).\nEksisterende .spz-filer leses fortsatt og brukes til miniatyrbildene (de endres ikke).\nEndringer gjelder neste gang spiviewer64 startes.
+ini.singleinstance=Kjør bare én forekomst av spiviewer64 om gangen (1: ja, 0: nei. Standard: 1).\nMed 1 åpnes filene i spiviewer64 som allerede kjører, når du starter spiviewer64 på nytt.\nMed 0 kjører hver start som et eget spiviewer64.
+ini.memory=Minnegrense for bilder (MB). Rediger den i et redigeringsprogram for tekst. 0: ingen grense (minst 256).\nVed første start ble den minste av «50 % av det installerte minnet», «80 % av minnet som var ledig da»\nog «installert minne − 4 GB» (minst 1024) valgt. Installert minne: {1} MB

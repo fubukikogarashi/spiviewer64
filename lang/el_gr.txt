@@ -1,0 +1,273 @@
+﻿; spiviewer64 localization file: Ελληνικά (Greek)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Segoe UI
+plural.rule=el
+fmt.thousands=.
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=Υποστηριζόμενα αρχεία
+dlg.filter_all=Όλα τα αρχεία
+dlg.open_folder=Άνοιγμα φακέλου
+err.file_not_found=Δεν βρέθηκε το αρχείο:\n{1}
+err.spz_no_archive=Δεν βρέθηκε το συμπιεσμένο αρχείο αυτής της κρυφής μνήμης μικρογραφιών:\n{1}
+err.explorer=Δεν ήταν δυνατό το άνοιγμα της Εξερεύνησης αρχείων:\n{1}
+err.plugin_start=Δεν ήταν δυνατή η εκκίνηση των πρόσθετων:\n{1}
+
+; ---- settings menu
+menu.pluginlist=&Λίστα φορτωμένων πρόσθετων
+menu.smooth=Ε&ξομάλυνση μεγεθυμένων εικόνων
+menu.gifsmooth=Εξομάλυνση και των εικόνων &GIF
+menu.autofit=&Αυτόματη προσαρμογή εικόνων στο παράθυρο
+menu.smallat100=Διατήρηση μικρών εικόνων στο αρχικό &μέγεθος
+menu.prefetch=&Προφόρτωση επόμενης εικόνας
+menu.gifanim=Αναπαρα&γωγή κινούμενων GIF
+menu.keeprotation=Διατήρηση της πε&ριστροφής για την επόμενη εικόνα
+menu.reversekeys=Α&ντιστροφή πλήκτρων επόμενης / προηγούμενης εικόνας
+menu.closebutton=&Εμφάνιση κουμπιού κλεισίματος (×)
+menu.wheel.zoom=Πάνω: μεγέθυνση / Κάτω: σμίκρυνση / Σύρσιμο με πατημένη ροδέλα: &μετακίνηση εικόνας
+menu.wheel.zoommag=Πάνω: μεγέθυνση / Κάτω: σμίκρυνση / Κράτημα: &ζουμ στο 200%
+menu.wheel.page=Πάνω: &προηγούμενη εικόνα / Κάτω: επόμενη εικόνα / Κράτημα: ζουμ στο 200%
+menu.wheel.pagerev=Πάνω: &επόμενη εικόνα / Κάτω: προηγούμενη εικόνα / Κράτημα: ζουμ στο 200%
+menu.wheel=Ροδέλα ποντι&κιού στο παράθυρο εικόνας
+menu.catalogtabs=Άνοιγμα συλλογών σε καρ&τέλες
+menu.restorecatalogs=Επαναφορά συλλογών από την προηγούμενη &συνεδρία
+menu.windowlist=Εμ&φάνιση λίστας παραθύρων
+menu.windowlisttopmost=Λίστα παραθύρων πάντα στο προσκήνι&ο
+menu.theme.light=&Φωτεινό
+menu.theme.dark=&Σκούρο
+menu.theme.system=&Χρήση ρύθμισης συστήματος
+menu.theme=&Θέμα
+menu.sort.name=Ταξινόμηση κατά ό&νομα\tCtrl+1
+menu.sort.time=Ταξινόμηση κατά &ημερομηνία τροποποίησης\tCtrl+2
+menu.sort.asc=Αύ&ξουσα\tCtrl+3
+menu.sort.desc=Φ&θίνουσα\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=Πρόσθετα
+plugins.dir=Φάκελος πρόσθετων: {1}
+plugins.dir_blank=(Το [Plugin] Dir στο spiviewer64.ini είναι κενό, επομένως χρησιμοποιείται ο φάκελος του spiviewer64.exe.)
+plugins.dir_missing=(Δεν βρέθηκε ο φάκελος «{1}» που ορίζεται στο [Plugin] Dir του spiviewer64.ini, επομένως χρησιμοποιείται ο φάκελος του spiviewer64.exe.)
+plugins.how_to_change=Για να τον αλλάξετε, επεξεργαστείτε το [Plugin] Dir στο spiviewer64.ini με ένα πρόγραμμα επεξεργασίας κειμένου (η αλλαγή ισχύει από την επόμενη εκκίνηση του spiviewer64).
+plugins.none=Δεν έχουν φορτωθεί πρόσθετα.
+plugins.archive=[Συμπιεσμένο αρχείο] {1}
+plugins.image=[Εικόνα] {1}
+plugins.wic=Οι συνηθισμένες μορφές, όπως PNG, JPEG, BMP, GIF και TIFF, εμφανίζονται χωρίς πρόσθετα μέσω της ενσωματωμένης λειτουργίας εικόνων των Windows (WIC).
+unit.mb={1} MB
+mem.used=Μνήμη σε χρήση: {1}
+mem.detail=(πρόγραμμα {1} + βοηθητικό πρόγραμμα πρόσθετων {2})
+mem.images=   Εικόνες: {1} από {2}
+mem.images_nolimit=   Εικόνες: {1} (χωρίς όριο)
+windows.count=Ανοιχτά παράθυρα: {1} ({2}, {3})
+windows.catalogs.one={1} συλλογή
+windows.catalogs.other={1} συλλογές
+windows.images.one={1} εικόνα
+windows.images.other={1} εικόνες
+about.ini=Αρχείο ρυθμίσεων: {1}
+about.lang=Αρχείο γλώσσας: {1}
+about.lang_builtin=Αρχείο γλώσσας: ενσωματωμένο (Ιαπωνικά)
+wl.title=Λίστα παραθύρων
+
+; ---- catalog window
+cat.unknown_time=Άγνωστη
+fmt.date={5}/{4}/{1}
+fmt.time={4}:{2}:{3} {5}
+fmt.am=π.μ.
+fmt.pm=μ.μ.
+fmt.datetime={1} {2}
+unit.bytes.one={1} byte
+unit.bytes.other={1} byte
+cat.title_empty={1} - Συλλογή
+cat.tab_empty=Συλλογή
+err.spz_nowrite=Η εγγραφή κρυφής μνήμης μικρογραφιών (.spz) είναι απενεργοποιημένη στις ρυθμίσεις.\n([Cache] NoWrite=1 στο αρχείο INI)
+err.spz_blocked=Δεν είναι δυνατή η αποθήκευση κρυφής μνήμης μικρογραφιών (.spz) σε αυτόν τον φάκελο.\n(Η κρυφή μνήμη δεν αποθηκεύεται ποτέ στη ρίζα μιας μονάδας δίσκου, σε φακέλους συστήματος όπως οι Windows και Program Files ή σε κρυφούς φακέλους.)
+err.marks_save=Δεν ήταν δυνατή η αποθήκευση των σελιδοδεικτών (δεν είναι δυνατή η εγγραφή στην κρυφή μνήμη μικρογραφιών .spz):\n{1}
+err.no_marks=Δεν υπάρχουν αρχεία με σελιδοδείκτη σε αυτόν τον φάκελο (συμπιεσμένο αρχείο).
+ask.clear_marks=Να καταργηθούν όλοι οι σελιδοδείκτες αυτού του φακέλου (συμπιεσμένου αρχείου);
+err.spz_save=Δεν ήταν δυνατή η αποθήκευση της κρυφής μνήμης μικρογραφιών:\n{1}
+color.purple=Μωβ
+color.blue=Γαλάζιο
+color.teal=Πετρόλ
+color.green=Πράσινο
+color.amber=Κεχριμπαρένιο
+color.red=Κόκκινο
+color.kraft=Χαρτί kraft
+color.graphite=Γραφίτης
+color.navy=Μπλε σκούρο
+color.pink=Ροζ
+color.white=Λευκό
+color.gray=Γκρι
+status.mark=Με σελιδοδείκτη
+status.counts={1}    {2}
+status.files.one={1} αρχείο
+status.files.other={1} αρχεία
+status.folders.one={1} φάκελος
+status.folders.other={1} φάκελοι
+status.markfilter=(μόνο με σελιδοδείκτη)
+status.spz=[Κρυφή μνήμη μικρογραφιών: {1} KB]
+cat.drop_hint=Αποθέστε εδώ εικόνες, φακέλους ή συμπιεσμένα αρχεία\nή ανοίξτε τα από το μενού Αρχείο.
+cat.no_files=Δεν υπάρχουν αρχεία για εμφάνιση
+cat.load_failed=Αποτυχία φόρτωσης
+
+; ---- catalog menu bar
+menu.open=Ά&νοιγμα...\tCtrl+O
+menu.openfolder=Άνοιγμα &φακέλου...\tCtrl+Shift+O
+menu.newcatalog=Νέ&ο παράθυρο συλλογής\tCtrl+N
+menu.newtab=Νέα &καρτέλα\tCtrl+N
+menu.up=Ένα επίπεδο &πάνω\tBackspace
+menu.refresh=&Ανανέωση\tF5
+menu.close=Κλεί&σιμο\tCtrl+W
+menu.closetab=Κλείσιμο κα&ρτέλας\tCtrl+W
+menu.exit=Κλείσιμο όλων και έ&ξοδος
+menu.file=&Αρχείο
+menu.thumb.xs=Πολύ μικρές μικρογραφίες
+menu.thumb.s=Μικρές μικρογραφίες
+menu.thumb.m=Μεσαίες μικρογραφίες
+menu.thumb.l=Μεγάλες μικρογραφίες
+menu.thumb.xl=Πολύ μεγάλες μικρογραφίες
+menu.showtree=&Δέντρο φακέλων\tCtrl+T
+menu.statusbar=Γραμμή &κατάστασης
+menu.previewonly=Μόνο εικόνες με &προεπισκόπηση
+menu.makethumbs=Αποθήκευση μικρογραφιών στην κρυφή &μνήμη (.spz)\tF6
+menu.rebuildcache=&Αναδημιουργία κρυφής μνήμης μικρογραφιών
+menu.markclear=Κατάργηση ό&λων των σελιδοδεικτών
+menu.marktoggle=Προσθήκη/κατάργηση &σελιδοδείκτη\tM
+menu.markcolor=&Χρώμα σελιδοδείκτη
+menu.marknext=&Επόμενος σελιδοδείκτης\tB
+menu.markprev=Π&ροηγούμενος σελιδοδείκτης\tShift+B
+menu.markfilter=Μόνο αρχεία με σελιδοδείκ&τη
+menu.view=Π&ροβολή
+menu.settings=Ρ&υθμίσεις
+menu.about=&Πληροφορίες για το spiviewer64
+menu.meminfo_blank=Μνήμη σε χρήση: -
+menu.wincount_blank=Ανοιχτά παράθυρα: -
+menu.help=&Βοήθεια
+
+; ---- catalog context menus
+ctx.tree.opentab=Άνοιγμα σε νέα καρτέλα
+ctx.tree.openwindow=Άνοιγμα σε νέο παράθυρο
+ctx.tree.collapseothers=Σύμπτυξη όλων εκτός από τον τρέχοντα φάκελο
+ctx.tree.collapseall=Σύμπτυξη όλων των φακέλων
+ctx.open=Άνοιγμα\tEnter
+ctx.opentab=Άνοιγμα σε νέα καρτέλα\tShift+Enter
+ctx.newtab=Άνοιγμα νέας καρτέλας\tCtrl+N
+ctx.openwindow=Άνοιγμα σε νέο παράθυρο συλλογής\tShift+Enter
+ctx.explorer=Εμφάνιση στην Εξερεύνηση αρχείων
+ctx.markoff=Κατάργηση σελιδοδείκτη\tM
+ctx.markon=Προσθήκη σελιδοδείκτη\tM
+ctx.markcolor=Χρώμα σελιδοδείκτη
+ctx.up=Ένα επίπεδο πάνω\tBackspace
+ctx.refresh=Ανανέωση\tF5
+ctx.makethumbs=Αποθήκευση μικρογραφιών στην κρυφή μνήμη (.spz)\tF6
+ctx.sort=Ταξινόμηση κατά
+
+; ---- image window
+img.loading=Φόρτωση...
+img.rotation=Περιστροφή {1}°
+img.paused=Σε παύση
+img.size={1} × {2}
+img.zoom={1}%
+err.no_dib=Δεν υπάρχει αρκετή μνήμη (δεν είναι δυνατή η δημιουργία του bitmap για την εμφάνιση)
+img.load_failed=Δεν ήταν δυνατή η φόρτωση αυτής της εικόνας.\n\n{1}
+
+; ---- image window context menu
+imgctx.next=Επόμενη εικόνα\t→ / Διάστημα
+imgctx.prev=Προηγούμενη εικόνα\t← / Backspace
+imgctx.first=Πρώτη εικόνα\tHome
+imgctx.last=Τελευταία εικόνα\tEnd
+imgctx.fit=Προσαρμογή στο παράθυρο\t0
+imgctx.actual=Πραγματικό μέγεθος\t1
+imgctx.zoomin=Μεγέθυνση\t+
+imgctx.zoomout=Σμίκρυνση\t-
+imgctx.fullscreen=Πλήρης οθόνη\tEnter
+imgctx.rotright=Περιστροφή 90° δεξιόστροφα
+imgctx.rotleft=Περιστροφή 90° αριστερόστροφα
+imgctx.animreplay=Επανάληψη κινούμενου GIF\tΔιπλό κλικ
+imgctx.animpause=Παύση κινούμενου GIF\tΔιπλό κλικ
+ctx.marknext=Επόμενος σελιδοδείκτης\tB
+ctx.markprev=Προηγούμενος σελιδοδείκτης\tShift+B
+imgctx.catalog=Άνοιγμα συλλογής\tC
+imgctx.open=Άνοιγμα αρχείου...\tCtrl+O
+imgctx.settings=Ρυθμίσεις
+imgctx.close=Κλείσιμο\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=Δεν είναι δυνατό το άνοιγμα του αρχείου
+host.plugin_failed=Το πρόσθετο δεν μπόρεσε να αποκωδικοποιήσει το αρχείο
+host.no_image_plugin=Κανένα πρόσθετο εικόνων δεν υποστηρίζει αυτό το αρχείο
+host.empty_data=Τα δεδομένα είναι κενά
+host.no_memory=Η μνήμη εξαντλήθηκε
+host.bad_path=Η διαδρομή περιέχει χαρακτήρες που δεν μπορούν να χειριστούν τα πρόσθετα (και δεν υπάρχει σύντομο όνομα αρχείου για τη μετατροπή της)
+host.arc_failed=Δεν ήταν δυνατή η ανάγνωση του συμπιεσμένου αρχείου
+host.no_arc_plugin=Κανένα πρόσθετο συμπιεσμένων αρχείων δεν υποστηρίζει αυτό το αρχείο
+host.arc_no_entry=Το αρχείο δεν βρέθηκε μέσα στο συμπιεσμένο αρχείο
+host.arc_extract_failed=Δεν ήταν δυνατή η εξαγωγή του αρχείου από το συμπιεσμένο αρχείο
+host.no_extract_data=Δεν είναι δυνατή η λήψη των δεδομένων που εξήχθησαν
+
+; ---- plug-in relay
+err.host_crash=Το βοηθητικό πρόγραμμα των πρόσθετων (spihost32.exe) τερματίστηκε απρόσμενα.\nΊσως κάποιο πρόσθετο κατέρρευσε κατά την επεξεργασία αυτού του αρχείου. Θα ξεκινήσει ξανά αυτόματα την επόμενη φορά που θα χρειαστεί.
+err.host_missing=Δεν βρέθηκε το spihost32.exe (τοποθετήστε το στον ίδιο φάκελο με το spiviewer64.exe)
+err.pipe=Δεν είναι δυνατή η δημιουργία διοχέτευσης
+err.host_start=Δεν είναι δυνατή η εκκίνηση του spihost32.exe
+err.plugin_dir_unset=Δεν έχει οριστεί φάκελος πρόσθετων ([Plugin] Dir στο spiviewer64.ini)
+err.host_crash_load=Το spihost32.exe τερματίστηκε κατά τη φόρτωση των πρόσθετων (ίσως κάποιο από αυτά είναι ελαττωματικό)
+err.no_memory=Δεν υπάρχει αρκετή μνήμη
+err.bad_size=Μη έγκυρο μέγεθος δεδομένων
+
+; ---- loading errors
+err.mem_limit=Δεν είναι δυνατή η φόρτωση αυτής της εικόνας, επειδή συμπληρώθηκε το όριο μνήμης ({1} MB).\nΚλείστε άλλα παράθυρα εικόνων ή αλλάξτε το [Memory] LimitMB στο spiviewer64.ini.
+err.image_broken=Δεν είναι δυνατή η φόρτωση της εικόνας (το αρχείο είναι κατεστραμμένο ή η μορφή του δεν υποστηρίζεται)
+err.image=Δεν είναι δυνατή η φόρτωση της εικόνας
+err.cant_open=Δεν είναι δυνατό το άνοιγμα του αρχείου
+err.cant_read=Δεν είναι δυνατή η ανάγνωση του αρχείου
+err.arc_no_entry=Το αρχείο δεν βρέθηκε μέσα στο συμπιεσμένο αρχείο
+err.too_large=Το αρχείο είναι πολύ μεγάλο
+err.zip_bad=Δεν είναι αναγνώσιμο αρχείο ZIP
+err.zip_password=Τα αρχεία ZIP με κωδικό πρόσβασης δεν υποστηρίζονται
+err.zip_extract=Δεν ήταν δυνατή η εξαγωγή του αρχείου από το ZIP (ίσως η μέθοδος συμπίεσης δεν υποστηρίζεται)
+err.rar_password=Τα αρχεία RAR με κωδικό πρόσβασης δεν υποστηρίζονται
+err.rar_bad=Δεν είναι αναγνώσιμο αρχείο RAR
+err.rar_list=Δεν ήταν δυνατή η ανάγνωση των περιεχομένων του αρχείου RAR
+err.rar_read=Δεν ήταν δυνατή η ανάγνωση του αρχείου RAR
+err.rar_extract=Δεν ήταν δυνατή η εξαγωγή του αρχείου από το RAR
+err.builtin_method=Χρησιμοποιεί μέθοδο συμπίεσης που δεν υποστηρίζει η ενσωματωμένη λειτουργία
+err.lzh_header=Τα αρχεία LZH με αυτή τη μορφή κεφαλίδας δεν υποστηρίζονται
+err.lzh_bad=Δεν είναι αναγνώσιμο αρχείο LZH
+err.lzh_method=Μη υποστηριζόμενη μέθοδος συμπίεσης: {1}
+err.lzh_extract=Δεν ήταν δυνατή η εξαγωγή του αρχείου από το LZH (ίσως τα δεδομένα είναι κατεστραμμένα)
+err.folder_open=Δεν είναι δυνατό το άνοιγμα του φακέλου: {1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=Φάκελος των αρχείων γλώσσας. Μια σχετική διαδρομή ξεκινά από τον φάκελο του spiviewer64.exe («.» = ο ίδιος ο φάκελος του spiviewer64.exe).\nΚενό: lang (ο φάκελος lang μέσα στον φάκελο του spiviewer64.exe).
+ini.language=Αρχείο γλώσσας για το κείμενο της οθόνης (κείμενο UTF-8 με BOM). Μια σχετική διαδρομή ξεκινά από τον φάκελο του Dir.\nΑν δεν βρεθεί το αρχείο, χρησιμοποιούνται τα Ιαπωνικά που είναι ενσωματωμένα στο πρόγραμμα. Προεπιλογή: ja_jp.txt\nΟι αλλαγές ισχύουν από την επόμενη εκκίνηση του spiviewer64.
+ini.plugin=Φάκελος των πρόσθετων του Susie (*.spi). Επεξεργαστείτε τον με ένα πρόγραμμα επεξεργασίας κειμένου.\nΚενό: ο φάκελος του spiviewer64.exe (μια σχετική διαδρομή ξεκινά από τον φάκελο του spiviewer64.exe).
+ini.thumbsize=Μέγεθος μικρογραφιών σε pixel (η μεγαλύτερη πλευρά, {1} έως {2}, προεπιλογή {3}).\nΕίναι το μέγεθος με κλιμάκωση οθόνης 100% στα Windows (στο 150% οι μικρογραφίες είναι 1,5 φορές μεγαλύτερες).
+ini.closebuttonsize=Μέγεθος του κουμπιού κλεισίματος των παραθύρων εικόνας (το × πάνω αριστερά· πλάτος = ύψος σε pixel, {1} έως {2}, προεπιλογή {3}).\nΗ τιμή αφορά κλιμάκωση 100% στα Windows. Δεν εμφανίζεται όταν το παράθυρο είναι λιγότερο από διπλάσιο σε πλάτος ή ύψος.\nΕμφάνιση ή όχι: [View] CloseButton (και στο μενού Ρυθμίσεις).
+ini.theme=Θέμα (0: χρήση της ρύθμισης των Windows, 1: φωτεινό, 2: σκούρο. Προεπιλογή: 2)
+ini.foldercolor=Χρώμα φακέλων: {1}. Προεπιλογή: Blue
+ini.archivecolor=Χρώμα συμπιεσμένων αρχείων: {1}. Προεπιλογή: Kraft
+ini.spzcolor=Χρώμα κρυφής μνήμης μικρογραφιών (.spz): {1}. Προεπιλογή: Teal
+ini.bookmarkcolor=Χρώμα των σελιδοδεικτών που προστίθενται με το πλήκτρο M ή την εντολή [Προσθήκη σελιδοδείκτη] (μπορεί να αλλάξει αργότερα με δεξί κλικ > [Χρώμα σελιδοδείκτη]): {1}. Προεπιλογή: Purple
+ini.otherfiles=Αρχεία που δεν μπορούν να διαβαστούν ως εικόνες (Hide: δεν εμφανίζονται, Show: εμφανίζονται με εικονίδιο εγγράφου. Προεπιλογή: Hide)
+ini.brokenfiles=Κατεστραμμένες εικόνες που δεν μπορούν να φορτωθούν (Hide: αφαιρούνται από τη συλλογή, Show: εμφανίζονται με εικονίδιο ×. Προεπιλογή: Hide)
+ini.statusalign=Στοίχιση του κειμένου στη γραμμή κατάστασης (Left, Center ή Right. Προεπιλογή: Right)
+ini.autorefresh=Αυτόματη ανανέωση όταν προστίθενται, διαγράφονται ή μετονομάζονται αρχεία σε έναν φάκελο ανοιχτό σε συλλογή (1: ναι, 0: όχι)
+ini.delayms=Χρόνος αναμονής μετά από μια αλλαγή πριν από την ανανέωση (χιλιοστά του δευτερολέπτου, 200 έως 10000, προεπιλογή 1000).\nΚάθε νέα αλλαγή ξεκινά ξανά την αναμονή, επομένως κατά τη διάρκεια μιας μεγάλης αντιγραφής δεν ανανεώνεται τίποτα μέχρι να ολοκληρωθεί.
+ini.font=Γραμματοσειρά και μέγεθος του κειμένου στο δέντρο φακέλων και στη συλλογή (ονόματα αρχείων και επεξηγήσεις).\nΚενό: η γραμματοσειρά font.default του αρχείου γλώσσας (αν είναι κι αυτή κενή, η τυπική γραμματοσειρά των Windows).\nΓράψτε το όνομα της γραμματοσειράς όπως είναι, για παράδειγμα Segoe UI, Yu Gothic UI ή Meiryo\n(συνιστώνται τα αγγλικά ονόματα· αν το όνομα δεν βρεθεί, χρησιμοποιείται η τυπική γραμματοσειρά).\nΤο μέγεθος δίνεται σε στιγμές (6 έως 72, επιτρέπονται δεκαδικά), για παράδειγμα 14.
+ini.nowrite=Να μην γράφεται ποτέ κρυφή μνήμη μικρογραφιών (.spz) (1: ποτέ, 0: εγγραφή. Προεπιλογή: 0).\nΜε 1 κανένα αρχείο .spz δεν δημιουργείται, δεν ενημερώνεται ούτε αναδημιουργείται (διαγράφεται), και ούτε το F6 αποθηκεύει.\nΓια περιβάλλοντα όπου δεν επιτρέπεται η εγγραφή αρχείων στους φακέλους που ανοίγονται (και στους φακέλους των συμπιεσμένων αρχείων).\nΤα υπάρχοντα αρχεία .spz εξακολουθούν να διαβάζονται και να χρησιμοποιούνται για τις μικρογραφίες (χωρίς αλλαγές).\nΟι αλλαγές ισχύουν από την επόμενη εκκίνηση του spiviewer64.
+ini.singleinstance=Εκτέλεση μόνο ενός spiviewer64 κάθε φορά (1: ναι, 0: όχι. Προεπιλογή: 1).\nΜε 1, αν ξεκινήσετε ξανά το spiviewer64 ενώ εκτελείται, τα αρχεία ανοίγουν στο spiviewer64 που εκτελείται ήδη.\nΜε 0 κάθε εκκίνηση εκτελείται ως ξεχωριστό spiviewer64.
+ini.memory=Όριο μνήμης για τις εικόνες (MB). Επεξεργαστείτε το με ένα πρόγραμμα επεξεργασίας κειμένου. 0: χωρίς όριο (τουλάχιστον 256).\nΣτην πρώτη εκκίνηση ορίστηκε η μικρότερη από τις τιμές «50% της εγκατεστημένης μνήμης», «80% της μνήμης που ήταν ελεύθερη τότε»\nκαι «εγκατεστημένη μνήμη − 4 GB» (τουλάχιστον 1024). Εγκατεστημένη μνήμη: {1} MB

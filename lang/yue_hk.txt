@@ -1,0 +1,268 @@
+﻿; spiviewer64 localization file: 粵語（香港） (Cantonese, Hong Kong)
+; Save as UTF-8 with BOM, and select it with [Language] File=<file name> in spiviewer64.ini.
+;   KEY=text      the text after = is shown as it is (spaces included)
+;   \n = line break, \t = tab (separates the shortcut key in menus), \\ = \
+;   {1} {2} ... = values filled in by spiviewer64 (any order). &X = access key of a menu item
+; Keys missing from this file are shown in the Japanese built into the program.
+; plural.rule = rule for counted words (a language code): ja ko zh yue wuu hu tr (no plural forms) /
+;   en de sv nb da fi el / es it pt_pt / fr pt_br / pl / cs / is / ga / cy. Counted words (status.files etc.)
+;   have KEY.zero / KEY.one / KEY.two / KEY.few / KEY.many / KEY.other as the CLDR rules of the language say
+;   (KEY only without plural forms). A form that is missing: KEY.other, then KEY.
+; fmt.thousands = digit group separator (empty = none); fmt.group_min = 2: grouped from 5 digits on.
+; fmt.date: {1} year, {2} month (2 digits), {3} day (2 digits), {4} month, {5} day.
+; fmt.time: {1} hour (24 h, 2 digits), {2} minute, {3} second, {4} hour (12 h), {5} fmt.am / fmt.pm, {6} hour (24 h).
+; font.default = font of the text spiviewer64 draws itself; use a font that every Windows edition has.
+
+; ---- language rules (see the note at the top of this file)
+font.default=Microsoft JhengHei UI
+plural.rule=yue
+fmt.thousands=,
+fmt.group_min=1
+
+; ---- dialogs
+dlg.filter_supported=支援的檔案
+dlg.filter_all=所有檔案
+dlg.open_folder=開啟資料夾
+err.file_not_found=搵唔到檔案：\n{1}
+err.spz_no_archive=搵唔到呢個縮圖快取對應嘅壓縮檔：\n{1}
+err.explorer=開唔到檔案總管：\n{1}
+err.plugin_start=啟動唔到插件：\n{1}
+
+; ---- settings menu
+menu.pluginlist=已載入嘅插件清單(&L)
+menu.smooth=放大時平滑顯示(&I)
+menu.gifsmooth=GIF 圖片也平滑顯示(&G)
+menu.autofit=圖片自動符合視窗大小(&A)
+menu.smallat100=細圖維持原本大小(&O)
+menu.prefetch=預先載入下一張圖片(&R)
+menu.gifanim=播放 GIF 動畫(&P)
+menu.keeprotation=下一張圖沿用旋轉角度(&K)
+menu.reversekeys=反轉下一張 / 上一張嘅按鍵(&V)
+menu.closebutton=顯示關閉按鈕（×）(&X)
+menu.wheel.zoom=向上：放大 / 向下：縮小 / 按住拖曳：移動圖片(&M)
+menu.wheel.zoommag=向上：放大 / 向下：縮小 / 按住：放大至 200%(&Z)
+menu.wheel.page=向上：上一張 / 向下：下一張 / 按住：放大至 200%(&P)
+menu.wheel.pagerev=向上：下一張 / 向下：上一張 / 按住：放大至 200%(&N)
+menu.wheel=圖片視窗嘅滑鼠滾輪(&W)
+menu.catalogtabs=以分頁開啟圖庫(&B)
+menu.restorecatalogs=啟動時還原上次嘅圖庫(&S)
+menu.windowlist=顯示目前嘅視窗清單(&N)
+menu.windowlisttopmost=視窗清單總在最上層(&Y)
+menu.theme.light=淺色(&L)
+menu.theme.dark=深色(&D)
+menu.theme.system=依照系統設定(&S)
+menu.theme=主題(&T)
+menu.sort.name=依名稱排序(&N)\tCtrl+1
+menu.sort.time=依修改日期排序(&U)\tCtrl+2
+menu.sort.asc=遞增(&A)\tCtrl+3
+menu.sort.desc=遞減(&D)\tCtrl+3
+
+; ---- plug-in list / version information
+plugins.title=插件清單
+plugins.dir=插件資料夾：{1}
+plugins.dir_blank=（spiviewer64.ini 嘅 [Plugin] Dir 係空白，所以用 spiviewer64.exe 所在嘅資料夾。）
+plugins.dir_missing=（搵唔到 spiviewer64.ini 嘅 [Plugin] Dir 指定嘅資料夾「{1}」，所以用 spiviewer64.exe 所在嘅資料夾。）
+plugins.how_to_change=如果要更改，請用文字編輯器修改 spiviewer64.ini 嘅 [Plugin] Dir（下次啟動 spiviewer64 時生效）。
+plugins.none=未載入任何插件。
+plugins.archive=[壓縮檔] {1}
+plugins.image=[圖片] {1}
+plugins.wic=PNG、JPEG、BMP、GIF、TIFF 等常見格式唔使插件，會用 Windows 內置嘅影像元件（WIC）顯示。
+unit.mb={1} MB
+mem.used=記憶體使用量：{1}
+mem.detail=（主程式 {1} ＋ 插件主機 {2}）
+mem.images=　圖片：{1} / 上限 {2}
+mem.images_nolimit=　圖片：{1}（冇上限）
+windows.count=開咗嘅視窗：{1} 個（{2}，{3}）
+windows.catalogs=圖庫 {1} 個
+windows.images=圖片 {1} 張
+about.ini=設定檔：{1}
+about.lang=語言檔：{1}
+about.lang_builtin=語言檔：內置（日文）
+wl.title=視窗清單
+
+; ---- catalog window
+cat.unknown_time=唔明
+fmt.date={5}/{4}/{1}
+fmt.time={5}{4}:{2}:{3}
+fmt.am=上午
+fmt.pm=下午
+fmt.datetime={1} {2}
+unit.bytes={1} 位元組
+cat.title_empty={1} - 圖庫
+cat.tab_empty=圖庫
+err.spz_nowrite=設定咗唔寫入縮圖快取（.spz）。\n（INI 檔入面嘅 [Cache] NoWrite=1）
+err.spz_blocked=呢個資料夾唔可以儲存縮圖快取（.spz）。\n（快取永遠唔會儲存喺磁碟機根目錄、Windows 同 Program Files 等系統資料夾，同埋隱藏資料夾入面。）
+err.marks_save=儲存唔到書籤（寫入唔到縮圖快取 .spz）：\n{1}
+err.no_marks=呢個資料夾（壓縮檔）入面冇加咗書籤嘅檔案。
+ask.clear_marks=要移除呢個資料夾（壓縮檔）入面所有書籤嗎？
+err.spz_save=儲存唔到縮圖快取：\n{1}
+color.purple=紫色
+color.blue=淺藍色
+color.teal=藍綠色
+color.green=綠色
+color.amber=琥珀色
+color.red=紅色
+color.kraft=牛皮紙色
+color.graphite=石墨色
+color.navy=深藍色
+color.pink=粉紅色
+color.white=白色
+color.gray=灰色
+status.mark=已加書籤
+status.counts={1}    {2}
+status.files={1} 個檔案
+status.folders={1} 個資料夾
+status.markfilter=（只顯示加咗書籤嘅檔案）
+status.spz=[縮圖快取：{1} KB]
+cat.drop_hint=將圖片、資料夾或者壓縮檔拖放到呢度，\n或者喺「檔案」選單開啟。
+cat.no_files=冇檔案可以顯示
+cat.load_failed=載入唔到
+
+; ---- catalog menu bar
+menu.open=開啟(&O)...\tCtrl+O
+menu.openfolder=開啟資料夾(&F)...\tCtrl+Shift+O
+menu.newcatalog=新增圖庫視窗(&N)\tCtrl+N
+menu.newtab=新增分頁(&N)\tCtrl+N
+menu.up=上一層(&U)\tBackspace
+menu.refresh=重新整理(&R)\tF5
+menu.close=關閉(&C)\tCtrl+W
+menu.closetab=關閉分頁(&C)\tCtrl+W
+menu.exit=全部關閉並結束(&X)
+menu.file=檔案(&F)
+menu.thumb.xs=極小縮圖
+menu.thumb.s=小縮圖
+menu.thumb.m=中縮圖
+menu.thumb.l=大縮圖
+menu.thumb.xl=特大縮圖
+menu.showtree=資料夾樹狀結構(&T)\tCtrl+T
+menu.statusbar=狀態列(&S)
+menu.previewonly=只顯示可以預覽嘅圖片(&P)
+menu.makethumbs=將縮圖儲存至快取 (.spz)(&M)\tF6
+menu.rebuildcache=重建縮圖快取(&B)
+menu.markclear=移除所有書籤(&L)
+menu.marktoggle=加上/移除書籤(&O)\tM
+menu.markcolor=書籤色彩(&G)
+menu.marknext=下一個書籤(&X)\tB
+menu.markprev=上一個書籤(&R)\tShift+B
+menu.markfilter=只顯示有書籤嘅檔案(&K)
+menu.view=檢視(&V)
+menu.settings=設定(&S)
+menu.about=關於 spiviewer64(&A)
+menu.meminfo_blank=記憶體使用量：-
+menu.wincount_blank=開咗嘅視窗：-
+menu.help=說明(&H)
+
+; ---- catalog context menus
+ctx.tree.opentab=在新分頁中開啟
+ctx.tree.openwindow=在新視窗中開啟
+ctx.tree.collapseothers=收埋目前資料夾以外嘅所有資料夾
+ctx.tree.collapseall=收埋所有資料夾
+ctx.open=開啟\tEnter
+ctx.opentab=在新分頁中開啟\tShift+Enter
+ctx.newtab=開新分頁\tCtrl+N
+ctx.openwindow=在新圖庫視窗中開啟\tShift+Enter
+ctx.explorer=在檔案總管中顯示
+ctx.markoff=移除書籤\tM
+ctx.markon=加上書籤\tM
+ctx.markcolor=書籤色彩
+ctx.up=上一層\tBackspace
+ctx.refresh=重新整理\tF5
+ctx.makethumbs=將縮圖儲存至快取 (.spz)\tF6
+ctx.sort=排序方式
+
+; ---- image window
+img.loading=載入緊...
+img.rotation=轉咗 {1}°
+img.paused=暫停咗
+img.size={1} × {2}
+img.zoom={1}%
+err.no_dib=記憶體唔夠（建立唔到顯示用嘅點陣圖）
+img.load_failed=載入唔到呢張圖。\n\n{1}
+
+; ---- image window context menu
+imgctx.next=下一張\t→ / Space
+imgctx.prev=上一張\t← / Backspace
+imgctx.first=第一張\tHome
+imgctx.last=最後一張\tEnd
+imgctx.fit=符合視窗大小\t0
+imgctx.actual=實際大小\t1
+imgctx.zoomin=放大\t+
+imgctx.zoomout=縮小\t-
+imgctx.fullscreen=全螢幕\tEnter
+imgctx.rotright=順時針旋轉 90°
+imgctx.rotleft=逆時針旋轉 90°
+imgctx.animreplay=重新播放 GIF 動畫\t按兩下
+imgctx.animpause=暫停 GIF 動畫\t按兩下
+ctx.marknext=下一個書籤\tB
+ctx.markprev=上一個書籤\tShift+B
+imgctx.catalog=開啟圖庫\tC
+imgctx.open=開啟檔案...\tCtrl+O
+imgctx.settings=設定
+imgctx.close=關閉\tEsc
+
+; ---- messages from the plug-in relay (spihost32.exe)
+host.cant_open=開唔到檔案
+host.plugin_failed=插件解碼唔到呢個檔案
+host.no_image_plugin=冇支援呢個檔案嘅圖片插件
+host.empty_data=資料係空嘅
+host.no_memory=記憶體唔夠
+host.bad_path=路徑入面有插件處理唔到嘅字元（而且冇短檔名可以用嚟轉換）
+host.arc_failed=讀取唔到壓縮檔
+host.no_arc_plugin=冇支援呢個檔案嘅壓縮檔插件
+host.arc_no_entry=喺壓縮檔入面搵唔到呢個檔案
+host.arc_extract_failed=解壓唔到壓縮檔入面嘅呢個檔案
+host.no_extract_data=攞唔到解壓後嘅資料
+
+; ---- plug-in relay
+err.host_crash=插件主機（spihost32.exe）意外結束咗。\n處理呢個檔案時插件可能當咗機。下次需要時會自動重新啟動。
+err.host_missing=搵唔到 spihost32.exe（請將佢放喺 spiviewer64.exe 所在嘅資料夾）
+err.pipe=建立唔到管道
+err.host_start=啟動唔到 spihost32.exe
+err.plugin_dir_unset=未設定插件資料夾（spiviewer64.ini 嘅 [Plugin] Dir）
+err.host_crash_load=載入插件時 spihost32.exe 結束咗（可能其中一個插件有問題）
+err.no_memory=記憶體唔夠
+err.bad_size=資料大小唔啱
+
+; ---- loading errors
+err.mem_limit=已經到咗記憶體上限（{1} MB），載入唔到呢張圖。\n請關閉其他圖片視窗，或者更改 spiviewer64.ini 嘅 [Memory] LimitMB。
+err.image_broken=載入唔到圖片（檔案壞咗，或者唔支援呢個格式）
+err.image=載入唔到圖片
+err.cant_open=開唔到檔案
+err.cant_read=讀取唔到檔案
+err.arc_no_entry=喺壓縮檔入面搵唔到呢個檔案
+err.too_large=檔案太大
+err.zip_bad=唔係讀得到嘅 ZIP 檔
+err.zip_password=唔支援有密碼保護嘅 ZIP 檔
+err.zip_extract=解壓唔到 ZIP 檔入面嘅呢個檔案（可能唔支援佢嘅壓縮方式）
+err.rar_password=唔支援有密碼保護嘅 RAR 檔
+err.rar_bad=唔係讀得到嘅 RAR 檔
+err.rar_list=讀取唔到 RAR 檔嘅內容
+err.rar_read=讀取唔到 RAR 檔
+err.rar_extract=解壓唔到 RAR 檔入面嘅呢個檔案
+err.builtin_method=用咗內置功能唔支援嘅壓縮方式
+err.lzh_header=唔支援呢種標頭格式嘅 LZH 檔
+err.lzh_bad=唔係讀得到嘅 LZH 檔
+err.lzh_method=唔支援嘅壓縮方式：{1}
+err.lzh_extract=解壓唔到 LZH 檔入面嘅呢個檔案（資料可能壞咗）
+err.folder_open=開唔到資料夾：{1}
+
+; ---- explanations written into a new spiviewer64.ini (each line becomes a ; comment)
+ini.langdir=語言檔所在的資料夾。相對路徑以 spiviewer64.exe 所在的資料夾為起點（「.」表示 spiviewer64.exe 所在的資料夾本身）。\n空白：使用 lang（spiviewer64.exe 所在資料夾中的 lang 資料夾）。
+ini.language=畫面文字所使用的語言檔（含 BOM 的 UTF-8 文字）。相對路徑以 Dir 中的資料夾為起點。\n找不到此檔案時，會使用程式內置的日文。預設：ja_jp.txt\n變更會在下次啟動 spiviewer64 時生效。
+ini.plugin=Susie 插件（*.spi）所在的資料夾。請用文字編輯器修改。\n空白：使用 spiviewer64.exe 所在的資料夾（相對路徑以 spiviewer64.exe 所在的資料夾為起點）。
+ini.thumbsize=縮圖大小（長邊的像素數，{1}～{2}，預設 {3}）。\n這是 Windows 顯示比例為 100% 時的大小（比例為 150% 時，縮圖會顯示為 1.5 倍大）。
+ini.closebuttonsize=圖片視窗關閉按鈕（左上角的 ×）的大小（寬高相同的像素數，{1}～{2}，預設 {3}）。\n這是 Windows 顯示比例為 100% 時的值。視窗的寬度或高度不到此大小的 2 倍時不會顯示。\n是否顯示：[View] CloseButton（也可以在「設定」選單中切換）。
+ini.theme=主題（0：依照 Windows 設定，1：淺色，2：深色。預設：2）
+ini.foldercolor=資料夾色彩：{1}。預設：Blue
+ini.archivecolor=壓縮檔色彩：{1}。預設：Kraft
+ini.spzcolor=縮圖快取（.spz）色彩：{1}。預設：Teal
+ini.bookmarkcolor=以 M 鍵或 [加上書籤] 加上的書籤色彩（加上後也可以按滑鼠右鍵 > [書籤色彩] 變更）：{1}。預設：Purple
+ini.otherfiles=無法當作圖片讀取的檔案（Hide：不顯示，Show：以文件圖示顯示。預設：Hide）
+ini.brokenfiles=已損毀、無法載入的圖片（Hide：從圖庫中移除，Show：以 × 圖示顯示。預設：Hide）
+ini.statusalign=狀態列文字的對齊方式（Left、Center 或 Right。預設：Right）
+ini.autorefresh=圖庫中開啟的資料夾有檔案新增、刪除或重新命名時自動重新整理（1：是，0：否）
+ini.delayms=偵測到變化後到重新整理前的等待時間（毫秒，200～10000，預設 1000）。\n等待期間每有新的變化就會重新計時，因此大量複製檔案時，複製完成前不會重新整理。
+ini.font=資料夾樹狀結構與圖庫文字（檔名與工具提示）的字型和大小。\n空白：使用語言檔中 font.default 的字型（如果也是空白，則使用 Windows 的標準字型）。\n請直接填寫字型名稱，例如 Microsoft JhengHei UI、Segoe UI\n（建議使用英文名稱；找不到該名稱時會使用標準字型）。\n大小以點為單位（6～72，可使用小數），例如 14。
+ini.nowrite=完全不寫入縮圖快取（.spz）（1：不寫入，0：寫入。預設：0）。\n設為 1 時，不會新增、更新或重建（刪除）任何 .spz 檔，按 F6 也不會儲存。\n適用於不允許在開啟的資料夾（以及壓縮檔所在的資料夾）中寫入檔案的環境。\n既有的 .spz 檔仍會被讀取並用於顯示縮圖（不會被修改）。\n變更會在下次啟動 spiviewer64 時生效。
+ini.singleinstance=同一時間只執行一個 spiviewer64（1：是，0：否。預設：1）。\n設為 1 時，在 spiviewer64 執行期間再次啟動，會在已執行的 spiviewer64 中開啟檔案。\n設為 0 時，每次啟動都會作為獨立的 spiviewer64 執行。
+ini.memory=圖片使用的記憶體上限（MB）。請用文字編輯器修改。0 表示無上限（最小 256）。\n第一次啟動時，已自動設為「已安裝記憶體的 50%」、「當時可用記憶體的 80%」和「已安裝記憶體 - 4 GB」\n三者中的最小值（至少 1024）。已安裝記憶體：{1} MB
